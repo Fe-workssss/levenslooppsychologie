@@ -1,0 +1,222 @@
+# 1 | wat | Wat is levenslooppsychologie? | 1.1 en 1.2.1 tot 1.2.2
+K: Dit vak bestudeert hoe een mens normaal verandert, van conceptie tot overlijden.
+Levenslooppsychologie kijkt naar **normale** ontwikkeling, dus niet naar stoornissen. Ze volgt verschillende domeinen tegelijk: lichaam, motoriek, hersenen, denken, moraal, gevoel en sociaal leven.
+
+Ze heeft twee opdrachten:
+- **Beschrijven** (descriptief): wat gebeurt er, waar, wanneer en hoe? Zo kan je nagaan of een kind zich ontwikkelt zoals verwacht.
+- **Verklaren**: waarom gebeurt het? Daarvoor zoek je verbanden, bijvoorbeeld met correlaties.
+
+Een **ontwikkelingstaak** is iets wat je op een bepaalde leeftijd zou moeten kunnen of bereikt hebben. Je gebruikt ze als meetlat.
+
+Je kan op twee manieren naar mensen kijken:
+| Nomothetisch | Idiografisch |
+| Grote groep | Eén persoon |
+| Je zoekt een algemene regel die voor iedereen geldt | Je beschrijft één individuele evolutie in de diepte |
+
+N: Een correlatie toont dat twee dingen samen voorkomen. Ze bewijst niet dat het ene het andere veroorzaakt.
+? Een onderzoeker volgt één meisje heel gedetailleerd in haar taalontwikkeling. Wat is dit?
++ Idiografisch onderzoek
+x Nomothetisch onderzoek | Dat zoekt een algemene regel bij een grote groep.
+x Transversaal onderzoek | Dat vergelijkt verschillende leeftijdsgroepen op één moment.
+! Het gaat over één persoon in de diepte.
+? "Waarom gaan kinderen rond die leeftijd liegen?" Bij welke opdracht hoort die vraag?
++ Verklaren
+x Beschrijven | Beschrijven vraagt wat, waar, wanneer en hoe.
+x Normeren | Dat is geen van de twee opdrachten.
+! Een waarom-vraag hoort bij verklaren.
+
+# 1 | principes | Hoe verloopt ontwikkeling? | 1.2.3 tot 1.2.7
+K: Ontwikkeling wordt fijner, beter afgestemd en complexer, onder invloed van aanleg en omgeving.
+Drie principes komen steeds terug:
+- **Verfijning (differentiatie)**: iets wat je al kan, wordt preciezer. Van krassen naar een net handschrift.
+- **Samenwerking (integratie)**: functies raken op elkaar afgestemd. Oog en hand werken samen.
+- **Organisatie**: er ontstaat iets nieuws en complexers, zoals het combinatorisch denken van een adolescent.
+
+Het kan ook omgekeerd: vaardigheden gaan achteruit.
+
+**Nature en nurture.** Nature is je aanleg, nurture is je omgeving. Ze wegen ongeveer even zwaar, elk tussen 40 en 60%, en ze beïnvloeden elkaar voortdurend.
+
+**Determinanten** zijn factoren die je ontwikkeling beïnvloeden:
+| Soort | Wie treft het? | Voorbeeld |
+| Leeftijdsgebonden | Iedereen rond die leeftijd | Hormonen in de puberteit |
+| Historisch | Een generatie in een bepaalde periode | De coronacrisis |
+| Sociocultureel | Iedereen in die maatschappij | Sociale media, AI |
+| Niet-normatief | Jou persoonlijk | Een moeder die rookte tijdens de zwangerschap |
+
+De eerste drie zijn **normatief**: ze treffen een hele groep. Daarnaast speelt ook je eigen keuze mee: **zelfbepaling**.
+
+**Gevoelige periode.** Sommige dingen leer je het makkelijkst binnen een bepaald tijdvenster, zoals praten. Vroeger zei men "kritische periode", maar dat klinkt te absoluut. Te vroeg beginnen werkt ook niet: het geeft frustratie als de hersenen er nog niet klaar voor zijn.
+
+**Neuroplasticiteit.** Hersenen kunnen zich aanpassen na schade. Een ander gebied neemt de taak over, of een ander zintuig wordt sterker. Hoe jonger, hoe beter dat lukt.
+
+**Continu of discontinu?** In werkelijkheid verandert een mens geleidelijk (continu). Toch beschrijven we het in sprongen of stadia (discontinu), omdat dat overzichtelijker is. De grenzen tussen de fasen zijn afspraken: ze verschillen per persoon, verschuiven in de tijd en zijn erg westers.
+N: Differentiatie is één vaardigheid die fijner wordt. Integratie is het samenwerken van meerdere vaardigheden.
+? Een kleuter leert kijken en grijpen tegelijk gebruiken om een bal te vangen. Welk principe zie je?
++ Samenwerking (integratie)
+x Verfijning (differentiatie) | Daar wordt één vaardigheid preciezer.
+x Achteruitgang (sublimatie) | Er gaat niets achteruit.
+! Twee functies worden op elkaar afgestemd.
+? Een generatie kinderen miste maanden school door een pandemie. Welke determinant is dat?
++ Historische determinant
+x Leeftijdsgebonden determinant | Die hangt aan een leeftijd, niet aan een periode in de geschiedenis.
+x Niet-normatieve determinant | Die treft één persoon, niet een hele groep.
+! Een gebeurtenis in een bepaalde periode treft een hele generatie.
+
+# 1 | onderzoek | Hoe onderzoek je ontwikkeling? | 1.3
+K: Je volgt dezelfde mensen lang, of je vergelijkt verschillende leeftijden op één moment, of je combineert dat.
+| | Longitudinaal | Transversaal | Cohort-sequentieel |
+| Wat doe je? | Dezelfde groep meerdere keren meten | Verschillende leeftijden op één moment | Meerdere leeftijdsgroepen een tijd volgen |
+| Sterk | Je ziet echte evolutie bij dezelfde persoon | Snel, geen leereffect, geen uitval | Voordelen van beide |
+| Zwak | Duurt lang, mensen haken af, ze kennen de test | Geen zicht op individuele evolutie of langetermijngevolgen | Complex, tijdrovend en duur |
+
+Transversaal heet ook **cross-sectioneel**. Een **cohort** is een groep mensen met een gedeeld kenmerk, zoals dezelfde leeftijd.
+
+Vier dingen kunnen je resultaat vertekenen:
+- **Hertesteffect**: mensen scoren beter omdat ze de test al kennen.
+- **Selectief uitdunnen**: vooral één soort deelnemers haakt af, waardoor je groep niet meer representatief is.
+- **Cohorteffect**: het verschil komt door wat die generatie meemaakte, niet door de leeftijd.
+- **Tijdseffect**: het moment van de meting zelf speelt mee, bijvoorbeeld net na een crisis.
+
+N: Cohorteffect gaat over wie je meet. Tijdseffect gaat over wanneer je meet.
+? Je meet in dezelfde week 10-, 14- en 18-jarigen. Welke methode is dat?
++ Transversaal onderzoek
+x Longitudinaal onderzoek | Dan meet je dezelfde groep meerdere keren.
+x Cohort-sequentieel onderzoek | Dan volg je die groepen ook nog in de tijd.
+! Verschillende leeftijden op één moment is een dwarsdoorsnede.
+? Na vijf jaar doen vooral de sterke leerlingen nog mee. Hoe heet dat probleem?
++ Selectief uitdunnen
+x Hertesteffect | Dat is beter scoren omdat je de test kent.
+x Tijdseffect | Dat gaat over het moment van meten.
+! Een bepaald soort deelnemer valt weg, dus de groep klopt niet meer.
+
+# 1 | freud | Freud: onbewuste driften | 1.4 en 1.4.1
+K: Volgens Freud stuurt het onbewuste ons gedrag, en doorloopt een kind vijf psychoseksuele fasen.
+Eerst de vijf stromingen in één zin:
+- **Psychodynamisch**: het onbewuste en innerlijke conflicten sturen je.
+- **Behaviorisme**: enkel zichtbaar gedrag telt, en gedrag leer je door prikkels.
+- **Systeemtheorie (interactionisme)**: je relaties maken wie je bent.
+- **Cognitief**: de mens verwerkt informatie, met input en output.
+- **Biologisch**: genen, hormonen en hersenen bepalen mee je gedrag, en omgekeerd.
+
+**Het topografisch model** heeft drie lagen: het bewuste (waar je nu aan denkt), het voorbewuste (wat je kan ophalen) en het onbewuste (verdrongen taboes en trauma's). Het onbewuste lekt uit in dromen, versprekingen en faalhandelingen.
+
+**Het psychisch apparaat:**
+| Deel | Ontstaat | Principe | In gewone taal |
+| Es | Geboorte | Lustprincipe | Ik wil het nu |
+| Ich | 2de en 3de levensjaar | Realiteitsprincipe | Hoe pak ik dit haalbaar aan? |
+| Über-Ich | 5de levensjaar | Moraliteitsprincipe | Dat hoort niet |
+
+Het Es wordt gedreven door **Eros** (levensdrift, met libido als energie) en **Thanatos** (doodsdrift). Het Ich bemiddelt en gebruikt **afweermechanismen**.
+
+**De vijf fasen:**
+| Fase | Leeftijd | Wat staat centraal? |
+| Orale fase | 0-1 jaar | De mond, voeding en verkennen |
+| Anale fase | 2-3 jaar | Zindelijkheid en controle |
+| Oedipale fase | 3-6 jaar | Verlangen naar de ene ouder, rivaliteit met de andere |
+| Latentiefase | 6-12 jaar | Driften liggen stil, focus op leren |
+| Genitale fase | vanaf 12 jaar | Volwassen seksueel verlangen |
+
+In de oedipale fase ontstaat het Über-Ich. Bij jongens spreekt Freud van het oedipuscomplex en castratieangst, bij meisjes van het elektracomplex en penisnijd.
+
+**Kritiek.** Sterk: hij zette het onbewuste op de kaart. Zwak: weinig wetenschappelijk, gebaseerd op vooral rijke Weense vrouwen, te veel nadruk op seksuele driften en te weinig op vrije keuze.
+N: Fixatie is blijven hangen in een fase. Regressie is terugvallen naar een vroegere fase na iets ingrijpends.
+? Een zindelijke jongen van 6 plast na de scheiding van zijn ouders weer in bed. Hoe noemt Freud dat?
++ Regressie
+x Fixatie | Dan was hij nooit verder geraakt.
+x Sublimatie | Dat is een drift omzetten in iets aanvaardbaars.
+! Hij valt terug naar vroeger gedrag na een ingrijpende ervaring.
+? Welk deel van de psyche bemiddelt tussen verlangen en geweten?
++ Het Ich
+x Het Es | Dat is het verlangen zelf.
+x Het Über-Ich | Dat is het geweten zelf.
+! Het Ich werkt volgens het realiteitsprincipe.
+
+# 1 | erikson | Erikson: acht kernconflicten | 1.4.2
+K: Bij Erikson ontwikkel je je hele leven lang, telkens door een crisis te overwinnen.
+Erikson bouwt voort op Freud, maar kijkt vooral naar **sociale relaties**. Elke fase heeft een **kernconflict**. Los je het goed op, dan wordt je Ego sterker. Lukt het niet, dan raak je onzekerder. Een crisis is dus een groeikans.
+
+Zijn **epigenetisch principe** zegt: iedereen volgt dezelfde blauwdruk, maar vult die op een eigen manier in.
+| Leeftijd | Kernconflict | De vraag erachter |
+| 0-1,5 jaar | Basisvertrouwen vs. wantrouwen | Kan ik op de wereld rekenen? |
+| 1,5-3 jaar | Autonomie vs. schaamte | Mag ik het zelf doen? |
+| 3-5 jaar | Initiatief vs. schuldgevoel | Mag ik iets ondernemen? |
+| 5-12 jaar | Bekwaamheid vs. minderwaardigheid | Kan ik iets goed? |
+| 12-18 jaar | Identiteit vs. identiteitsverwarring | Wie ben ik? |
+| 18-35 jaar | Intimiteit vs. isolatie | Durf ik me binden? |
+| 35-65 jaar | Generativiteit vs. stagnatie | Geef ik iets door? |
+| 65+ | Ego-integriteit vs. wanhoop | Was het goed zo? |
+
+De eerste fasen hebben ook een lichamelijke naam: oraal-sensorisch, anaal-urethaal-musculair en locomotorisch-genitaal.
+
+**Kritiek.** Sterk: positiever dan Freud, herkenbaar en het stopt niet na de adolescentie. Zwak: niet wetenschappelijk, en het legt niet uit hóé je een conflict overwint.
+N: Hoofdstuk 8 gebruikt andere leeftijden voor de volwassenheid: 18-40 en 40-65 jaar. Kijk dus over welk hoofdstuk de vraag gaat.
+? Een kleuter bedenkt een plan, maar wordt daar telkens voor gestraft. Wat dreigt er volgens Erikson?
++ Schuldgevoel
+x Schaamte | Dat hoort bij de peuter, tegenover autonomie.
+x Minderwaardigheid | Dat hoort bij het schoolkind, tegenover bekwaamheid.
+! Initiatief staat tegenover schuldgevoel (3-5 jaar).
+? Welk paar bestaat echt?
++ Generativiteit vs. stagnatie
+x Intimiteit vs. stagnatie | Intimiteit hoort bij isolatie.
+x Autonomie vs. schuldgevoel | Autonomie hoort bij schaamte.
+! Op het proefexamen werden zulke paren door elkaar gehaald.
+
+# 1 | piaget | Piaget: hoe denken groeit | 1.4.3
+K: Een kind bouwt zijn kennis zelf op, in vier stadia die steeds logischer worden.
+Piaget vraagt: hoe bouwen we kennis op? Een **schema** is een vast denk- of handelingspatroon, zoals grijpen. Twee dingen veranderen nooit, de **functionele invarianten**: organisatie (functies op elkaar afstemmen) en adaptatie (je aanpassen aan de omgeving).
+
+Aanpassen gebeurt op twee manieren:
+- **Assimilatie**: iets nieuws past in wat je al kent. Een kind noemt een koe "hond".
+- **Accommodatie**: je past je schema aan. Het kind leert dat een koe iets anders is.
+
+Klopt alles, dan is er **equilibrium**. Klopt het niet meer, dan ontstaat **desequilibrium** en leer je bij.
+| Stadium | Leeftijd | Kern |
+| Sensomotorisch | 0-2 jaar | Leren met zintuigen en bewegen |
+| Preoperationeel | 2-7 jaar | Fantasie, taal en symbolen, nog geen logica |
+| Concreet-operationeel | 7-12 jaar | Logisch, maar enkel met tastbare dingen |
+| Formeel-operationeel | vanaf 12 jaar | Abstract en hypothetisch |
+
+**Moraal volgens Piaget** groeit mee met het denken:
+- **Heteronome moraal**: regels komen van buiten en liggen vast. Je kijkt naar de schade. Daarbij hoort het geloof in **immanente rechtvaardigheid**: wie iets fout doet, krijgt vanzelf straf.
+- **Autonome moraal**: regels zijn afspraken. De bedoeling telt.
+
+**Vygotsky** vult aan met de **zone van naaste ontwikkeling**: wat een kind nog net niet alleen kan, maar wel met hulp. Die tijdelijke hulp heet **scaffolding**.
+
+**Kritiek.** Sterk: het kind is een actieve onderzoeker, en het is toetsbaar. Zwak: kleine steekproeven, weinig aandacht voor de sociale context, en hij mat wat een kind toonde (performance), niet wat het kon (competence).
+N: Assimilatie laat het schema zoals het is. Accommodatie verandert het schema.
+? Een peuter ziet een zebra en zegt "paard". Wat doet hij?
++ Assimileren
+x Accommoderen | Dan zou hij een nieuw of aangepast schema maken.
+x Decentreren | Dat is met meerdere kenmerken tegelijk rekening houden.
+! Hij past het nieuwe dier in een schema dat hij al heeft.
+? "Wie tien borden per ongeluk breekt, is stouter dan wie er één met opzet breekt." Welke moraal is dat?
++ Heteronome moraal
+x Autonome moraal | Dan telt de bedoeling.
+x Postconventionele moraal | Dat is een term van Kohlberg, voor eigen principes.
+! Het kind kijkt naar de schade, niet naar de bedoeling.
+
+# 1 | kohlberg | Kohlberg: morele ontwikkeling | 1.4.4
+K: Niet je antwoord telt, maar je redenering. Er zijn drie niveaus met elk twee stadia.
+Kohlberg legde dilemma's voor, zoals het **Heinz-dilemma**: mag een man een te duur medicijn stelen om zijn vrouw te redden? Hij vroeg door naar het waarom.
+| Niveau | Stadium | Waarom doe ik het goede? |
+| Preconventioneel | 1 | Om geen straf te krijgen |
+| Preconventioneel | 2 | Omdat het mij iets oplevert |
+| Conventioneel | 3 | Om goedkeuring te krijgen en braaf gevonden te worden |
+| Conventioneel | 4 | Omdat de samenleving het gepast vindt |
+| Postconventioneel | 5 | Ik volg de regels, maar soms flexibel |
+| Postconventioneel | 6 | Mijn eigen principes gaan voor |
+
+Er zijn **geen vaste leeftijden**, en je kan **geen stadium overslaan**.
+
+**Kritiek.** Sterk: mooi beschreven en herkenbaar. Zwak: weten wat goed is, betekent niet dat je het doet. De dilemma's staan ver van kinderen, zijn erg westers en zijn vooral bij jongens onderzocht. **Carol Gilligan** maakte daarom een model voor meisjes.
+N: Stadium 3 gaat over mensen dicht bij je. Stadium 4 gaat over de hele samenleving.
+? "Ik steel niet, want dan krijg ik een boete." Welk stadium is dat?
++ Stadium 1
+x Stadium 2 | Daar gaat het om voordeel halen.
+x Stadium 4 | Daar gaat het om wat de samenleving gepast vindt.
+! Straf vermijden is het eerste stadium.
+? Wat bepaalt volgens Kohlberg je stadium?
++ De redenering achter je antwoord
+x Of je ja of nee antwoordt | Beide antwoorden komen in elk stadium voor.
+x Je leeftijd op het moment van de test | Er zijn geen exacte leeftijden.
+! Daarom vroeg hij telkens door.

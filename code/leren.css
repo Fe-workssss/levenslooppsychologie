@@ -1,0 +1,20 @@
+/* leren en vandaag */
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:0 0 16px}
+.tile.groot{border:2px solid var(--accent)}.tile.groot b{font-size:19px}.tile.groot span{font-size:14px}
+.lh{margin-bottom:12px}.lhk{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.llijst{list-style:none;margin:10px 0 0;padding:0}
+.llijst a{display:flex;gap:12px;align-items:center;min-height:44px;padding:6px 0;color:var(--ink);text-decoration:none;border-top:1px solid var(--line)}
+.llijst a:hover{color:var(--accent);text-decoration:underline}
+.lvk{flex:none;width:22px;height:22px;border:2px solid var(--line);border-radius:6px;display:grid;place-items:center;font-size:13px;font-weight:700}
+.lvk.aan{background:var(--ok);border-color:var(--ok);color:var(--card)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.lart{font-size:17px;line-height:1.65}.lart>p,.lart>ul,.lart>ol{max-width:66ch;margin:14px 0}
+.lart ul,.lart ol{padding-left:24px}.lart li{margin:6px 0}
+.lkort{background:var(--ok-bg);border-radius:10px;padding:14px 16px}.lniet{background:var(--mid-bg);border-radius:10px;padding:14px 16px;margin-top:18px}
+.lkort b,.lniet b{display:block;font-size:14px}
+.ltab{overflow-x:auto;margin:14px 0}.ltab table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.45}
+.ltab th,.ltab td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}.ltab th{border-bottom:2px solid var(--accent);font-weight:600}
+.lq{margin-bottom:12px}.lq .q{font-size:18px;margin-bottom:12px}
+.lhk .counter{white-space:nowrap}
+@media (max-width:560px){.lart{font-size:16.5px}.breed thead{display:none}.breed table,.breed tbody,.breed tr,.breed td{display:block}.breed tr{padding:10px 0;border-bottom:1px solid var(--line)}.breed td{border:0;padding:2px 0}.breed td.leeg{display:none}.breed td:first-child{font-weight:600}
+.breed td:not(:first-child)::before{content:attr(data-l) ": ";color:var(--muted)}.breed td[data-l=""]::before{content:none}}

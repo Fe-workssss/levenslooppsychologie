@@ -2,9 +2,19 @@
 
 Oefenapp voor het meerkeuze-examen Levenslooppsychologie (H1 tot H8), AP Hogeschool Antwerpen.
 
-Open `index.html` in een browser. Er is geen installatie nodig en alles werkt offline.
-Scores en je foutenlijst worden lokaal in je browser bewaard (localStorage).
+Download `index.html` en open het in een browser. Er is geen installatie nodig.
+Scores, gelezen onderdelen en je herhaalschema worden in je eigen browser bewaard.
 
-Bevat flashcards, waar/onwaar, invulzinnen, sorteren, koppelen, volgordes, meerkeuzetraining, proefexamen, beeldronde en foutenjacht.
+## Wat zit erin
+
+- **Leren**: de leerstof per hoofdstuk in eenvoudige taal, met twee vragen na elk onderdeel.
+- **Vandaag**: gemengde sessie met zekerheid (zeker, twijfel, gok). Fout komt morgen terug, juist en zeker pas na 1, 3, 7, 14 en 30 dagen.
+- Proefexamen, meerkeuzetraining, foutenjacht, beeldronde, flashcards en andere oefeningen.
+
+## Tekst aanpassen
+
+De leerstof staat in `leerstof/h1.txt` tot `h8.txt`. Pas de tekst aan en voer `node bouw.mjs` uit.
+
+In `ONTBREKENDE-PAGINAS.md` staat welke pagina's van het handboek nog ontbreken.
 
 Privé studiemateriaal. Niet publiek delen: de app bevat afbeeldingen en tekst uit het handboek en de slides.

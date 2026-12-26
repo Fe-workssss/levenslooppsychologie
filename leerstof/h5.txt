@@ -1,0 +1,164 @@
+# 5 | hersenen | Hersenhelften en motoriek | 5.1.1 en 5.1.2, p. 226-230
+K: De twee hersenhelften verdelen het werk, en bewegen wordt vlotter en preciezer.
+De verdeling van vaardigheden over de helften heet **hersenlateralisatie**. Dat kan doordat de brug ertussen groeit, het **corpus callosum**.
+| Linkerhelft | Rechterhelft |
+| Stuurt de rechterkant van het lichaam | Stuurt de linkerkant van het lichaam |
+| Stap voor stap (sequentieel) | Als geheel (holistisch) |
+| Taal, logica, wiskunde, tijd | Creativiteit, verbeelding, ruimte |
+
+De verdeling is niet absoluut: de helften werken meestal samen.
+
+**Taalgebieden**, meestal links: **Broca** maakt taal, **Wernicke** begrijpt taal.
+
+**Handvoorkeur**: 90% rechts, 10% links, ongeveer 1% **ambidexter**.
+
+**Myeline** komt nu vooral tussen de thalamus en de prefrontale cortex. Daardoor denkt het kind sneller.
+
+**Motoriek**
+- Grof: lopen, huppelen, dansen, gooien, fietsen met zijwieltjes.
+- Fijn: knippen, plakken, puzzelen, met een vork eten, een jas aandoen.
+
+N: Broca = babbelen. Wernicke = weten wat er gezegd wordt.
+? Een vrouw begrijpt alles, maar krijgt na een hersenletsel geen zin meer gezegd. Welk gebied is geraakt?
++ Gebied van Broca
+x Gebied van Wernicke | Dan zou ze taal niet begrijpen.
+x Corpus callosum | Dat verbindt de hersenhelften.
+! Broca zorgt voor het produceren van taal.
+? Welke hersenhelft stuurt de linkerhand?
++ De rechterhelft
+x De linkerhelft | Die stuurt de rechterkant.
+x Beide evenveel | De aansturing is gekruist.
+! Elke helft stuurt de andere kant van het lichaam.
+
+# 5 | tekenen | Tekenen in zes stappen | 5.1.2, p. 230-233
+K: Een kind gaat van krabbelen voor de lol naar tekenen wat het echt ziet.
+| Leeftijd | Fase | Wat doet het kind? |
+| 2 jaar | Krabbelstadium | Krabbelt om te bewegen |
+| Derde levensjaar | Toevallig realisme | Krabbelt eerst, geeft daarna een naam |
+| 3-4 jaar | Mislukt realisme | Heeft een plan, maar het lukt niet |
+| 4 jaar | Kopvoeter | Groot hoofd met benen eraan |
+| 5-6 jaar | Verstandelijk realisme | Tekent wat het weet |
+| 8-9 jaar | Visueel realisme | Tekent wat het ziet |
+
+Tekenen vraagt veel tegelijk: motoriek, denken, fantasie, gevoel en ruimtelijk inzicht.
+N: Bij toevallig realisme komt de naam **na** het krabbelen. Bij mislukt realisme is er **vooraf** een plan.
+? Een kind tekent een huis en je ziet zowel de voorkant als het bed binnen. Welke fase?
++ Verstandelijk realisme
+x Visueel realisme | Dan tekent het enkel wat je echt kan zien.
+x Mislukt realisme | De tekening is net goed gelukt en herkenbaar.
+! Het tekent wat het weet: binnen staat een bed.
+? "Kijk, een poes!" zegt een kind nadat het wat gekrabbeld heeft. Welke fase?
++ Toevallig realisme
+x Krabbelstadium | Dan geeft het er geen betekenis aan.
+x Mislukt realisme | Dan wist het vooraf al wat het ging tekenen.
+! De betekenis komt achteraf.
+
+# 5 | denken | Denken op het zicht | 5.2.1 en 5.2.2, p. 233-241
+K: De kleuter gelooft wat hij ziet en let op één ding tegelijk.
+**Waarnemen** wordt nauwkeuriger, maar b en d of p en q verwisselen blijft normaal. Daarom is echt leren lezen nog te vroeg.
+
+De kleuter denkt nog steeds preoperationeel. **Intuïtief denken** is oordelen op hoe iets eruitziet.
+
+**Conservatieproeven**: giet water in een smal glas en de kleuter zegt dat er meer is. Drie redenen:
+- **Gecentreerdheid**: hij let op één kenmerk, zoals de hoogte.
+- **Aandacht voor toestanden**: hij ziet begin en einde, niet het gieten zelf.
+- **Onomkeerbaarheid**: hij kan het in gedachten niet terugdraaien.
+
+**Klasseninclusie** lukt ook niet. Zijn er 5 rozen en 2 tulpen, dan zegt hij dat er meer rozen zijn dan bloemen.
+
+**Egocentrisch denken**: zijn ogen dicht, dus jij ziet hem niet. De **Theory of Mind** groeit nog. Bij **Wimmer en Perner** verplaatst B een voorwerp terwijl A weg is. Waar zoekt A?
+| Leeftijd | Hoe vaak juist? |
+| 3-4 jaar | Meestal fout |
+| 4-6 jaar | 57% |
+| 6-9 jaar | 86% |
+
+N: Gecentreerdheid gaat over één kenmerk zien. Egocentrisme gaat over één perspectief zien.
+? Een kleuter zegt dat een uitgerekte rij snoepjes er meer bevat. Waarop let hij?
++ Enkel op de lengte van de rij
+x Op lengte en tussenruimte samen | Dat is decentratie, van het schoolkind.
+x Op het verschuiven zelf | Net daar heeft hij geen oog voor.
+! Dat is gecentreerdheid.
+? "Er zijn meer rode blokken dan blokken." Wat lukt nog niet?
++ Klasseninclusie
+x Rolneming | Dat gaat over het perspectief van een ander.
+x Vormdiscriminatie | Hij ziet de vormen goed.
+! Hij snapt niet dat rode blokken ook blokken zijn.
+
+# 5 | steun | Kritiek op Piaget, geheugen, fantasie en taal | 5.2.2 tot 5.2.5, p. 241-248
+K: Kleuters kunnen met hulp meer dan Piaget dacht.
+**Kritiek op Piaget**
+- Kleuters tonen soms wel **rolneming**: ze nemen een snoepje als papa niet kijkt.
+- Na een korte training slagen ze wel. Het is misschien **aangeleerde rigiditeit**, geen grens van de hersenen.
+- De omgeving maakt een groot verschil. Denk aan de **zone van naaste ontwikkeling** van Vygotsky.
+
+Dat idee leidde in de VS tot het **Head Start Program**, met **Sesamstraat** als bekendste resultaat. Kansarme kinderen leerden er echt van.
+
+**Geheugen.** Kinderamnesie verdwijnt stilaan. Kleuters onthouden **scripts** (hoe een verjaardag verloopt) beter dan losse weetjes. Moeilijk blijven: complexe plaatjes, concentratie en een klein werkgeheugen.
+
+**Fantasie.** Fantasie- en rollenspel helpen om iets moeilijks de baas te worden. Sprookjes werken goed: goed en kwaad zijn duidelijk, er zit een moraal in en het voelt veilig.
+
+**Taal.** Zo'n 8 nieuwe woorden per dag, op het einde ongeveer 14.000. Fouten als "ik loopte" tonen net dat het kind de regel kent. Met het verzonnen woord **wug** maken kleuters zelf het meervoud "wugs".
+N: "Ik loopte" is geen achteruitgang, maar taalinzicht: de regel wordt te ver doorgetrokken.
+? Een juf helpt eerst mee met knippen en laat stilaan los. Wat doet ze?
++ Scaffolding
+x Fast mapping | Dat is snel woorden leren.
+x Conservatie | Dat is weten dat een hoeveelheid gelijk blijft.
+! Ze geeft tijdelijke steun en bouwt die af.
+? Wat bewijst het wug-experiment?
++ Kleuters kennen taalregels
+x Kleuters hebben een groot woordgeheugen | Het woord bestaat niet, dus onthouden helpt niet.
+x Kleuters imiteren hun ouders | Ze hebben "wugs" nooit gehoord.
+! Ze passen de regel toe op een nieuw woord.
+
+# 5 | gevoel | Gevoel en zelfbeeld | 5.3.1 tot 5.3.3, p. 248-253
+K: De kleuter leert zijn gevoelens beheersen en ziet zichzelf nog te rooskleurig.
+**Freud**: oedipale (of fallische) fase. Het geweten ontstaat. **Erikson**: initiatief tegenover schuldgevoel.
+
+**Emoties.** Nieuw zijn teleurstelling, rivaliteit, medelijden en empathie. De kleuter kan iemand troosten en zijn eigen gevoel al wat verbergen. Dat heet **emotionele zelfregulatie**.
+
+**Het ik**
+| Begrip | Vraag | Bij de kleuter |
+| Zelfconcept | Wie ben ik? | Oppervlakkig: "Ik heb een rode fiets" |
+| Zelfwaardegevoel | Wat kan ik? | Onrealistisch positief: "Ik kan alles" |
+
+Dat overschatten heeft een voordeel: hij durft veel. Het nadeel is frustratie en soms faalangst. Zijn **taakrijpheid** is nog laag: een taak beginnen én goed afwerken is moeilijk.
+
+**Geslachtsidentiteit** is nog simpel. Een man met een rok is voor hem een vrouw, want hij let op één kenmerk. Meisjes spelen vanaf 2 jaar liever met meisjes, jongens vanaf 3 jaar met jongens. Hormonen, ouders, vrienden en speelgoed spelen mee.
+N: Zelfconcept beschrijft, zelfwaardegevoel beoordeelt.
+? "Ik heb lang haar en een trampoline." Waarvan is dit een voorbeeld?
++ Zelfconcept
+x Zelfwaardegevoel | Dan zou ze zeggen hoe goed ze is.
+x Ik-ideaal | Dat is wie je wil worden.
+! Ze beschrijft zichzelf met zichtbare dingen en bezit.
+? Waarom wordt een man met een rok voor een kleuter een vrouw?
++ Door gecentreerd denken
+x Door magisch denken | Hij denkt niet dat hij het veroorzaakt.
+x Door animisme | Dat gaat over levenloze dingen.
+! Hij let op één opvallend kenmerk.
+
+# 5 | spel | Spel, vriendjes en geweten | 5.3.3, p. 253-256
+K: De kleuter gaat echt samenspelen en neemt de regels van zijn ouders over.
+**Van naast elkaar naar samen:**
+| Spel | Wat gebeurt er? |
+| Associatief spel | Elk zijn eigen spel, maar speelgoed en reacties delen |
+| Coöperatief spel | Met hetzelfde spelen, met wat overleg |
+| Samenspel | Samen in één verhaal met rollen |
+
+Functiespel blijft ook bestaan. Vriendschapjes zijn een oefening in sociale vaardigheden.
+
+**Geweten**
+- Peuter: stout geeft straf, flink geeft beloning.
+- Kleuter: hij neemt de normen over, maar enkel omdat mama het zegt. Dat is een **spiegelgeweten** of heteronome moraal.
+
+Hij gelooft in **immanente rechtvaardigheid**: ik was stout, dus viel ik. Dat is een voorbeeld van fenomenistische causaliteit, een verband dat er niet is.
+N: Spiegelgeweten is kleuter. Spiegelstadium is peuter. Sociale spiegel is schoolkind.
+? "Jij bent de dokter, ik ben ziek en Noor belt de ambulance." Welk spel is dit?
++ Samenspel
+x Associatief spel | Dan deelt men speelgoed, maar geen verhaal.
+x Parallelspel | Dan speelt men naast elkaar.
+! Er zijn rollen in één gezamenlijk verhaal.
+? Een kleuter struikelt en zegt: "Omdat ik daarnet een koek pikte." Wat is dat?
++ Immanente rechtvaardigheid
+x Autonome moraal | Dan weegt hij de bedoeling af.
+x Reactievorming | Dat is een afweermechanisme.
+! Hij gelooft dat de straf vanzelf komt.

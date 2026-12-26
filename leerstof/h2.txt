@@ -1,0 +1,185 @@
+# 2 | stadia | Van eicel tot baby | 2.1.1, p. 86-90
+K: Een zwangerschap duurt 38 weken na de conceptie en heeft drie stadia.
+De bevruchte eicel heet **zygote**. Ze sluit zich meteen af, begint te delen en reist naar de baarmoeder.
+| Stadium | Wanneer | Wat gebeurt er? |
+| Kiemstadium (germinaal) | Week 0-2 | Cellen delen zich, de morula nestelt zich in |
+| Embryonaal stadium | Week 2-8 | Alle organen worden aangelegd |
+| Foetaal stadium | Week 8-38 | De organen beginnen te werken en groeien |
+
+**Kiemstadium.** Het klompje wordt een hol bolletje, de **blastocyst**. De buitenste laag (**trofoblast**) wordt de placenta. De binnenste laag (**embryoblast**) wordt het embryo. Daarna ontstaan drie **kiembladen**: endoderm (binnen), mesoderm (midden) en ectoderm (buiten). De plek van een cel bepaalt wat ze wordt.
+
+**Embryonaal stadium.** De aanleg van de organen heet **organogenese**. Dit is de gevoeligste periode. Ook placenta, navelstreng en vruchtwaterzak ontstaan nu.
+
+**Foetaal stadium.** Geslachtsdifferentiatie. Rond week 15 à 16 voelt de moeder beweging, wat de band versterkt. Rond week 24 à 26 kan een baby overleven bij een vroeggeboorte. In het laatste trimester komt er vooral gewicht bij.
+N: Organen worden aangelegd in het embryonaal stadium. Ze leren werken in het foetaal stadium.
+? In welk stadium is schade door een stof het gevaarlijkst voor de aanleg van organen?
++ Embryonaal stadium
+x Kiemstadium | Dan delen de cellen en nestelen ze zich in.
+x Foetaal stadium | Dan zijn de organen al aangelegd.
+! Organogenese gebeurt tussen week 2 en 8.
+? Wat groeit uit de trofoblast?
++ De placenta
+x Het embryo | Dat komt uit de embryoblast.
+x Het zenuwstelsel | Dat komt uit een kiemblad van het embryo.
+! Trofoblast is de buitenste laag.
+
+# 2 | testen | Prenataal onderzoek | 2.1.2, p. 90-92
+K: Sommige testen zijn veilig, andere gaan in het lichaam en houden een risico in.
+| Test | Hoe? | Wat zoek je? |
+| Echoscopie | Geluidsgolven, elk trimester (ook 3D en 4D) | Groei en bouw van de baby |
+| Nekplooimeting | Echo van de nek | Screening op chromosoomafwijkingen |
+| NIPT | Bloed van de moeder | Chromosoomafwijkingen |
+| Vruchtwaterpunctie | Naald in het vruchtwater | Genetische afwijkingen |
+| Vlokkentest | Stukje van de moederkoek | Afwijkingen, risicovol |
+| Foetoscopie | Minicamera in de baarmoeder | De foetus rechtstreeks bekijken |
+
+N: De N van NIPT staat voor niet-invasief: er gaat niets in de baarmoeder. Een vruchtwaterpunctie en een vlokkentest zijn wel invasief.
+? Welke test gebeurt met een bloedstaal van de moeder?
++ NIPT
+x Vlokkentest | Daarvoor neem je weefsel van de moederkoek.
+x Nekplooimeting | Dat is een echo.
+! NIPT is een niet-invasieve test via het bloed.
+? Welke test is het meest risicovol?
++ Vlokkentest
+x Doppleronderzoek | Dat is een vorm van echo.
+x NIPT | Enkel een bloedafname.
+! Er wordt weefsel van de moederkoek weggenomen.
+
+# 2 | infecties | Schadelijk: infecties, bloed en medicatie | 2.1.3, p. 92-96
+K: De placenta beschermt goed, maar houdt niet alles tegen.
+| Infectie | Hoe krijg je het? | Gevolg voor het kind |
+| Rubella | Besmetting, te voorkomen met vaccin | Blind, doof, hartproblemen, zenuwstelsel |
+| Toxoplasmose | Rauw vlees, ongewassen groenten en fruit, huisdieren | Hersen- en oogafwijkingen, doodgeboorte |
+| CMV | Speeksel, snot, besmet speelgoed | Blind, doof, mentale problemen, motorische achterstand |
+| Parvovirus | Zieke kinderen | Bloedarmoede, miskraam, doodgeboorte |
+| Listeriose | Zachte kazen, rauw vlees | Vroeggeboorte of miskraam |
+| HIV | De moeder is besmet | Kind kan seropositief worden, HIV-remmers helpen |
+| Zika | Muggen of besmette partner | Miskraam, te klein hoofd (microcefalie), mentale problemen |
+
+**Resusfactor.** Het probleem ontstaat enkel bij een moeder die **RhD-negatief** is en een **tweede** kind dat RhD-positief is. Na het eerste positieve kind maakte zij antistoffen aan. Die vallen bij het volgende positieve kind de rode bloedcellen aan.
+
+**Medicatie** vermijd je zo veel mogelijk. Twee bekende drama's:
+- **Softenon (thalidomide)**, jaren 50, tegen misselijkheid: baby's met misvormde ledematen.
+- **DES**, jaren 50 tot 70, tegen miskraam: de schade kwam jaren later. Dochters kregen kanker, zonen werden minder vruchtbaar.
+
+N: Softenon toonde de schade meteen bij de geboorte. DES pas veel later.
+? Een RhD-negatieve moeder verwacht haar eerste kind, dat RhD-positief is. Wat is juist?
++ Dit eerste kind loopt normaal geen gevaar
+x Dit kind wordt sowieso ziek | Er zijn nog geen antistoffen aangemaakt.
+x De moeder moet zelf positief worden | Je resusfactor verandert niet.
+! Het probleem ontstaat pas bij een volgend positief kind.
+? Een kleuterjuf is zwanger en veegt vaak snotneuzen af. Waarop moet ze vooral letten?
++ CMV
+x Listeriose | Dat komt via bepaalde kazen en vlees.
+x Zikavirus | Dat komt via muggen of een besmette partner.
+! CMV zit in speeksel en snot van jonge kinderen.
+
+# 2 | levensstijl | Schadelijk: levensstijl, leeftijd en stress | 2.1.3, p. 96-104
+K: Schade kan rechtstreeks zijn, via de stof zelf, of onrechtstreeks, via het gedrag van de moeder.
+- **Alcohol**, rechtstreeks: **FAS** (foetaal alcoholsyndroom), met lagere intelligentie, laag gewicht en typische gelaatstrekken. Onrechtstreeks: slecht eten, weinig zelfzorg, ongevallen.
+- **Drugs**: miskraam, vroeggeboorte, mentale problemen. De baby kan ontwenningsverschijnselen hebben.
+- **Roken**, ook passief roken en vapen: lager geboortegewicht en mentale problemen.
+- **Voeding**: evenwichtig, eventueel foliumzuur. Eten voor twee is een mythe.
+- **Fijnstof en microplastics**: ze raken door de placenta en kunnen organen, immuunsysteem en hersenontwikkeling verstoren.
+
+**Leeftijd.** Ideaal voor de moeder is 25 à 26 jaar. Te jong: het bekken is niet volgroeid en er is meer stress. Te oud: meer kans op chromosoomafwijkingen zoals trisomie 21 (syndroom van Down). Bij een oudere vader daalt de vruchtbaarheid en komen er meer kopieerfouten in de zaadcellen, met meer kans op bijvoorbeeld achondroplasie.
+
+**Stress** gaat niet via zenuwbanen naar het kind, want die verbinding bestaat niet. Wel via stresshormonen zoals cortisol en adrenaline. Later is er meer kans op agressie, hyperactiviteit en zwakke impulscontrole. Goede coping en steun van de omgeving helpen.
+
+**Negatieve gevoelens** over de baby zijn niet abnormaal. Ze schaden het kind niet rechtstreeks, maar kunnen wel stress en minder zorg geven.
+N: Rechtstreeks = de stof raakt de baby. Onrechtstreeks = het loopt via hoe de moeder leeft.
+? Een moeder die veel drinkt, slaat maaltijden over en de baby groeit slecht. Welk soort gevolg is dat?
++ Onrechtstreeks gevolg
+x Rechtstreeks gevolg | Dan zou de alcohol zelf de baby schaden, zoals bij FAS.
+x Genetisch gevolg | Er is niets erfelijks aan de hand.
+! De schade loopt via haar eetgedrag.
+? Hoe bereikt stress van de moeder het kind?
++ Via stresshormonen
+x Via zenuwbanen | Die lopen niet tussen moeder en kind.
+x Via prenatale herinneringen | Die zijn er wellicht niet.
+! Cortisol en adrenaline geraken wel tot bij het kind.
+
+# 2 | beleven | Wat beleeft een foetus? | 2.2, p. 104-109
+K: Er gebeurt al iets, maar het zijn gewaarwordingen, geen bewuste gedachten.
+**Bewegen.** Organen werken al. Er zijn spontane bewegingen, die op het einde afnemen door plaatsgebrek, en uitgelokte bewegingen zoals de grijpreflex en de zoekreflex. Tot de derde maand is de reflex omgekeerd. De houding gaat van zwevende astronaut naar de typische foetushouding.
+
+**Zintuigen.**
+- **Gehoor** is goed geoefend: hartslag, darmen en de stem van mama.
+- **Zicht** is weinig geoefend: pas op het einde komt er wat licht door.
+- **Pijn** wordt wellicht zelfs sterker gevoeld. Toch opereerde men baby's tot in de jaren 80 onverdoofd.
+
+**Leren.** In het laatste trimester is er al **habituatie**: wennen aan een prikkel die steeds terugkomt.
+
+**Bewustzijn.** Foetussen slapen en dromen wellicht. Echte herinneringen of bewuste gedachten zijn er waarschijnlijk niet.
+N: Een gewaarwording is iets voelen. Een waarneming is er ook betekenis aan geven. In de baarmoeder gaat het om het eerste.
+? Een foetus schrikt eerst van een geluid, maar na tien keer niet meer. Hoe heet dit?
++ Habituatie
+x Klassieke conditionering | Daar koppel je twee prikkels aan elkaar.
+x Uitgestelde imitatie | Dat is later iets nadoen.
+! De reactie neemt af door herhaling.
+? Welk zintuig is bij de geboorte het minst geoefend?
++ Zicht
+x Gehoor | Er is veel te horen in de baarmoeder.
+x Tast | De foetus raakt zichzelf en de baarmoeder aan.
+! In de baarmoeder is het bijna donker.
+
+# 2 | bevalling | De bevalling en geboortegewicht | 2.3, p. 109-114
+K: Een bevalling verloopt in drie fasen en is op tijd vanaf 37 weken.
+| Naam | Wanneer geboren? |
+| Extreem prematuur | Voor 28 weken |
+| Zeer prematuur | Voor 32 weken |
+| Prematuur | Voor 37 weken |
+| À terme | Vanaf 37 weken |
+| Postmatuur | Na 42 weken |
+
+De hormonen **oxytocine** en **CRH** zetten de bevalling in gang. Na de voorweeën volgen:
+1. **Ontsluitingsfase (arbeidsfase)**: 8 à 14 uur bij een eerste kind, 4 à 6 uur bij een volgend.
+2. **Uitdrijvingsfase**: ongeveer 1,5 uur, soms met een knip (**episiotomie**).
+3. **Nageboorte**: navelstreng, placenta en vruchtwaterzak.
+
+De binding (**bonding**) begint meteen na de geboorte.
+
+**Gewicht.** Een pasgeborene (**neonatus**) weegt gemiddeld 3,3 kg en meet 50 cm. Onder 2,5 kg heet het **dysmatuur**, onder 1,5 kg is het heel laag.
+
+Een te licht kind ligt vaak in een **couveuse**: steriel, warm en bewaakt. Het nadeel is minder contact, wat de binding moeilijker maakt. Daarom is er **skinnen** of de **kangoeroemethode**: huid op huid.
+N: Prematuur gaat over de tijd. Dysmatuur gaat over het gewicht.
+? Een baby komt na 39 weken en weegt 2,3 kg. Wat is hij?
++ À terme en dysmatuur
+x Prematuur en dysmatuur | Hij is na 37 weken geboren, dus op tijd.
+x Postmatuur en dysmatuur | Postmatuur is pas na 42 weken.
+! 39 weken is op tijd, 2,3 kg is te licht.
+? Welke fase duurt bij een eerste kind het langst?
++ De ontsluitingsfase
+x De uitdrijvingsfase | Die duurt ongeveer anderhalf uur.
+x De nageboorte | Dat is het korte einde.
+! Reken op 8 à 14 uur.
+
+# 2 | nazorg | Na de bevalling | 2.4, p. 114-119
+K: De baby wordt meteen gecontroleerd, en ook de moeder heeft zorg nodig.
+**APGAR-score**, na 1 en na 5 minuten (soms na 10):
+- 7 tot 10: goed, bij ongeveer 90% van de baby's
+- 4 tot 7: hulp bij het ademen
+- onder 4: meteen verdere medische hulp
+
+De baby wordt pas na 1 à 2 dagen gewassen, om de beschermende **vernix** te laten zitten. De **hielprik** volgt na 2 à 4 dagen en spoort zeldzame aandoeningen op.
+
+**Somber na de geboorte:**
+| | Hoe vaak? | Kenmerken |
+| Babyblues | Veel | Mild en tijdelijk |
+| Postnatale depressie | Ongeveer 10% | Moeder reageert minder op haar kind, hechting lijdt |
+| Postpartumpsychose | 1 à 2 op 1000 | Verward, wanen, hallucinaties, lijkt op bipolaire stoornis, dringend |
+
+Begint de depressie al tijdens de zwangerschap, dan heet ze **perinataal**. Ook vaders hebben iets meer kans op een depressie.
+
+**De omgeving telt.** De partner steunt lichamelijk en emotioneel. Partnergeweld stijgt soms net tijdens de zwangerschap, vooral bij tienerzwangerschappen en ongewenste zwangerschappen. Seks mag, tenzij een arts het afraadt of een van beiden het onprettig vindt.
+N: Perinataal loopt van tijdens de zwangerschap tot kort erna. Postnataal is erna.
+? Een moeder heeft drie dagen na de bevalling huilbuien, maar zorgt goed voor haar baby. Wat past best?
++ Babyblues
+x Postnatale depressie | Die is zwaarder en houdt aan.
+x Postpartumpsychose | Dan is ze verward of heeft ze wanen.
+! Mild, tijdelijk en ze blijft functioneren.
+? Een baby krijgt na 1 minuut een APGAR-score van 5. Wat is nodig?
++ Hulp bij het ademen
+x Niets, dit is normaal | Dat geldt vanaf 7.
+x Een couveuse voor een week | De score beslist daar niet over.
+! Tussen 4 en 7 helpt men bij de ademhaling.

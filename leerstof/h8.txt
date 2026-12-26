@@ -1,0 +1,224 @@
+# 8 | fase | Volwassen: top en eerste daling | Inleiding H8, 8.1.1 en 8.1.2, p. 343-355
+K: De langste fase, van 22 tot 65 jaar: je piekt, en daarna begint de eerste daling.
+| Deelfase | Leeftijd |
+| Jongvolwassenheid | 22 tot 30 à 35 jaar |
+| Middenvolwassenheid | 30 à 35 tot 45 à 50 jaar |
+| Late volwassenheid | 45 à 50 tot 65 jaar |
+
+De grenzen zijn afspraken en schuiven op.
+
+**Zintuigen gaan achteruit in deze volgorde**
+| Zintuig | Vanaf | Wat gebeurt er? |
+| Zicht | 40 à 45 jaar | **Presbyopie**: dichtbij lezen wordt moeilijk, de lens wordt stijver |
+| Smaak | 60 jaar | Minder smaakpapillen en speeksel |
+| Geur | 70 jaar | Zenuwuiteinden slijten, minder slijm |
+
+Bij het gehoor verdwijnen eerst de hoge tonen. **Tinnitus** is een fantoomgeluid, vaak door te veel lawaai.
+
+**Sportieve piek**
+- techniek en soepelheid: late adolescentie
+- uithouding: rond 30 jaar
+- kracht: rond 40 jaar
+
+**Bewegen.** 1 op 3 beweegt te weinig. Een half uur per dag kan al volstaan.
+
+**Blue zones** zijn plekken waar mensen opvallend lang leven. Ze bewegen veel, hebben weinig stress, eten lokaal en zorgen voor elkaar.
+N: Smaak gaat achteruit vóór geur: eerst 60, dan 70.
+? Een man van 44 houdt zijn krant steeds verder weg. Wat heeft hij wellicht?
++ Presbyopie
+x Glaucoom | Dat gaat over te hoge druk in het oog.
+x Tinnitus | Dat gaat over het gehoor.
+! De ooglens wordt minder soepel.
+? Op welke leeftijd pieken krachtsporters ongeveer?
++ 40 jaar
+x 30 jaar | Dan pieken uithoudingssporten.
+x 20 jaar | Dan pieken techniek en behendigheid.
+! Kracht piekt het laatst.
+
+# 8 | gezond | Gezondheid en hormonen | 8.1.2 en 8.1.3, p. 354-361
+K: Risico's stijgen, dus vroeg controleren helpt. Hormonen dalen bij vrouwen plots, bij mannen traag.
+**Eten.** In de voedingsdriehoek staat het belangrijkste **bovenaan**: water, dan veel planten.
+
+**Controles**
+| Wat? | Vanaf | Hoe vaak? |
+| Baarmoederhalskanker | 25 jaar | Om de 3 jaar |
+| Glaucoom | 40 jaar | Om de 3 à 4 jaar |
+| Borstkanker | 50 jaar | Om de 2 jaar |
+| Cholesterol en bloeddruk | 50 jaar | Om de 5 jaar |
+| Prostaatkanker | 50 jaar | Laten testen |
+| Osteoporose | 50 (vrouw), 55 (man) | Regelmatig |
+| Dikkedarmkanker | 56 jaar | Om de 2 jaar |
+| Griep, covid, pneumokokken | 65 jaar | Vaccin, best jaarlijks |
+
+Een algemene controle zonder klachten is voor 65 jaar niet nodig: je riskeert **vals positieven**.
+
+**Vrouwen**
+- **PMS**: klachten in de dagen voor de menstruatie. **PMDD** is de ernstige vorm.
+- **Climacterium** (overgang, perimenopauze): rond 45 jaar, duurt 5 à 10 jaar. Opvliegers, slecht slapen, wisselend libido.
+- **Menopauze**: vanaf één jaar na de laatste menstruatie, gemiddeld 51 jaar. Oestrogeen daalt plots, met later kans op botontkalking. Het blijft vaak taboe.
+
+**Mannen**
+- **Penopauze (andropauze)**: het testosteron daalt geleidelijk. Je blijft vruchtbaar.
+
+N: Climacterium is de hele overgang. Menopauze is het punt één jaar na de laatste menstruatie.
+? Een vrouw van 47 heeft nog onregelmatige menstruaties en opvliegers. In welke periode zit ze?
++ Climacterium
+x Menopauze | Dan is ze al een jaar niet meer ongesteld.
+x PMDD | Dat hangt samen met de dagen voor de menstruatie.
+! De overgang loopt al jaren voor de laatste menstruatie.
+? Wat is het grote verschil tussen menopauze en penopauze?
++ Bij de man stopt de vruchtbaarheid niet
+x Bij de man daalt geen enkel hormoon | Het testosteron daalt wel, maar traag.
+x Bij de man begint het voor zijn twintigste | De daling komt pas in de volwassenheid.
+! De daling verloopt bij mannen geleidelijk.
+
+# 8 | denken | Denken en intelligentie | 8.2, p. 361-369
+K: Je redeneert wat trager, maar je weet steeds meer en denkt praktischer.
+De hersenen zijn gerijpt rond 22 à 24 jaar. Echt multitasken kan het brein niet.
+
+**Postformeel denken**: logica plus gevoel plus wat praktisch haalbaar is. Niet iedereen bereikt het. **Labouvie-Vief** vroeg: Mary dreigt John te verlaten als hij nog eens dronken is, en het gebeurt. Jongeren zeggen dat ze vertrekt. Volwassenen zeggen: dat hangt ervan af.
+
+**Nieuwe interesses.** Wat je als kind haatte, zoals geschiedenis, wordt nu leuk. Een mogelijke uitleg is **overrechtvaardiging**: krijg je punten of een beloning, dan verdwijnt je eigen plezier.
+
+**Intelligentie** is problemen kunnen oplossen.
+| | Vloeiend | Gekristalliseerd |
+| Wat? | Redeneren, nieuwe info verwerken | Kennis, woordenschat, ervaring |
+| Evolutie | Daalt al vanaf jongvolwassen leeftijd | Blijft lang groeien |
+
+**Flynn-effect**: elke 10 jaar steeg het gemiddelde IQ met ongeveer 3 punten, dankzij betere school, voeding en gezondheid. Nu valt dat stil, misschien keert het zelfs om (**reverse Flynn**). Ouderen scoren lager, maar dat komt ook door minder scholing en door de vraagstelling.
+N: Vloeiend is snel nadenken. Gekristalliseerd is wat al vastzit in je hoofd.
+? Oma verslaat iedereen in een kruiswoordraadsel, maar een nieuwe app leert ze traag. Wat is er sterk bij haar?
++ Gekristalliseerde intelligentie
+x Vloeiende intelligentie | Die is nodig voor de nieuwe app.
+x Formeel-operationeel denken | Dat is een denkstadium, geen soort intelligentie.
+! Woordenschat en kennis blijven lang groeien.
+? Een kind las graag, tot het per boek geld kreeg. Nu leest het niet meer zonder. Wat is dat?
++ Overrechtvaardiging
+x Aangeleerde hulpeloosheid | Dan gelooft het dat niets helpt.
+x Klassieke conditionering | Dat koppelt twee prikkels.
+! De beloning verdringt de eigen zin.
+
+# 8 | identiteit | Identiteit, generaties en persoonlijkheid | 8.3.1 en 8.3.2, p. 369-377
+K: Je persoonlijkheid ligt grotendeels vast, en je generatie kleurt wie je bent.
+**Erikson in hoofdstuk 8**
+| Leeftijd | Kernconflict | Kern |
+| 18-40 jaar | Intimiteit vs. isolement | Je binden, wederkerig, met passie |
+| 40-65 jaar | Generativiteit vs. stagnatie | Zorgen voor wie na jou komt |
+
+Kritiek: hij vergeet singles, homoseksuele en kinderloze koppels. Freud zegt over de volwassenheid niets meer.
+
+**Generaties**
+| Naam | Geboren | Typisch |
+| Silent generation | 1925-1945 | Jong trouwen, werken, seks is taboe |
+| Babyboomers | 1946-1964 | Seksuele vrijheid, los van de Kerk, carrière |
+| Generatie X | 1965-1979 | Individualistisch, privacy, eerste gsm |
+| Millennials (Y) | 1980-1994 | Heel divers, zorgeloze jeugd, later somberder |
+| Generatie Z | 1995-2012 | Digitaal, influencers, vaker eenzaam |
+| Generatie Alfa | vanaf 2013 | AI, "polars" |
+
+**Persoonlijkheid** is stabiel over tijd en situaties, deels aangeboren en deels aangeleerd. De **Big Five** vormen in het Engels het woord **OCEAN**:
+- **Openheid**: nieuwsgierig en tolerant
+- **Consciëntieusheid**: ijverig en stipt
+- **Extraversie**: uitbundig
+- **Aangenaamheid**: vriendelijk en behulpzaam
+- **Neuroticisme**: snel overspoeld door emoties
+
+**Midlifecrisis**: "Is dit het nu?" Lang niet iedereen maakt ze mee.
+N: Hoofdstuk 1 geeft bij Erikson 18-35 en 35-65 jaar. Hoofdstuk 8 geeft 18-40 en 40-65 jaar.
+? Een vrouw van 52 begeleidt jonge collega's en vindt daar voldoening in. Wat toont ze?
++ Generativiteit
+x Intimiteit | Dat gaat over je binden aan een ander.
+x Ego-integriteit | Dat is terugblikken in de ouderdom.
+! Ze geeft iets door aan de volgende generatie.
+? Iemand is altijd op tijd, werkt hard en maakt alles af. Welke trek scoort hoog?
++ Consciëntieusheid
+x Aangenaamheid | Dat gaat over vriendelijk zijn voor anderen.
+x Extraversie | Dat gaat over uitbundig zijn.
+! Plichtsbewust en stipt.
+
+# 8 | liefde | Liefde en relaties | 8.3.3, p. 377-381
+K: Liefde bestaat uit intimiteit, passie en verbintenis.
+**Sternberg: triangulair model.** Intimiteit is nabijheid. Passie is aantrekking. Verbintenis is ervoor kiezen samen te blijven.
+| Soort | Intimiteit | Passie | Verbintenis |
+| Aardig vinden | ja | | |
+| Uitzinnigheid | | ja | |
+| Lege liefde | | | ja |
+| Romantische liefde | ja | ja | |
+| Kameraadschappelijke liefde | ja | | ja |
+| Onbenullige liefde | | ja | ja |
+| Volmaakte liefde | ja | ja | ja |
+
+Geen van de drie? Dan is er geen liefde. Dat maakt 8 soorten.
+
+**Waarom botsen koppels?**
+- **Territoriumschending**: iemand komt aan jouw terrein. Dat kan een plek zijn, maar ook jouw taak, jouw opvoeding of jouw vrienden. Oplossing: rustig je grens aangeven en afspraken maken.
+- **Communicatieproblemen**: je ziet je eigen patroon niet. Een therapeut kiest geen kant, maar toont het patroon.
+
+**Seksualiteit** hangt samen met je generatie: taboe bij de silent generation, bevrijding bij de babyboomers, soms een onrealistisch beeld door porno bij generatie Z.
+N: Romantisch = intiem en passie, zonder belofte. Kameraadschappelijk = intiem en belofte, zonder vuur.
+? Een koppel is 40 jaar samen, beste vrienden, maar zonder seksuele spanning. Welke liefde?
++ Kameraadschappelijke liefde
+x Romantische liefde | Dan is er wel passie.
+x Lege liefde | Dan is er enkel verbintenis, geen nabijheid.
+! Intimiteit en verbintenis, zonder passie.
+? Twee mensen trouwen na drie weken vol passie, maar kennen elkaar amper. Welke liefde?
++ Onbenullige liefde
+x Uitzinnigheid | Dan is er enkel passie, zonder verbintenis.
+x Volmaakte liefde | Dan is er ook intimiteit.
+! Passie en verbintenis, zonder intimiteit.
+
+# 8 | opvoeden | Opvoeden | 8.3.3, p. 381-386
+K: Goed opvoeden is duidelijke eisen stellen én warm zijn.
+Een echt moeder- of vaderinstinct is niet bewezen. Wel smelten we van een baby, en praten we vanzelf in **motherese** (babytaal). Je mag fouten maken: **good enough**.
+
+**Baumrind: twee vragen, vier stijlen**
+| | Veel aandacht voor het kind | Weinig aandacht voor het kind |
+| Hoge eisen | **Gezaghebbend**: streng met uitleg | **Autoritair**: mijn wil is wet |
+| Lage eisen | **Permissief**: je bent een vriend | **Onverschillig**: je bent er nauwelijks |
+
+**Haim Omer: nieuwe autoriteit.** Kracht in plaats van macht, met verbinding en een netwerk. De **waakzame zorg** heeft drie niveaus:
+1. **Basis**: betrokken zijn en praten.
+2. **Verhoogde zorg**: zien waarmee het kind worstelt en er zijn.
+3. **Geweldloos verzet**: bij ernstige problemen een duidelijke grens stellen en je netwerk inschakelen, zonder dreigen of dwingen.
+
+De ouder is een **anker**. Wordt de zee ruwer, dan span je het touw wat strakker.
+
+**Als kinderen vertrekken**
+- **Legenestsyndroom**: leegte en somberheid, of net nieuwe vrijheid.
+- **Sandwichgeneratie**: tegelijk zorgen voor je kinderen en je ouders.
+
+N: Gezaghebbend heet ook autoritatief en is met overleg. Autoritair is zonder overleg.
+? "In dit huis is bedtijd 21 uur. Ik leg uit waarom, en in het weekend kunnen we overleggen." Welke stijl?
++ Gezaghebbend
+x Autoritair | Dan is er geen uitleg of overleg.
+x Permissief | Dan zijn er weinig regels.
+! Hoge eisen, met aandacht voor het kind.
+? Een zoon gebruikt drugs. Zijn ouders vragen familie en vrienden om mee te steunen en stellen een grens, zonder te dreigen. Wat is dit?
++ Geweldloos verzet
+x Verhoogde zorg | Dat is het niveau ervoor, zonder heel het netwerk.
+x Autoritair opvoeden | Dan zouden ze dwingen.
+! Het derde niveau van waakzame zorg.
+
+# 8 | werk | Werk | 8.3.3, p. 386-390
+K: We werken niet enkel voor geld, maar ook voor contact, uitdaging en groei.
+Mensen zoeken in hun job:
+- goede relaties, **horizontaal** (collega's) en **verticaal** (met de baas)
+- uitdaging en verantwoordelijkheid
+- creativiteit en ontplooiing
+
+**Carrière** is een statussymbool geworden. Het probleem is dat het als een verplichting voelt.
+
+**Albert Ellis** noemt zulke dwingende gedachten **musturbations**: ik móét promotie maken, ik móét het perfect doen. Ze maken je zelden gelukkig.
+
+De **zelfdeterminatietheorie** uit hoofdstuk 6 geldt ook hier. Een goede job geeft autonomie, verbondenheid en competentie.
+N: Horizontaal is op hetzelfde niveau. Verticaal is tussen leidinggevende en medewerker.
+? "Ik moet voor mijn dertigste teamleider zijn, anders ben ik mislukt." Hoe noemt Ellis dat?
++ Een musturbation
+x Een midlifecrisis | Dat is twijfelen halverwege het leven.
+x Een behoeftefrustratie | Dan werkt iemand anders je tegen.
+! Een dwingende moet-gedachte.
+? Een zorgverlener mag zelf haar planning maken, maar voelt zich alleen in het team. Welke behoefte ontbreekt?
++ Verbondenheid
+x Autonomie | Die heeft ze net wel.
+x Competentie | Daarover zegt de vraag niets.
+! Ze hoort er niet bij.

@@ -1,0 +1,209 @@
+# 6 | motivatie | Wat heeft een schoolkind nodig? | Inleiding H6, p. 257-261
+K: Volgens Deci en Ryan heeft elk mens autonomie, verbondenheid en competentie nodig.
+De **zelfdeterminatietheorie** noemt drie basisbehoeften. Ezelsbrug: **ABC**, met de B van verBondenheid.
+| Behoefte | In gewone taal | Op school |
+| Autonomie | Ik mag mee beslissen | Zelf kiezen wanneer je huiswerk maakt |
+| Verbondenheid | Ik hoor erbij | Vrienden en een goede klassfeer |
+| Competentie | Ik kan het | De les begrijpen |
+
+Er kan op twee manieren iets mislopen:
+- **Behoeftedeprivatie**: er ontbreekt iets. Een kind vindt moeilijk vrienden.
+- **Behoeftefrustratie**: iemand werkt je actief tegen. Een kind wordt gepest. Dat kan leiden tot vijandigheid of psychische problemen.
+
+N: Deprivatie is een lege tank. Frustratie is iemand die er een gat in boort.
+? De leerkracht maakt een kind telkens belachelijk als het antwoordt. Wat is dit?
++ Behoeftefrustratie
+x Behoeftedeprivatie | Dan ontbreekt iets, zonder actieve tegenwerking.
+x Aangeleerde hulpeloosheid | Dat kan een gevolg zijn, maar beschrijft niet wat de leerkracht doet.
+! Zijn gevoel van competentie wordt actief ondergraven.
+? Kinderen mogen zelf hun projectthema kiezen. Welke behoefte wordt vooral gevoed?
++ Autonomie
+x Competentie | Dat gaat over iets kunnen.
+x Verbondenheid | Dat gaat over erbij horen.
+! Ze krijgen zeggenschap.
+
+# 6 | lichaam | Lichaam en hersenen | 6.1, p. 261-266
+K: Het kind wordt sterker en handiger, maar schat gevaar nog slecht in.
+**Lichaam.** Meer spieren, steviger botten, tandenwissel en veel energie door **oxidatie-enzymen**. Ongeveer 8% heeft obesitas, vaak met een oorzaak die vroeger ligt.
+
+**Kugel: drie delen van het lichaamsschema**
+| Begrip | Kern | Voorbeeld |
+| Lichaamsbesef | Weten | Mijn arm hangt achter mijn rug |
+| Lichaamsidee | Oordelen | Ik ben te klein, ik ben goed in voetbal |
+| Lichaamsplan | Automatisch doen | Fietsen zonder nadenken |
+
+**Hersenen.** Waarnemen is volgroeid. De **executieve functies** (beslissen, impulsen remmen) groeien nog, vooral in de **prefrontale cortex**.
+
+**Mishandeling** laat sporen na in het brein:
+- **miswiring**: foute verbindingen
+- **overlevingsmodus**: de amygdala staat altijd op scherp
+- **celverlies**
+
+**Motoriek.** Grof: zwemmen, fietsen, turnen. Fijn: schrijven, veters knopen. Een instrument bespelen vraagt allebei.
+N: Besef is weten, idee is vinden, plan is doen.
+? "Ik vind mijn benen lelijk." Welk begrip van Kugel?
++ Lichaamsidee
+x Lichaamsbesef | Dat is ruimtelijke kennis over je lichaam.
+x Lichaamsplan | Dat zijn automatische bewegingen.
+! Het is een oordeel.
+? Waarom kan een kind van 8 moeilijk stoppen met een leuk spel?
++ Zijn impulscontrole rijpt nog
+x Zijn waarneming is nog onrijp | Die is al volgroeid.
+x Zijn amygdala werkt nog niet | Die werkt al lang.
+! De executieve functies zijn nog in opbouw.
+
+# 6 | school | Klaar voor school | 6.2, p. 266-269
+K: Schoolrijp zijn is meer dan slim zijn.
+Een kind heeft vanaf ongeveer 6 jaar nodig:
+- voorbereidende taal en rekenen, en taalbegrip
+- fijne motoriek om te schrijven
+- aandacht en concentratie
+- sociale vaardigheden
+- emoties en frustratie aankunnen
+- taakrijpheid en zelfstandigheid
+
+Tests zoals de **Toetertest** krijgen kritiek. Meestal schatten mensen rond het kind het in: klassenraad, CLB, MDO. Ook motivatie telt.
+
+**Geboortemaandeffect.** Wie laat op het jaar geboren is, zit bij kinderen die bijna een jaar ouder zijn. Zo'n kind loopt gemiddeld wat achter, is speelser en krijgt sneller faalangst.
+
+**Methodescholen** vertrekken van de leefwereld van het kind:
+| School | Accent |
+| Ervaringsgericht onderwijs | Gevoel, betrokkenheid, brede groei |
+| Jenaplan, Delta | Leeftijden samen in groepswerk |
+| Freinet, Montessori | Praktische problemen uit het dagelijks leven |
+| Steiner | Kunst, emoties en handwerk |
+
+N: Schoolrijpheid gaat over het hele kind. Taakrijpheid is er maar één deel van.
+? Kobe is van 28 december en is de jongste van zijn klas. Hij twijfelt vaak aan zichzelf. Welk effect speelt mogelijk?
++ Geboortemaandeffect
+x Cohorteffect | Dat gaat over generaties die iets anders meemaakten.
+x Flynn-effect | Dat gaat over stijgende IQ-scores.
+! Hij is bijna een jaar jonger dan sommige klasgenoten.
+? Een school zet kinderen van 6, 7 en 8 samen in één werkgroep. Bij welke soort past dat?
++ Jenaplan
+x Steiner | Daar ligt het accent op brede en artistieke vaardigheden.
+x Montessori | Daar ligt het accent op praktische, dagelijkse problemen.
+! Jenaplan en Delta werken met gemengde leeftijden.
+
+# 6 | denken | Logisch denken met concrete dingen | 6.2.1 tot 6.2.3, p. 269-278
+K: Het schoolkind slaagt in de conservatieproeven, want het houdt met meer dan één ding rekening.
+**Concreet-operationeel** betekent: logisch redeneren, maar met dingen die je kan zien of vastnemen. Rekenen met een onbekende x lukt nog niet.
+| Kleuter | Schoolkind |
+| Gecentreerdheid: één kenmerk | **Decentratie**: meerdere kenmerken |
+| Onomkeerbaar | **Omkeerbaarheid**: ik draai het terug in mijn hoofd |
+| Oog voor toestanden | **Oog voor transformaties**: ik volg de verandering |
+
+Het kind is ook minder egocentrisch: rolneming lukt vlotter.
+
+**Classificeren** is in groepen steken, op kleur of vorm. **Seriëren** is op volgorde leggen, van klein naar groot.
+
+**Waarnemen: perceptuele regulaties**, een eerste aanzet tot logica (Piaget noemt ze **semilogisch**):
+- **Reorganisatie**: anders leren kijken naar hetzelfde beeld.
+- **Schematisering**: het geheel én de delen zien.
+- **Exploratie**: een blad systematisch afzoeken.
+
+**Kritiek op Piaget.** Iets niet kunnen uitleggen is niet hetzelfde als het niet begrijpen. Met steun kan een kind meer. En zijn proefjes staan ver van het echte leven.
+N: Classificeren is sorteren in vakken. Seriëren is ordenen op een rij.
+? "Als je het teruggiet, is het weer evenveel." Welke denkstap toont dit kind?
++ Omkeerbaarheid
+x Decentratie | Dan noemt het twee kenmerken, zoals hoogte en breedte.
+x Schematisering | Dat gaat over geheel en delen zien.
+! Het draait de handeling in gedachten terug.
+? Een kind ziet een gezicht dat uit fruit bestaat, en ziet ook het fruit. Wat is dat?
++ Perceptuele schematisering
+x Perceptuele exploratie | Dat is systematisch afzoeken.
+x Perceptuele reorganisatie | Dat is het beeld omschakelen naar iets anders.
+! Geheel en delen tegelijk.
+
+# 6 | taal | Taal, geheugen en lezen | 6.2.3, p. 278-284
+K: Het kind denkt na over taal en over zijn eigen geheugen.
+**Taal.** Meer woorden, betere zinnen en aangepaste taal: tegen de juf praat je anders dan tegen een vriend. Het kind gebruikt taal ook **tactisch**, om iets te krijgen. Door **metalinguïstisch bewustzijn** (nadenken over taal) snapt het woordgrapjes.
+
+**Geheugen**
+- **Mnemonieken**: ezelsbruggetjes.
+- **Chunking**: losse dingen in groepjes onthouden.
+- **Metageheugen**: nadenken over hoe je best onthoudt, en dat bijsturen.
+
+**Fantasie.** Magisch denken en animisme verdwijnen grotendeels. Harry Potter blijft leuk, maar het kind weet dat het niet echt is.
+
+**Lezen volgens Chall**
+| Stadium | Leeftijd | Kern |
+| 0 | 0-6 | Doen alsof je leest, je naam herkennen |
+| 1 | 6-7 | Letters koppelen aan klanken |
+| 2 | 7-8 | Korte tekstjes over het dagelijks leven |
+| 3 | 8-14 | Lezen om iets te leren |
+| 4 | 15-18 | Moeilijke teksten, meerdere kijkrichtingen |
+| 5 | 18+ | Snel lezen en zelf inzichten vormen |
+
+Wie op een laptop typt, oefent minder schrijven en onthoudt vaak minder. Zwakker begrijpend lezen trekt ook andere vakken naar beneden.
+N: Tot stadium 2 leer je lezen. Vanaf stadium 3 lees je om te leren.
+? Lina merkt dat herlezen niet werkt en maakt nu kaartjes. Wat gebruikt ze?
++ Metageheugen
+x Chunking | Dat is losse dingen groeperen.
+x Metalinguïstisch bewustzijn | Dat is nadenken over taal.
+! Ze stuurt haar manier van onthouden bij.
+? Een kind van 10 leest een boek om alles over haaien te weten. Welk stadium van Chall?
++ Stadium 3
+x Stadium 2 | Dat zijn korte, alledaagse tekstjes.
+x Stadium 4 | Dat zijn complexe teksten vanaf 15 jaar.
+! Lezen is hier een middel.
+
+# 6 | zelfbeeld | Gevoel en zelfbeeld | 6.3.1 en 6.3.2, p. 284-290
+K: Het kind vergelijkt zich met anderen en leert omgaan met gemengde gevoelens.
+**Freud**: latentiefase. Afweermechanismen groeien:
+| Mechanisme | In gewone taal | Voorbeeld |
+| Sublimatie | Omzetten in iets aanvaardbaars | Agressie kwijt in judo |
+| Reactieformatie | Het tegenovergestelde doen | Extra lief tegen wie je haat |
+| Verschuiving | Op iemand anders afreageren | Boos op papa, schoppen naar de hond |
+
+**Erikson**: bekwaamheid tegenover minderwaardigheid. Het **ik-ideaal** krijgt nieuwe voorbeelden: sporters, influencers.
+
+**Gevoel.** Verschillende of zelfs tegenstrijdige gevoelens tegelijk kunnen nu. Er zijn twee soorten coping:
+- **Emotionele coping**: met het gevoel leren omgaan.
+- **Probleemgerichte coping**: de oorzaak aanpakken.
+
+**Zelfbeeld.** Het kind beschrijft nu ook zijn binnenkant, en het verschilt per domein: goed in rekenen, slecht in turnen.
+- **Opwaartse vergelijking**: met iemand die beter is.
+- **Neerwaartse vergelijking**: met iemand die het minder doet.
+- **Sociale spiegel**: jezelf zien door de ogen van anderen.
+
+De **doll studies** tonen hoe kinderen ook hun etnische achtergrond meenemen in hun zelfbeeld.
+N: Bij sublimatie verdwijnt de energie in iets nuttigs. Bij verschuiving krijgt gewoon iemand anders de klap.
+? Een kind is bang voor de test en vraagt extra uitleg aan de juf. Welke coping is dat?
++ Probleemgerichte coping
+x Emotionele coping | Dan zou het werken aan het angstgevoel zelf.
+x Verschuiving | Dan reageert het af op iemand anders.
+! Het pakt de oorzaak aan.
+? Een jongen is stiekem verliefd op Noor en trekt daarom aan haar haar. Welk mechanisme?
++ Reactieformatie
+x Sublimatie | Dan doet hij iets maatschappelijk aanvaardbaars met zijn drift.
+x Verschuiving | Dan richt hij het op iemand anders.
+! Hij toont het tegenovergestelde van wat hij voelt.
+
+# 6 | sociaal | Gezin, vrienden, pesten en spel | 6.3.3, p. 290-294
+K: Vrienden worden belangrijk, en regels ook.
+**Gezin.** Ouders blijven belangrijk, maar niet meer alleen zij. Een scheiding of nieuw samengesteld gezin kan zwaar wegen, omdat het kind ook zijn oude gezin verliest.
+
+**Vrienden.** Het kind kiest ze nu zelf. Op het einde van de lagere school komt de **boezemvriend**: nabijheid, trouw, openheid en exclusiviteit. Populair zijn hangt samen met sociale vaardigheden en problemen kunnen oplossen.
+
+**Pesten.** Meepesten voelt veiliger dan ertegen ingaan. Het slachtoffer kan **aangeleerde hulpeloosheid** krijgen: geloven dat niets nog helpt.
+
+**Cyberpesten** is extra zwaar:
+- anoniem en sporen zijn te wissen
+- ver van het slachtoffer, met likes als beloning
+- het gaat dag en nacht door
+
+**Spel.** **Regelspel** staat centraal: de afspraken volgen hoort erbij. Gewelddadige games zijn zelden de oorzaak van geweld. Die ligt vaker in de context van het kind. Games kunnen zelfs een uitlaatklep zijn.
+
+**Geweten.** De moraal wordt **autonoom**: de bedoeling telt mee.
+N: Aangeleerde hulpeloosheid gaat over opgeven. Aangeleerde rigiditeit is de kritiek op Piaget bij kleuters.
+? Een gepest kind zegt: "Het maakt niet uit wat ik doe, het stopt toch nooit." Wat is dat?
++ Aangeleerde hulpeloosheid
+x Behoeftedeprivatie | Dat is een behoefte die ontbreekt.
+x Emotionele coping | Dan leert het met het gevoel omgaan.
+! Het gelooft niet meer dat het iets kan veranderen.
+? "Hij brak het per ongeluk, dus het is niet zo erg." Bij welke moraal past dat?
++ Autonome moraal
+x Heteronome moraal | Dan telt enkel de schade.
+x Preconventionele moraal | Dat is Kohlberg, over straf en beloning.
+! Het kind weegt de bedoeling mee.
