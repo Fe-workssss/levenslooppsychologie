@@ -288,3 +288,74 @@ x Dat onderscheid komt van Freud | Het volgt onze cultuur en school, niet Freud.
 x Door het weer | Dat heeft er niets mee te maken.
 x Door nieuwe tests | Dat is een onderzoeksprobleem, geen reden.
 ! Mensen blijven langer gezond en actief, en beginnen later aan werk en gezin.
+
+# 1 | freud2 | Freud in detail: de fasen, afweer en kritiek | 1.4.1, p. 52-59
+K: Elke fase heeft een eigen lichaamszone en een eigen thema. Onverwerkte spanning blijft hangen of komt terug.
+**Es, Ich en Über-Ich in een beeld.** Freud vergelijkt het Ich met een ruiter op een wild paard. Het paard is het Es: het wil zijn eigen gang gaan. De ruiter (het Ich) moet het paard in toom houden. Het paard moet volgen waar de ruiter heen wil, net zoals het Über-Ich wil dat je je aan de regels houdt. De ruiter laat het paard wel af en toe zijn gang gaan, maar niet te veel.
+
+**Het Über-Ich** heeft twee kanten: het **geweten** (wat mag niet) en het **ik-ideaal** (de ideale persoon die je wilt worden). Het Es is de doodsdrift kwijt aan de buitenwereld: Freud zag bij veteranen van de oorlog dromen over dood en vernieling als een soort drift naar de dood.
+
+**Orale fase (0 tot 1 jaar).** De mond is de zone van seksuele prikkeling: drinken, zuigen, dingen in de mond steken om de wereld te verkennen. Thema: **afhankelijkheid versus onafhankelijkheid**. De baby hangt af van mama voor voeding. Later leert hij zelf de papfles vasthouden.
+
+**Anale fase (2 tot 3 jaar).** De zindelijkheidstraining. De peuter heeft controle over sluitspier en blaas. Thema: **controle**. Het is ook de **koppigheidsfase**: de peuter merkt wat hij wel en niet kan en botst op grenzen van de ouders. Het Ich ontstaat hier, omdat het Es niet altijd mag. Trots en schaamte horen erbij: trots als het lukt, schaamte als het mislukt.
+
+**Oedipale fase (3 tot 6 jaar).**
+- Het kind ziet de ouder van het andere geslacht als lustobject. De moeder is de persoon die het kind het meest verzorgt, dus eerst wil zowel jongen als meisje naar moeder.
+- Bij de **jongen** wordt vader de rivaal: een ambivalente relatie van liefde en vernietigingsdrang. Hij merkt dat meisjes geen penis hebben en denkt dat die is afgenomen. Daaruit komt **castratieangst**: hij is bang dat zijn eigen piemel ook wordt afgenomen. Dat lost hij op door zich te **identificeren** met vader. Zo neemt hij de regels van vader en de maatschappij over en ontstaat het **Über-Ich**.
+- Bij het **meisje** groeit het besef dat zij geen penis heeft. Zij legt dit bij haar moeder en voelt **penisnijd**. Haar verlangen verschuift van mama naar papa. Later identificeert ook zij zich met mama. Deze versie noemde Carl Gustav Jung het **elektracomplex**.
+- Freud benadrukt dat dit niet zo onschuldig is als het lijkt en dat het niet letterlijk bedoeld is zoals we het meestal lezen.
+- De inspiratie voor de machtsstrijd haalde Freud uit het gedrag van mannelijke dieren die om de leiderspositie vechten.
+
+**Latentiefase (6 tot 12 jaar).** De seksuele driften zijn latent (verborgen). Het kind gebruikt zijn energie voor school, sport, jeugdbeweging en muziek. De afweermechanismen beginnen:
+- **Sublimatie**: een onaanvaardbare drang uiten op een aanvaardbare manier, zoals agressie kwijt in ruw spel of sport.
+- **Reactievorming**: een bangmakend verlangen wordt gecompenseerd door het tegenovergestelde gedrag. Jongens zeggen dat meisjes stom zijn en meisjes zeggen dat jongens stom zijn.
+
+**Genitale fase (vanaf de puberteit).** Het verlangen richt zich op een intieme relatie met iemand van het andere geslacht buiten het gezin, en op volwassen seksualiteit.
+
+**Fixatie en regressie.** Freud vergelijkt de ontwikkeling met een nomadenvolk. Als een deel van de groep achterblijft bij een moeilijk punt, is dat **fixatie**: een deel van de energie blijft vastzitten in een fase. Als de rest later terugkeert naar het vroegere kamp, is dat **regressie**: terugvallen naar een eerdere fase na een ingrijpende ervaring, zoals een scheiding van de ouders, pesterijen of een verhuizing.
+
+**Kritiek op Freud.**
+- Sterk: hij legde de nadruk op het onbewuste en op de innerlijke conflicten, en hij maakte psychologie populair.
+- Zwak: te subjectief en onwetenschappelijk. Hij werkte met verhalen van patiënten, niet met onderzoek met controlegroepen. Zijn ideeën zijn speculatief en moeilijk te bewijzen. Het is ook delicaat om te beweren dat jonge kinderen seksuele motieven hebben.
+N: Fixatie is blijven hangen in een fase. Regressie is terugvallen naar een eerdere fase.
+? Een jongetje is bang dat zijn piemel wordt afgenomen en gaat daarom op vader lijken. Welk begrip past?
++ Castratieangst en identificatie
+x Penisnijd | Dat geldt voor het meisje.
+x Reactievorming | Dat is gedrag dat het tegenovergestelde toont van een verlangen.
+! Door zich te identificeren met vader neemt hij de regels over, en zo ontstaat het Über-Ich.
+? Een kind van 9 haalt zijn agressie eruit in een voetbalmatch. Welk afweermechanisme?
++ Sublimatie
+x Regressie | Dat is terugvallen naar vroeger gedrag.
+x Fixatie | Dat is blijven hangen in een fase.
+! Een onaanvaardbare drang komt er op een aanvaardbare manier uit.
+
+# 1 | piaget2 | Piaget in detail: schema, assimilatie en de vier stadia | 1.4.3, p. 66-71
+K: Je denken groeit door te schommelen tussen "past" en "past niet", en je schema's groeien mee.
+**Twee functionele invarianten**: dit zijn principes die voor iedereen gelden.
+- **Organisatie**: functies worden steeds beter op elkaar afgestemd. Kijken en grijpen vormen samen oog-handcoördinatie. Een baby combineert kijken, reiken en grijpen tot "fopspeen vastnemen".
+- **Adaptatie**: je past je voortdurend aan de omgeving aan, via assimilatie en accommodatie.
+
+**Voorbeeld uit het hoger onderwijs.** Een leerling uit het middelbaar wordt geconfronteerd met leerstof die hij moet verwerken, niet enkel onthouden. Eerst probeert hij zijn oude aanpak (assimilatie) en dat werkt niet: desequilibrium. Dan past hij zijn aanpak aan, door aandachtig te luisteren, notities te nemen en tijdig te beginnen studeren (accommodatie). Zo komt hij weer in evenwicht.
+
+**Relatief evenwicht.** Soms lijkt het evenwicht er, terwijl je het nieuwe toch niet goed begrijpt. Dan zit je in een **relatief equilibrium**: schijnbaar in orde, maar niet helemaal. Bij leerstof die te moeilijk is, kan het zijn dat je assimileert maar het eigenlijk niet snapt.
+
+**De inhoud van je denken** verschilt van persoon tot persoon: wat je precies leert, hangt af van je kennis en ervaringen. Het **schema** is de vaste structuur: een combinatie van vaardigheden en mentale patronen. Een baby heeft een zuigschema (zoekreflex en zuigreflex op elkaar afgestemd).
+
+**Sensomotorisch (0 tot 2 jaar).** De baby leert via zintuigen en bewegen. Hij maakt **circulaire reacties**: iets wat per toeval gebeurt en aangenaam is, herhaalt hij. Zo leert hij experimenteren. Belangrijk is de **objectpermanentie**: vanaf ongeveer 8 maanden weet hij dat een voorwerp blijft bestaan wanneer hij het niet ziet, en zoekt hij het.
+
+**Preoperationeel (2 tot 7 jaar).** Het kind kan symbolen gebruiken: taal, fantasie, doen alsof. Maar hij kan nog geen **mentale bewerkingen** (operaties) uitvoeren, zoals logisch redeneren, rekenen of mentale rotatie. Zijn denken is **egocentrisch**: hij gelooft dat anderen denken zoals hij. Hij verliest zich in fantasie zonder het verschil met de realiteit goed te kennen.
+
+**Concreet-operationeel (7 tot 12 jaar).** Het kind kan logisch redeneren, maar enkel met concrete, tastbare dingen. Voorbeeld: hoeveel vierkens zijn er als ik de helft van zijn vee kwijt ben? Dat kan met voorwerpen. Abstract rekenen met x en y lukt nog niet. De **conservatieproef**: je giet water uit een breed glas in een smal, hoog glas. Een kleuter denkt dat er in het hoge glas meer water zit, omdat hij enkel naar de hoogte kijkt. Een schoolkind weet dat de hoeveelheid dezelfde blijft, omdat het ook de breedte meeneemt.
+
+**Formeel-operationeel (vanaf 12 jaar).** De adolescent kan abstract en hypothetisch denken, ook over dingen die niet aanschouwelijk zijn: "de economie", "vrijheid", "de maatschappij". Hij kan logisch redeneren over zaken die niet bestaan.
+N: Assimilatie past nieuwe info in oude schema's. Accommodatie past het schema zelf aan.
+? Een kleuter zegt dat een hoog smal glas meer water bevat dan een laag breed glas, hoewel er niets bij is gekomen. Wat ontbreekt?
++ Conservatie, hij let enkel op de hoogte
+x Objectpermanentie | Dat gaat over voorwerpen die uit het zicht zijn.
+x Abstract denken | Dat is een kenmerk van het formeel-operationele stadium.
+! Hij kan nog niet met meerdere kenmerken tegelijk rekening houden.
+? Een baby gooit een speeltje steeds weer op de grond omdat dat leuk geluid maakt. Wat is dat?
++ Een circulaire reactie
+x Een mentale bewerking | Dat kan hij pas later.
+x Accommodatie door instructie | Hij ontdekt het zelf.
+! Wat per toeval aangenaam is, herhaalt hij.
