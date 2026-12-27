@@ -284,3 +284,33 @@ x Parallelspel | Dat is een spelvorm.
 x Stoer gedrag | Dat geeft soms status, maar is geen kenmerk van populariteit.
 x Mooie kleren | Dat staat er niet.
 ! Ze lossen conflicten goed op en voelen aan wat een ander nodig heeft.
+
+# 6 | latentie | Latentiefase, vlijt en omgaan met gevoelens | 6.3.1 en 6.3.2, p. 284-288
+K: In de latentiefase gaat de energie naar leren. Het schoolkind leert omgaan met gevoelens en bouwt een realistischer zelfbeeld.
+**Freud.** De stormachtige driften van de vroegere fasen liggen nu "op slot" (latent). Het kind kanaliseert zijn energie naar leren en sociale relaties. De **verdedigingsmechanismen** helpen hem met innerlijke conflicten omgaan:
+- **Reactievorming**: "meisjes zijn stom" of "jongens zijn stom" bij het kind dat zich onbewust aangetrokken voelt.
+- **Sublimatie**: een onaanvaardbaar verlangen op een aanvaardbare manier uiten, bijvoorbeeld in sport of tekeningen.
+- **Verplaatsing**: een bedreigende gedachte wordt verplaatst naar iets onschuldigs. Een angstaanjagende vader wordt een gewelddadige figuur in een tekening.
+
+**Erikson.** Het conflict van deze fase is **vlijt (bekwaamheid) versus minderwaardigheid**. Het kind wil nieuwe kennis en vaardigheden opdoen en ook vlijtig zijn: spelen, sport, ontdekken, dansen, lezen. Slaagt het, dan krijgt het werkattitude en een sterkere Ego. Falen bij leerprocessen of mislukkingen geven een gevoel van minderwaardigheid.
+
+**Gevoelsleven.** Schoolkinderen hebben meer controle over hun emoties dan peuters en kleuters. Ze verbergen soms emoties (**emotieregulatie**) en kennen **copingstrategieën**:
+- **Emotiegerichte coping**: je gevoel verwerken, bijvoorbeeld door erover te praten, afleiding te zoeken of met humor te relativeren.
+- **Probleemgerichte coping**: de oorzaak van het probleem aanpakken, bijvoorbeeld een conflict oplossen of een andere hobby kiezen als de sport te moeilijk is.
+- Het kind kan ook **loyaliteitsconflicten** voelen, bijvoorbeeld bij een echtscheiding: het wil van beide ouders houden, terwijl ze tegen elkaar strijden. Dit kan leiden tot gedragsproblemen of lichamelijke klachten (Freud zou het "neurotisch gedrag" noemen).
+- Schoolkinderen begrijpen dat een uitdrukking niet altijd klopt met wat iemand voelt: iemand kan lachen en toch verdrietig zijn.
+
+**Zelfbeeld.** Kleuters omschrijven zichzelf aan de hand van bezittingen. Schoolkinderen kijken meer naar innerlijke eigenschappen, dromen en verwachtingen. Het zelfbeeld wordt realistischer en onderscheidt **domeinen**: fysiek, sportief, verstandelijk, sociaal en materieel. Door **vergelijking** met anderen daalt het zelfvertrouwen soms: "ik ben goed in rekenen maar niet in spelling". Via de ogen van anderen leren we onszelf kennen (het **sociale spiegel**-idee, "looking glass self"). In de **Doll studies** (Clark) kozen zwarte en witte kinderen vaker de witte pop als "mooi" en "lief". Het toont dat racistische stereotypen de ontwikkeling van het zelfbeeld beïnvloeden. Een groter zelfvertrouwen zorgt voor betere prestaties en omgekeerd: een vicieuze of juist positieve cirkel.
+
+**Schrijven en rekenen.** Schrijven vraagt veel van de motoriek en het taalbegrip. Wie met pen noteert, moet selecteren en verwerkt de leerstof dieper dan wie op een laptop typt. In het rekenen leert het kind eerst getallen en tafels, dan optellen, aftrekken, vermenigvuldigen en delen met aanschouwelijke problemen. Begrijpend lezen vraagt dat je de essentie van een tekst haalt. Kinderen die weinig lezen, begrijpen minder en hebben het moeilijker bij andere vakken.
+N: Emotiegerichte coping verwerkt het gevoel. Probleemgerichte coping pakt de oorzaak aan.
+? Een kind praat met een vriendje over zijn verdriet om de scheiding. Welke coping?
++ Emotiegerichte coping
+x Probleemgerichte coping | Daarbij pak je de oorzaak aan.
+x Reactievorming | Dat is een afweermechanisme.
+! Het gaat om het verwerken van het gevoel.
+? Welk conflict hoort volgens Erikson bij het schoolkind?
++ Vlijt versus minderwaardigheid
+x Initiatief versus schuldgevoel | Dat hoort bij de kleuter.
+x Identiteit versus identiteitsverwarring | Dat hoort bij de adolescent.
+! Het kind wil bekwaam zijn in school en spel.
