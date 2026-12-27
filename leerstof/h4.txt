@@ -307,3 +307,28 @@ x Holofrase | Dat is een eenwoordzin.
 x Een tweewoordzin | Hij gebruikt maar één woord.
 x Een naamvraag | Dat is "Wat is dat?".
 ! Eén woord dat een hele zin vervangt.
+
+# 4 | groei | Groei, hersenen en grove motoriek van de peuter | 4.1.1 tot 4.1.3, p. 183-188
+K: Het lichaam krijgt een nieuwe vorm, de hersenen worden efficiënter en de peuter wil alles zelf kunnen.
+**Lichaam.** De baby wordt een peuter met een andere lichaamsvorm. Het dikke buikje, de dikke armpjes en de babyvet verdwijnen. Er komen spiermassa en sterkere botten in de plaats. De peuter beweegt veel zelf, een baby werd vaak gedragen of sliep veel.
+
+**Percentielscores.** Groeitabellen tonen waar een kind staat ten opzichte van leeftijdsgenoten. Percentiel 50 is gemiddeld. Een lage score is niet altijd een probleem: het gaat vooral om de groeilijn van het kind zelf en ook om de lengte van de ouders.
+
+**Hersenen.** Rond twee jaar is het hersenvolume al vrij groot. Er zijn twee redenen voor de groei:
+- Er komen nieuwe verbindingen tussen neuronen bij (synapsen). Verbindingen die vaak gebruikt worden, worden sterker. De overbodige verdwijnen, zodat het netwerk efficiënter wordt.
+- **Myelinisatie**: de axonen krijgen een isolerende laag. Daardoor gaat informatie sneller.
+Daarnaast neemt de hersenactiviteit toe. De hersenhelften beginnen zich te specialiseren (**lateralisatie**), maar ze blijven samenwerken. De hersenen zijn nog heel plastisch: als een deel beschadigd is, kunnen andere delen taken overnemen.
+
+**Grove motoriek.** Het lopen staat centraal. In het begin houdt de peuter zich vast aan een stoel of tafelpoot. Later gaat het zelfstandig. Stappen worden uitgeprobeerd: op een stoel klauteren, achteruit stappen, een bal wegschoppen, trappen op. Rennen en springen lukken nog niet goed. Dansen doen peuters graag en spontaan, maar het blijft schommelen op de muziek.
+Met de armen en handen komen eenvoudige handelingen: slaan, duwen, trekken, een emmertje vullen, blokken stapelen. Gooien lukt later richting. Zelfstandig kleren aantrekken komt ook: bij een jas leg je hem op de grond, het kind steekt zijn armen in de mouwen en zwiept de jas over het hoofd.
+N: Percentiel 50 is het gemiddelde. Een kind op percentiel 16 is niet ziek, het is alleen kleiner dan de meeste.
+? Wat zorgt ervoor dat informatie sneller door de hersenen van de peuter gaat?
++ Myelinisatie van de axonen
+x Het verdwijnen van de lateralisatie | De specialisatie van de hersenhelften neemt juist toe.
+x Meer babyvet rond de hersenen | Het babyvet verdwijnt net in de peutertijd.
+! Myeline isoleert de axonen en versnelt de overdracht.
+? Wat betekent het als een peuter op percentiel 50 van lengte zit?
++ Hij is gemiddeld lang voor zijn leeftijd
+x Hij is groter dan alle andere kinderen | Dat zou percentiel 100 zijn.
+x Hij groeit te traag | Percentiel 50 is gewoon het midden.
+! Een percentiel vergelijkt een kind met leeftijdsgenoten.
