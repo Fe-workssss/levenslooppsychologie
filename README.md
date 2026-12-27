@@ -2,7 +2,9 @@
 
 Oefenapp voor het meerkeuze-examen Levenslooppsychologie (H1 tot H8), AP Hogeschool Antwerpen.
 
-Download `index.html` en open het in een browser. Er is geen installatie nodig.
+Website: https://fe-workssss.github.io/levenslooppsychologie/
+
+Of download `index.html` en open het in een browser. Er is geen installatie nodig.
 Scores, gelezen onderdelen en je herhaalschema worden in je eigen browser bewaard.
 
 ## Wat zit erin
