@@ -22,7 +22,7 @@ Bij het gehoor verdwijnen eerst de hoge tonen. **Tinnitus** is een fantoomgeluid
 - uithouding: rond 30 jaar
 - kracht: rond 40 jaar
 
-**Bewegen.** 1 op 3 beweegt te weinig. Een half uur per dag kan al volstaan.
+**Bewegen.** 1 op 2 beweegt nog steeds te weinig. Een half uur per dag kan al volstaan.
 
 **Blue zones** zijn plekken waar mensen opvallend lang leven. Ze bewegen veel, hebben weinig stress, eten lokaal en zorgen voor elkaar.
 N: Smaak gaat achteruit vóór geur: eerst 60, dan 70.
@@ -74,13 +74,36 @@ x Bij de man daalt geen enkel hormoon | Het testosteron daalt wel, maar traag.
 x Bij de man begint het voor zijn twintigste | De daling komt pas in de volwassenheid.
 ! De daling verloopt bij mannen geleidelijk.
 
+# 8 | multitasken | Multitasken bestaat niet | 8.2, p. 361-362
+K: Het brein kan niet echt twee dingen tegelijk denken, bij mannen noch bij vrouwen.
+Voor we aan de nieuwe denkfase beginnen, moet een misvatting de wereld uit: het is niet zo dat vrouwen kunnen multitasken en mannen niet. Mannen kunnen geen twee dingen tegelijk, maar vrouwen ook niet.
+- Het menselijk brein kan geen **parallelle denkprocessen** uitvoeren en dus geen twee denkpistes tegelijk bewandelen. Het denkt enkel **serieel**.
+- Soms lijkt het dat je je aandacht verdeelt, maar dan **switch** je voortdurend tussen de twee opdrachten. Gebeurt dat heel snel, dan lijkt het alsof je twee dingen tegelijk doet.
+- Dat is ook niet efficiënt: je wordt voortdurend afgeleid en moet je weer inwerken, beide taken lopen vertraging op en je maakt makkelijker fouten. Het kost veel tijd en energie, waardoor geheugensporen minder goed worden aangemaakt en leren en onthouden slechter verlopen.
+- Daarom is een landschapsbureau, waar je met meerdere collega's samenzit, niet voor iedereen geschikt.
+
+**Waar komt het idee vandaan?** Vrouwen combineren vaak veel taken: het huishouden, koken, voor de kinderen zorgen en vaak ook een baan. Het idee ontstond dat vrouwen dat kunnen managen en mannen niet. Dat idee is geëvolueerd tot een urban legend.
+N: Multitasken is eigenlijk snel switchen tussen taken.
+? Een medewerkster beantwoordt mails terwijl ze in een online vergadering zit. Wat gebeurt er volgens het boek in haar hoofd?
++ Haar aandacht schakelt voortdurend heen en weer tussen beide taken
+x Haar brein verwerkt beide taken tegelijk in twee denkpistes | Het brein kan enkel serieel denken.
+x Ze doet dat vlot omdat ze een vrouw is | Ook vrouwen kunnen niet echt multitasken.
+! Switchen kost tijd en energie en leidt tot meer fouten.
+? Waarom is een landschapsbureau voor sommige mensen minder geschikt?
++ Ze raken snel afgeleid en moeten telkens opnieuw inwerken
+x Ze kunnen daar niet met collega's samenwerken | Samenwerken is net een voordeel.
+x Hun geheugen werkt er beter, waardoor ze sneller leren | Door de afleiding verloopt leren net slechter.
+! Afleiding vertraagt en geeft meer fouten.
+
 # 8 | denken | Postformeel denken | 8.2.1, p. 361-363
 K: Volwassenen denken minder zwart-wit: ze wegen logica, gevoel en wat praktisch haalbaar is tegen elkaar af.
-De hersenen zijn gerijpt rond 22 à 24 jaar. Echt multitasken kan het brein niet.
+**Is de ontwikkeling afgerond?** Volgens Piaget was de cognitieve ontwikkeling afgerond op het einde van de adolescentie. Dat klinkt logisch: tussen 4 en 22 jaar nam de witte stof toe (meer myelinisatie), en in de laatste jaren van de adolescentie nam de grijze materie af, wat het denken efficiënter maakt. De hersenrijping is dus ongeveer afgerond bij het begin van de volwassenheid.
 
-**Postformeel denken** komt na het formeel-operationeel denken van de adolescent: logica plus gevoel plus wat praktisch haalbaar is. Niet iedereen bereikt het.
+Maar zo eenvoudig is het niet. Het volwassen leven legt soms uitdagingen en eisen op waarvoor het formeel-operationeel denken niet toereikend is, en dan is er wellicht nog sprake van een hoger denkniveau. Recente onderzoeken (zoals dat van Dasen uit 1994) tonen bovendien dat lang niet iedereen het formeel-operationeel denken bereikt. Dat geldt ook voor het denkniveau dat sommigen in de volwassenheid bereiken.
 
-**Onderzoek van Labouvie-Vief: Mary en John.** John komt dronken thuis en Mary zegt dat ze hem verlaat als dat nog eens gebeurt. Hij komt opnieuw dronken thuis. De deelnemers moeten zeggen wat er nu gebeurt.
+**Postformeel denken.** Op een conferentie aan Harvard in 1982 kwamen negentien ontwikkelingspsychologen samen, op initiatief van Michael Commons, Francis Richards en Cheryl Armon. Hun vertrekpunt: het formeel-operationeel denken is niet het hoogste denkstadium, anders dan Piaget suggereerde, want in de volwassenheid zijn er denkprocessen die de formele operaties overstijgen. Ze concludeerden dat er soms een nieuw stadium wordt bereikt: het **postformeel denken**, het denken na het louter hanteren van de formele regels van de logica. Het kenmerkt zich door een integratie van het puur cognitieve niveau met **emotionele en pragmatische aspecten**. Logica alleen volstaat soms niet om een oordeel te vellen of een situatie te begrijpen, zeker niet als er geen eenduidig goed of fout bestaat. Niet iedereen bereikt het.
+
+**Onderzoek van Labouvie-Vief.** De Duitse ontwikkelingspsychologe Gisela Labouvie-Vief legde sociale denkoefeningen voor aan kinderen vóór het formeel-operationeel denken, adolescenten in het formeel-operationeel denken en volwassenen in het postformeel denken. In één situatie waarschuwt Mary haar man John, een zware drinker, dat ze samen met de kinderen vertrekt als hij nog één keer dronken thuiskomt. Hij komt opnieuw dronken thuis. De deelnemers moeten zeggen wat er nu gebeurt.
 | Wie? | Wat zeggen ze? | Waarom? |
 | Preadolescenten en jongere adolescenten | Mary pakt haar koffers | "Het staat zo in de tekst": als A, dan B. Puur logisch |
 | Oudere adolescenten | Ze snappen dat interpretatie en menselijke aspecten meespelen, maar krijgen dat niet bij de logica | Objectieve en subjectieve elementen verzoenen is moeilijk |
@@ -329,10 +352,12 @@ x Volmaakte liefde | Dan is er ook intimiteit.
 K: Goed opvoeden is duidelijke eisen stellen én warm zijn.
 Een echt moeder- of vaderinstinct is niet bewezen. Wel smelten we van een baby, en praten we vanzelf in **motherese** (babytaal). Je mag fouten maken: **good enough**.
 
-**Baumrind: twee vragen, vier stijlen**
+**Opvoedstijlen.** Diana Baumrind beschreef in de tweede helft van de jaren 60 drie stijlen. Eleanor Maccoby en John Martin breidden ze twintig jaar later uit tot vier, aan de hand van twee factoren: de aandacht voor de noden van het kind en de verwachtingen die je aan het kind stelt.
 | | Veel aandacht voor het kind | Weinig aandacht voor het kind |
 | Hoge eisen | **Gezaghebbend**: streng met uitleg | **Autoritair**: mijn wil is wet |
 | Lage eisen | **Permissief**: je bent een vriend | **Onverschillig**: je bent er nauwelijks |
+
+De gezaghebbende stijl geldt als de gezondste, met de beste resultaten voor zelfvertrouwen, zelfcontrole en sociale en morele vorming. De andere stijlen maken een gezonde ontwikkeling niet onmogelijk, maar vormen in extreme vorm een hinderpaal. Ouders wisselen ook van stijl naargelang de omstandigheden: bijvoorbeeld permissief over de studiekeuze van hun dochter, maar autoritair over vriendjes. De onverschillige stijl heet ook **laisser-faire**.
 
 **Haim Omer: nieuwe autoriteit.** Kracht in plaats van macht, met verbinding en een netwerk. De **waakzame zorg** heeft drie niveaus:
 1. **Basis**: betrokken zijn en praten.
@@ -340,6 +365,8 @@ Een echt moeder- of vaderinstinct is niet bewezen. Wel smelten we van een baby, 
 3. **Geweldloos verzet**: bij ernstige problemen een duidelijke grens stellen en je netwerk inschakelen, zonder dreigen of dwingen.
 
 De ouder is een **anker**. Het ankertouw mag losser als de omstandigheden dat toelaten en het kind ermee kan omgaan. Wordt de zee ruwer, dan kort je het touw in (meer controle, minder vrijheid) en kunnen er meerdere ankers komen: de anderen in het netwerk op wie je een beroep doet.
+
+**Ouderschap.** Twee gedachten zijn geruststellend voor ouders: je bent niet de eerste ouder die voor die taak staat, en je staat er niet alleen voor. Daarom is de uitspraak 'It takes a village to raise a child' zo treffend: ze komt uit Afrikaanse leefgemeenschappen waar kinderen door bijna het hele dorp worden beschermd en opgevoed. Ook de kinderen leren veel van andere 'significant others'. In de jaren daarna zoeken ouders steeds opnieuw de balans tussen beteugelen en beschermen enerzijds, en loslaten en vrijheid geven anderzijds. Wat ze zelf in hun opvoeding meekregen, beïnvloedt hun stijl sterk.
 
 **Als kinderen vertrekken.** De opvoeding loopt op haar einde als de kinderen het ouderlijk huis verlaten en zelfstandig gaan leven. Voor ouders kan dat een soort rouwproces zijn, met verlies, leegte, neerslachtigheid, bezorgdheid en eenzaamheid. Soms wordt het vergeleken met liefdesverdriet. Dat heet het **legenestsyndroom**. Het wordt meestal meer toegeschreven aan moeders dan aan vaders, maar het is lang niet zeker dat mannen er minder last van hebben: vrouwen praten er wellicht gewoon sneller over.
 - Het kan even duren voor ouders hun weg vinden in een huis zonder kinderen.
@@ -397,7 +424,7 @@ x Competentie | Daarover zegt de vraag niets.
 
 # 8 | beweging | Motoriek, sport en bewegen | 8.1.2, p. 350-352
 K: Ervaring maakt vaardig, topsport piekt vroeg, en elke stap telt.
-**Motoriek.** Vaardigheden worden verfijnd en routine. Een jonge bestuurder moet nog nadenken over remmen of uitwijken en verliest kostbare tijd. Een ervaren bestuurder reageert automatisch en raakt minder snel in paniek. Ook op het werk verloopt een taak vlotter, met minder fouten, als je ze al lang doet. Daarom is het onlogisch om iemand te weigeren om zijn leeftijd.
+**Motoriek.** In de jongvolwassenheid zit je op het hoogtepunt van je lichamelijke vermogens. In de middenvolwassenheid nemen spierkracht, behendigheid en uithoudingsvermogen langzaam af. Tot dan is er op veel vlakken groei: vaardigheden worden verfijnd en routine. Een jonge bestuurder moet nog nadenken over remmen of uitwijken en verliest kostbare tijd. Een ervaren bestuurder reageert automatisch en raakt minder snel in paniek. Ook op het werk verloopt een taak vlotter, met minder fouten, als je ze al lang doet. Daarom is het onlogisch om iemand te weigeren om zijn leeftijd.
 
 **Sport.** De piek hangt af van de soort:
 | Soort sport | Piek |
@@ -407,14 +434,14 @@ K: Ervaring maakt vaardig, topsport piekt vroeg, en elke stap telt.
 
 Later beginnen kan, maar bouw rustig op, laat je begeleiden en luister naar je lichaam.
 
-**Rust roest.** Stilzitten is vastroesten. Ongeveer 1 op 3 beweegt te weinig. Mensen met een lagere sociaal-economische status hebben het moeilijker om te sporten. Toch hoeft het niet veel tijd of geld te kosten: een half uur matig bewegen per dag, zoals fietsen, stevig wandelen of stofzuigen, kan al volstaan. Zo ga je **secundaire veroudering** tegen.
+**Rust roest.** Stilzitten is vastroesten. Ongeveer 1 op 2 beweegt nog steeds te weinig. Mensen met een lagere sociaal-economische status hebben het moeilijker om te sporten. Toch hoeft het niet veel tijd of geld te kosten: een half uur matig bewegen per dag, zoals fietsen, stevig wandelen of stofzuigen, kan al volstaan. Zo ga je **secundaire veroudering** tegen.
 
 **Bewegingsdriehoek** (Vlaams Instituut Gezond Leven, 2017), met als motto "elke stap telt":
 - **Dagelijks**: licht bewegen, zoals de trap nemen, wandelen of rechtstaand werken.
 - **Wekelijks**, het kleine stuk bovenaan: sporten met meer inspanning. Elke dag sporten hoeft niet.
 - **Zo weinig mogelijk**: lang stilzitten.
 
-**Zitten is het nieuwe roken**, want de gezondheidsrisico's zijn gelijkaardig. Onderbreek het zitten: sta geregeld recht, gebruik een zit-stabureau of vergader al wandelend.
+**Zitten is het nieuwe roken**, want de gezondheidsrisico's zijn gelijkaardig. Onderbreek het zitten: sta geregeld recht, gebruik een zit-stabureau of vergader al wandelend. Sommige bedrijven voorzien tijdens vergaderingen een kort sta- of wandelmoment, en sommige werknemers plaatsen een hometrainer onder hun zit-stabureau. Smartwatches waarschuwen je als je te lang hebt gezeten en belonen bereikte bewegingsdoelen.
 N: Dagelijks bewegen is iets anders dan sporten. Bewegen doe je best elke dag, sporten wekelijks.
 ? Een bediende wil gezonder leven maar heeft een hekel aan sport. Wat past bij de bewegingsdriehoek?
 + Elke dag licht bewegen en minder lang zitten
@@ -432,10 +459,12 @@ K: Gezond leven zit in je gewoontes: veel bewegen, vooral water en planten, en z
 **Blue Zones** zijn streken met opvallend veel honderdjarigen. **Dan Buettner** beschreef Sardinië, demograaf **Michel Poulain** onderzocht ook andere regio's. De eerste vier: Sardinië (Italië), Okinawa (Japan), Nicoya (Costa Rica) en Ikaria (Griekenland). Later kwamen onder meer Loma Linda (Californië) en Martinique erbij. De naam komt van de blauwe balpen waarmee ze op de kaart aangeduid werden.
 
 Vier factoren keren terug:
-1. veel lichaamsbeweging, ook op hoge leeftijd
+1. veel lichaamsbeweging, ook na hun tachtigste (een heuvelachtige of bergachtige streek helpt mogelijk)
 2. weinig stress
 3. een gemeenschap of familie die voor ouderen zorgt
-4. vooral lokaal voedsel
+4. vooral lokaal geproduceerd voedsel
+
+Het zijn vaak enigszins geïsoleerde (en daardoor vrij hechte) leefgemeenschappen die toch voldoende toegang hebben tot moderne gezondheidszorg. Wat de drie bekendste zones (Sardinië, Loma Linda, Okinawa) delen: familie, niet roken, plantaardig voedsel, veel lichaamsbeweging en sociaal engagement.
 
 **Kritiek:** te weinig wetenschappelijk, geboortegegevens kloppen niet altijd, en Loma Linda is geen streek maar een religieuze gemeenschap. Bovendien verdwijnen de oude gewoontes. Toch zijn veel van die gewoontes gezond en makkelijk over te nemen.
 
@@ -447,7 +476,7 @@ Vier factoren keren terug:
 | Oranje | Rood vlees, boter, kokos- en palmolie (veel verzadigde vetzuren) | Weinig |
 | Donkerrode schijf, naast de driehoek | Ultrabewerkt voedsel en alcohol | Zo weinig mogelijk |
 
-**Ultrabewerkt voedsel** bevat vaak toegevoegde suikers, vetten, zout en additieven. Denk aan salami, diepvriespizza, fastfood, kant-en-klaarmaaltijden en frisdrank. **Alcohol**: vroeger dacht men dat één glas wijn per dag gezond was. Nu klinkt steeds vaker dat elk glas schadelijk is.
+**Ultrabewerkt voedsel** bevat vaak toegevoegde suikers, vetten, zout en additieven. Denk aan salami, boterhamworst, diepvriespizza, fastfood, kant-en-klaarmaaltijden en frisdrank. Zo'n 80 procent van de voedingsmiddelen in de winkelrekken blijkt ultrabewerkt. **Alcohol**: vroeger dacht men dat één glas wijn per dag gezond was. Nu klinkt steeds vaker dat elk glas schadelijk is.
 
 **Ziekte.** In de volwassenheid stijgt de kans op hart- en vaatziekten, diabetes, kanker en obesitas. Erfelijkheid speelt mee, maar slecht eten en weinig bewegen dragen vaak sterk bij. Daarom zijn controles belangrijk:
 - **Baarmoederhalskanker**: een uitstrijkje om de 3 jaar vanaf 25 jaar, voor vrouwen die al seksueel actief waren.
@@ -467,23 +496,32 @@ x De inwoners hebben geen toegang tot gezondheidszorg | Ze hebben voldoende toeg
 # 8 | overgang | Controles, PMS en overgang in detail | 8.1.2 en 8.1.3, p. 356-360
 K: Controles vangen ziektes vroeg op maar geven ook vals alarm. Hormonen verschuiven bij vrouwen plots, bij mannen traag.
 **Controles in detail**
-- **Borstkanker**: vrouwen van 50 tot 69 krijgen gratis een mammografie. Wie erfelijk belast is, begint vroeger.
-- **Prostaatkanker**: mannen bespreken met hun huisarts of ze zich laten testen (**PSA-waarde** in het bloed, rectaal onderzoek, echografie of biopsie).
-- **Huidkanker**: een jaarlijkse controle is niet nodig, tenzij je al een melanoom had, familiaire aanleg hebt, veel moedervlekken hebt of een moedervlek verandert.
-- **Algemene check-up**: bij 65 plus een jaarlijkse controle en inenting tegen pneumokokken en griep.
+- **Baarmoederhalskanker**: een uitstrijkje om de 3 jaar vanaf 25 jaar, voor vrouwen die al seksueel actief waren.
+- **Glaucoom**: een oogcontrole om de 3 à 4 jaar vanaf 40 jaar.
+- **Borstkanker**: vanaf 50 jaar een gratis mammografie (röntgenfoto van de borsten), om de 2 jaar. Wie erfelijk belast is, begint vroeger en vaker.
+- **Osteoporose**: regelmatig checken vanaf 50 jaar bij vrouwen en 55 jaar bij mannen.
+- **Prostaatkanker**: mannen bespreken vanaf 50 met hun huisarts of ze zich laten testen (**PSA-waarde** via een bloedtest, rectaal onderzoek, echografie of biopsie, of een combinatie).
+- **Bloeddruk en cholesterol**: vanaf 50 jaar om de 5 jaar.
+- **Dikkedarmkanker**: mannen en vrouwen tussen 56 en 74 jaar laten om de 2 jaar hun stoelgang controleren.
+- **Vanaf 65 jaar**: een jaarlijkse algemene controle (leefgewoonten, erfelijke vatbaarheid, gewicht, bloeddruk, hart, longen, bloed en urine), een inenting tegen pneumokokken en jaarlijks tegen griep of covid.
+- **Huidkanker**: een jaarlijkse controle is meestal niet nodig, tenzij je ooit een melanoom had, een eerstegraads familielid met melanomen hebt, veel (meer dan 100) of grote moedervlekken hebt of een verminderde immuniteit. Ga ook naar de dermatoloog bij een verandering: nieuwe moedervlekken, of moedervlekken die vergroten, jeuken, een grillige vorm of donkerdere kleur krijgen.
 
 **Vals-positieven.** Een test geeft aan dat er iets is terwijl dat niet zo is. Dat kan onnodige angst en onnodige behandeling veroorzaken. Daarom raadt men jaarlijkse check-ups zonder klachten af.
 
-**Premenstrueel syndroom (PMS).** Klachten in de dagen voor de menstruatie door hormoonschommelingen: stemmingswisselingen, prikkelbaarheid, vermoeidheid, gevoelige borsten, hoofdpijn en buikpijn. Veel vrouwen hebben het, een kleiner deel heeft het zwaar. Omgeving en man reageren vaak onbegrijpend, en vrouwen horen soms "ze heeft haar regels". **PMDD** is de ernstige vorm: depressieve gevoelens, hopeloosheid en hevige angst, en het wordt vaak pas na jaren herkend.
+Soms bieden organisaties bepaalde onderzoeken en vaccinaties aan hun medewerkers aan. Dat is win-win: de medewerker komt makkelijker over de streep en de werkgever vermijdt (langdurig) ziekteverzuim. Maar enkel wie vast werkt, geniet hiervan.
 
-**Menopauze.** De laatste menstruatie (pas vast te stellen na een jaar zonder). Meestal rond de leeftijd van 51. Het hormoon oestrogeen daalt plots. Gevolgen:
-- Opvliegers, nachtelijk zweten, slaapproblemen
-- Vaginale droogte, minder libido
-- Blaasproblemen
-- Botontkalking (**osteoporose**), met kans op breuken
-- Soms stemmingsklachten
+**Premenstrueel syndroom (PMS).** De maandstonden brengen sterke schommelingen in progesteron en estradiol, met emotionele schommelingen en soms pijn, tot het normaal functioneren enkele dagen onmogelijk wordt. Zo'n 12% van de vrouwen ervaart PMS: klachten in de dagen voor de menstruatie, zoals stemmingswisselingen, irritatie, opvliegendheid, angst, verwarring, depressie, overgevoelige of gezwollen borsten, hoofdpijn, spierpijn en gewichtstoename. De omgeving, vooral mannen, reageert vaak weinig begripvol: emotionele, assertieve of zelfverzekerde reacties worden gekaderd als "ze zal wel haar regels hebben". **PMDD** (premenstruele dysfore stoornis) is de ernstige, soms pathologische vorm: ernstige emotionele labiliteit, hevige prikkelbaarheid of woedeaanvallen (vaak met persoonlijke conflicten), depressieve stemmingen en hopeloosheid, en hevige angst of spanning. PMDD wordt gemiddeld pas na 12 jaar gediagnosticeerd, na veel jaren waarin de klachten onverklaarbaar leken en vaak al verschillende artsen, psychologen en psychiaters zonder resultaat werden geraadpleegd.
 
-Het **climacterium** begint al 5 jaar vóór de menopauze en duurt tot ongeveer 5 jaar erna. Veel vrouwen ervaren het negatief, maar anderen ervaren het als een bevrijding: geen zwangerschap meer, wijsheid en status. Bij wie nog kinderwens had, kan het een verliesgevoel geven. Vrouwen praten er op het werk zelden over.
+**Menopauze.** De laatste menstruatie, pas vast te stellen als die een jaar geleden is. De meeste vrouwen gaan tussen 42 en 58 jaar, gemiddeld rond 51, in menopauze. Voor vrouwen valt dus vaak meer dan een derde van hun leven na de menopauze. Het **climacterium** (perimenopauze, 'de overgang') is de overgangsperiode van 5 à 10 jaar met veel hormoonschommelingen. Ze begint vaak zo'n 5 jaar vóór de laatste menstruatie en eindigt rond 2 à 3 jaar erna. Een doorsneevrouw bereikt haar climacterium rond 45 à 46 jaar, en het duurt tot ongeveer 53 à 54 jaar.
+
+De menopauze wordt gekenmerkt door een plotse en drastische daling van vrouwelijke geslachtshormonen (vooral oestrogeen). Gevolgen:
+- slaapproblemen, vaginale droogte, blaasontstekingen en incontinentie, een veranderd libido
+- **opvliegers** (vapeurs): een plots gevoel van hitte, met rood aanlopen en zweten
+- op lange termijn brozere botten door botontkalking (**osteoporose**)
+- ziekteverzuim: de klachten kunnen, net als bij de maandstonden, zo ernstig zijn dat normaal functioneren sommige dagen onmogelijk is. Toch durft driekwart van de vrouwen er op het werk niet over te praten, en spreekt slechts zo'n 3% erover de bedrijfsarts aan.
+- Angst voor de overgang maakt het erger: vrouwen die erg onzeker en angstig staan tegenover het climacterium schrijven veel gedragingen en emoties onterecht aan de menopauze toe en ondervinden vaak meer hinder.
+
+Maar de overgang mag niet enkel negatief gezien worden: er breekt een nieuwe periode aan en de menopauze hoeft helemaal geen beangstigend vooruitzicht te zijn. Soms wordt ze zelfs als bevrijding ervaren, en in veel culturen krijgt een vrouw na de menopauze een status van wijsheid. Voor vrouwen of koppels met een onvervulde kinderwens kan het einde van de vruchtbare periode hard aankomen. Ook anderen kunnen het ervaren als een verlies, zich nutteloos voelen of het gevoel hebben minder 'vrouw' te zijn.
 
 **Mannen.** Ook bij mannen verandert het hormoonniveau, maar trager. Het mannelijke hormoon **testosteron** neemt toe in de adolescentie en begint vanaf zo'n 35 à 40 jaar langzaam te dalen. Die daling begint zelfs vroeger dan bij de vrouw, maar is veel minder plots en steil, en komt nooit zo laag. Mannen maken ook wat estradiol (een oestrogeen) aan en vrouwen wat testosteron, maar veel minder dan hun eigen geslachtshormoon (grafiek van Ober, Loisel en Gilad, 2008).
 - Allerlei gebeurtenissen beïnvloeden de hormoonaanmaak: verliefdheid of seksuele opwinding, sport (ook het winnen of verliezen van je favoriete team) en zelfs de aanblik van een wapen. Mannen die vader zijn geworden maken minder testosteron aan dan kinderloze mannen.
@@ -508,23 +546,24 @@ x Bij mannen stijgt het met de leeftijd | Het daalt vanaf zo'n 35 à 40 jaar.
 K: IQ-scores stegen decennialang per generatie. Bij volwassenen dalen vloeiend denken en executieve functies eerder dan kennis.
 **Blijft intelligentie stabiel?** Het denkvermogen bereikt zijn hoogtepunt op het einde van de adolescentie of bij het postformeel denken. Tot enkele decennia geleden leek het antwoord op die vraag 'nee': **crosssectioneel** onderzoek, waarin mensen van verschillende cohorten op hetzelfde moment worden vergeleken, toonde dat intelligentie in de volwassenheid en ouderdom achteruit leek te gaan. Maar allicht speelde de onderzoeksmethode zelf een rol.
 
-**Flynn-effect.** James Flynn merkte in 1984 dat de gemiddelde score op intelligentietests per generatie steeg: wie nu een oude test maakt, scoort hoger dan mensen toen. Dit is een verschil tussen **generaties** (cohorten), niet binnen één mens.
+**Flynn-effect.** James Flynn merkte in 1984 dat de gemiddelde score op intelligentietests per generatie steeg: wie nu een oude test maakt, scoort hoger dan mensen toen. Dit is een verschil tussen **generaties** (cohorten), niet binnen één mens. De Nieuw-Zeelandse politicoloog en moraalfilosoof Flynn merkte dat het moeilijker was om een gemiddelde score (IQ 100) te halen op een nieuwe uitgave van de WISC (Wechsler Intelligence Scale for Children) dan op een oude. Omdat de nieuwe versie genormeerd was op recentere generaties, betekent dat dat die cohorten gemiddeld slimmer waren. Amerikaanse kinderen scoorden in 24 jaar gemiddeld 8 IQ-punten hoger, over 46 jaar zo'n 14. In 14 landen steeg het IQ jaarlijks met ongeveer 0,3 punten, dus ongeveer 3 punten per tien jaar.
 
 **Verklaringen** (geen enkele is zeker)
-- Betere scholing en voeding, minder ziektes.
+- Betere scholing en bredere toegang tot school. Dat verklaart het niet volledig: ook performale tests (redeneren, ruimtelijk inzicht) stegen, terwijl verbale tests vooral kennis en geheugen meten, wat je op school leert.
+- Betere gezondheid en voeding. Schadelijke stoffen zoals roken en loodhoudende verf, die de hersenontwikkeling schaden, worden meer en meer gebannen.
 - Meer toegang tot informatie (pers, media, internet).
 - Een complexere maatschappij die abstract denken oefent.
 - De stijging zit vooral in prestatietaken zoals redeneren en ruimtelijk inzicht, minder in kennis.
 
-**Reverse Flynn-effect.** In de laatste decennia vlakt de stijging in sommige landen af of keert ze om. De oorzaak is niet duidelijk en wordt besproken: mogelijk milieu of onderwijs, niet zomaar migratie.
+**Reverse Flynn-effect.** In de laatste decennia vlakt de stijging in sommige landen af of keert ze om. In Noorwegen begon de daling al sinds 1975 en in Denemarken lag de piek op het einde van de jaren 90. Een intelligentere bevolking zorgt doorgaans voor meer wetenschappelijke vooruitgang en economische bloei, dus dit is geen goed nieuws. De oorzaak is niet duidelijk. Speculaties over migratie of over mensen uit lagere sociale klassen die meer kinderen krijgen, blijken niet op te gaan, want de daling doet zich ook binnen families voor.
 
 **Binnen een persoon**
-- **Vloeiende intelligentie** (Cattell): redeneren, nieuwe informatie verwerken. Begint al in de volwassenheid te dalen.
-- **Gekristalliseerde intelligentie**: kennis en ervaring, kan blijven stijgen tot ongeveer 70 jaar.
+- **Vloeiende intelligentie** (fluid intelligence): het redeneervermogen, het verwerken van nieuwe informatie en het begrijpen van abstracte en complexe relaties. Begint al vroeg, ergens tussen 20 en 30 jaar, licht te dalen. Het onderscheid komt van de Brits-Amerikaanse psycholoog **Raymond Cattell**.
+- **Gekristalliseerde intelligentie** (crystallized intelligence): gebaseerd op leerervaringen en culturele invloeden, vooral woordenschat, kennis en vaardigheden. Blijft stijgen tot ongeveer 70 jaar, en zwakt daarna misschien enigszins af.
 - De **executieve functies** (plannen, redeneren, afwegen) hangen samen met de frontale cortex en gaan het eerst achteruit. Woordenschat en rekenen blijven langer goed.
 - Hart- en vaatziektes en bloeddoorstroming van de hersenen spelen een rol, evenals roken, slechte voeding, weinig beweging en geen mentale uitdaging.
 
-**Voorbeelden.** Wiskundigen presteren vaak vroeger op hun best (abstract denken). Historici en literatuurwetenschappers vaker later (kennis). Een ervaren bedrijfsleider mist misschien de nieuwste technologie, maar kent de organisatie en onderhandelt beter. Mensen compenseren verlies met ervaring.
+**Voorbeelden.** Wiskundigen presteren vaak vroeger op hun best (abstract denken). Historici en literatuurwetenschappers vaker later (kennis). Een ervaren bedrijfsleider mist misschien de nieuwste technologie, maar kent de organisatie en onderhandelt beter. Mensen compenseren verlies in verwerkingssnelheid met hun uitgebreide kennis en ervaring. Het denkvermogen in de volwassenheid is dus niet noodzakelijk een verhaal van achteruitgang, maar een mix van groei, verval en compensatie.
 N: Het Flynn-effect gaat over verschillen tussen generaties, niet over de groei van één persoon.
 ? Een onderzoeker merkt dat 30-jarigen nu gemiddeld hoger scoren op een IQ-test dan 30-jarigen vijftig jaar geleden. Wat is dit?
 + Het Flynn-effect
@@ -543,7 +582,7 @@ K: In de jongvolwassenheid piekt je waarneming. Daarna slijten ogen, oren, smaak
 
 **Zicht.** Rond 40 à 45 jaar begint de **ouderdomsverziendheid (presbyopie)**: de flexibiliteit van de ooglens neemt af, en de lens kan niet meer zo goed bol maken om dichtbij scherp te zien. Je houdt je smartphone verder weg of de arm wordt "te kort". Ook gevoeligheid voor fel licht neemt toe: de ogen hebben meer tijd nodig om te herstellen na felle lichtprikkels (bijvoorbeeld bij langdurig schitterend licht).
 
-**Gehoor.** Het gehoor gaat achteruit: eerst bij de hoge tonen, later ook de lagere. De oorzaak: de **trilhaartjes** in het slakkenhuis sterven af en groeien niet terug. Dat is onomkeerbaar. Jongeren horen hoge tonen beter dan volwassenen. Daarom gebruikt men op sommige plaatsen de **Mosquito**, een apparaat dat hoge tonen uitzendt die jongeren storen maar volwassenen niet horen, om hangjongeren te verjagen. Leerlingen gebruikten dezelfde hoge toon als beltoon, zodat de leerkracht het niet hoorde.
+**Gehoor.** Het gehoor gaat achteruit: eerst bij de hoge tonen, later ook de lagere. De oorzaak: de **trilhaartjes** in het slakkenhuis sterven af en groeien niet terug. Dat is onomkeerbaar. Jongeren horen hoge tonen beter dan volwassenen. Daarom gebruikt men op sommige plaatsen de **Mosquito**, een apparaat dat hoge tonen uitzendt die jongeren storen maar volwassenen niet horen, om hangjongeren te verjagen. In 2009 deed een spiektrucje de ronde: een meldingsgeluid met een frequentie van meer dan 16 kilohertz, hoorbaar voor leerlingen tot 20 à 25 jaar maar niet voor volwassenen. Zo wisten ze wanneer er een bericht met antwoorden binnenkwam. Riskant, want een jonge leerkracht kan het toch horen. De Mosquito's (sirenes met erg hoge, schrille tonen die voor kinderen en jongeren hinderlijk tot pijnlijk zijn) werden in België verboden op advies van Volksgezondheid, omdat de veiligheid voor de gezondheid twijfelachtig is. Ook een ophoping van oorsmeer kan het horen bemoeilijken, maar een arts kan dat makkelijk verwijderen.
 - **Tinnitus**: oorsuizingen (een fluitend of suizend geluid dat niemand anders hoort), vaak door gehoorschade door lawaai. Het geluid is niet van buiten, het wordt door de **hersenen** gemaakt. Het is te vergelijken met **fantoompijn** na een amputatie: de hersenen krijgen minder input en gaan zelf signalen creëren.
 
 **Smaak en geur.** Smaak: het aantal smaakpapillen vermindert en de overblijvende krimpen. Speeksel vermindert. Zo wordt eten minder smaakvol, en senioren eten vaker te zout of te veel kruiden. Geur: vanaf ongeveer 70 jaar slijten zenuwuiteinden en vermindert de slijm in de neus, waardoor geuren minder lang blijven hangen. Daardoor merken senioren gaslekken of rook minder snel.
@@ -581,7 +620,11 @@ Volmaakte liefde heeft alle drie de componenten.
 
 **Spanningen en territorium.** In elke relatie zijn er spanningen, ook in een volmaakte relatie. Veel spanningen gaan over **territorium**: wie bepaalt wat? Territoriumbetreding kan fysiek zijn (iemand gebruikt je plek) of sociaal, zoals je partner die een ander gesprek in jouw domein voert. Je kan reageren met een **zelfverzekerde** afspraak over wie welk territorium claimt, of met een agressieve of passieve reactie. Communicatie en relatietherapie helpen om patronen en misverstanden te herkennen.
 
-**Seksualiteit en generaties.** De stille generatie kreeg vaak mee dat seksualiteit enkel voor de voortplanting was en immoreel daarbuiten. De babyboomers maakten de seksuele revolutie mee. Gen Z en millennials zijn grotendeels liberaal en realistisch, maar hebben via internet (porno) soms verkeerde beelden over seks.
+**Territorium en relatie.** De Nederlandse psychiater Cornelis Bakker en zijn echtgenote en verpleegkundige Marianne Bakker-Rabdau beschreven in de jaren 70 hoe spanningen ontstaan bij territoriumbetreding. Als iemand zijn territorium uitbreidt in jouw richting, kan dat als agressie worden beschouwd: dat wekt irritatie op en die kan tot vijandigheid leiden. De andere optie is een **zelfverzekerde reactie**: je geeft tijdig, duidelijk en rustig je territorium aan. Ook 'territorium afnemen' gebeurt wanneer we de ander definiëren ('Dat is nu eens typisch jij!') of met goedbedoelde uitspraken ('neem beter geen dessertje, voor je eigen bestwil'). Jaloezie kan ook een territoriumbetreding zijn. Naast zelfverzekerdheid helpen duidelijke afspraken over wie welk territorium claimt, soms met ruilen, of territorium afstaan zonder iets terug te verlangen.
+
+De Belgische seksuoloog en relatietherapeut **Alfons Vansteenwegen** zei: 'Aan een relatie kun je niet breien.' Je kan aan je partner geen eigenschappen aanbreien en het mag dus geen ambitie zijn om je partner te veranderen, zeker niet op het vlak van persoonlijkheid, die behoorlijk stabiel is. Een **relatietherapeut** is niet neutraal rechter, maar toont patronen en maakt beide partners duidelijk wat hun eigen woorden teweegbrengen. Dat kan misverstanden en spanningen temperen.
+
+**Seksualiteit en generaties.** De stille generatie kreeg vaak mee dat seksualiteit enkel voor de voortplanting was en immoreel daarbuiten. De babyboomers maakten de seksuele revolutie mee. Gen X en millennials zijn grotendeels liberaal en realistisch: seksualiteit kan, zolang je voorzichtig bent en je voorzorgen neemt, en is ook bespreekbaar geworden. Bij Gen Z lijkt de kijk op seksualiteit voor een stuk haar realiteitszin te verliezen: via internetporno zien ze beelden van extreme seksuele handelingen (zoals trio's, sm of anale seks) en krijgen ze het idee dat het zo hoort, ook al is het niet altijd prettig voor een of beide partners.
 
 **Ouderschap.** De beslissing om kinderen te krijgen is groot: vaak spelen kinderwens en druk van de omgeving mee. De sociale druk is er zowel op wie geen kinderen heeft als op wie ze wel heeft. Het ouderschap is een sprong: je bent nooit meer zorgeloos.
 - **Moeder- en vaderinstinct**: een zorgende behoefte of "kinderschema" (groot voorhoofd, grote ogen, kleine neus) trekt aan, ook bij dieren. Elissa Newport gebruikt de term **motherese** (ouderspraak) voor de eenvoudige babytaal. In de jaren 80 vond men dat mama's het gevoel van hun kind beter herkennen, maar dat bleek niet zo: bij koppels waar de vaders veel tijd doorbrachten met hun kind, herkenden zij het gevoel even goed.
