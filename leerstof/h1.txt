@@ -220,3 +220,35 @@ x Stadium 4 | Daar gaat het om wat de samenleving gepast vindt.
 x Of je ja of nee antwoordt | Beide antwoorden komen in elk stadium voor.
 x Je leeftijd op het moment van de test | Er zijn geen exacte leeftijden.
 ! Daarom vroeg hij telkens door.
+
+# 1 | biopsy | Het biopsychosociale model en gevoelige periodes in de praktijk | Voorwoord en 1.2.5, p. 16 en 31-33
+K: Een mens verandert op drie terreinen tegelijk. Dat extreme verwaarlozing het taalleren stoort, toont hoe belangrijk gevoelige periodes zijn.
+**Biopsychosociaal model.** Je ontwikkeling hangt af van drie terreinen die elkaar altijd beïnvloeden:
+| Terrein | Voorbeelden |
+| Biologisch | DNA, lichamelijke gezondheid, beperkingen, effect van medicatie |
+| Psychologisch | Temperament, intelligentie, zelfvertrouwen, draagkracht, sociale vaardigheden |
+| Sociaal | Familie, vrienden, school |
+
+Bij een probleem kijk je dus naar alle drie, niet naar één. "It takes a village to raise a child": ook de omgeving telt, zeker rond kinderen en senioren.
+
+**Gevoelige periode (vroeger: kritische periode).** Het begrip komt van Eric Lenneberg (1967). Hij stelde dat sommige vaardigheden, zoals taal, in een bepaald tijdvenster het makkelijkst worden aangeleerd. De biologische rijping bepaalt dat. Op andere leeftijd lukt het veel moeilijker.
+
+**Voorbeelden**
+- Een baby die te weinig warmte en liefde krijgt, kan later moeilijk hechten.
+- Een kind dat in die periode nooit taal hoort, leert later heel moeilijk spreken.
+- Een tweede taal als volwassene leren is zwaarder dan als kind.
+
+**Wolfskinderen** zijn kinderen die zonder menselijk contact opgroeiden. **Victor van Aveyron** werd in 1800 als jongen in het bos gevonden en leerde nooit echt spreken. **Genie** werd tot haar 13 jaar opgesloten door haar vader. Ze leerde maar een beperkte taal. Ze laten zien dat verwaarlozing taalontwikkeling kan blokkeren, maar je kunt er niet zeker uit afleiden dat het alleen door de leeftijd komt.
+
+**Fietsen en piano** zijn minder strikt: die kun je ook later nog leren.
+N: Gevoelig is niet hetzelfde als onmogelijk. Een kritische periode klinkt te absoluut.
+? Een tiener leert voor het eerst een taal en blijft taalproblemen houden. Welk begrip sluit hier het best bij aan?
++ Gevoelige periode
+x Verfijning | Dat gaat over een vaardigheid die preciezer wordt.
+x Historische determinant | Dat treft een hele generatie in een bepaalde tijd.
+! Taal wordt het makkelijkst geleerd in een bepaald tijdvenster.
+? Welke drie terreinen vormen het biopsychosociale model?
++ Biologisch, psychologisch, sociaal
+x Biologisch, cultureel, economisch | Cultuur en economie zijn geen onderdeel van dit model.
+x Psychisch, motorisch, cognitief | Dat zijn ontwikkelingsdomeinen, geen terreinen van het model.
+! Die drie beïnvloeden elkaar voortdurend.
