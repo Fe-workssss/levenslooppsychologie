@@ -1,11 +1,13 @@
-# 8 | fase | Volwassen: top en eerste daling | Inleiding H8, 8.1.1 en 8.1.2, p. 343-355
+# 8 | fase | Volwassen: top en eerste daling | Inleiding H8, 8.1.1 en 8.1.2, p. 345-355
 K: De langste fase, van 22 tot 65 jaar: je piekt, en daarna begint de eerste daling.
 | Deelfase | Leeftijd |
 | Jongvolwassenheid | 22 tot 30 à 35 jaar |
 | Middenvolwassenheid | 30 à 35 tot 45 à 50 jaar |
 | Late volwassenheid | 45 à 50 tot 65 jaar |
 
-De grenzen zijn afspraken en schuiven op.
+De grenzen zijn afspraken en schuiven op. Rond 22 jaar is iemand op het ene terrein al volwassen en op het andere nog niet. Neurologisch ligt de grens eerder op 24 à 25 jaar, of zelfs rond 32. Sociaal wonen veel 25-jarigen nog thuis of studeren ze nog.
+
+**Lang vergeten.** Oude handboeken stopten bij de adolescentie. Ook Freud en Piaget zagen hier geen aparte fase meer. Dat klopt niet: er verandert nog enorm veel, lichamelijk, cognitief, sociaal en emotioneel. De druk is ook groter dan vroeger, toen je levenspad vaak al uitgestippeld was.
 
 **Zintuigen gaan achteruit in deze volgorde**
 | Zintuig | Vanaf | Wat gebeurt er? |
@@ -223,41 +225,74 @@ x Autonomie | Die heeft ze net wel.
 x Competentie | Daarover zegt de vraag niets.
 ! Ze hoort er niet bij.
 
-# 8 | beweging | Motoriek, sport, bewegen en eten in detail | 8.1.2, p. 350-355
-K: Ervaring maakt vaardig, maar topsport vraagt jeugd. Beweeg dagelijks en eet vooral planten. Dat remt secundaire veroudering.
-**Motoriek.** Wat je als volwassene dagelijks oefent, wordt een routine. Een ervaren bestuurder remt automatisch, een beginner moet nadenken. Met de jaren daalt vooral de **reactiesnelheid** en minder de kalmte. Ervaring compenseert dat: ervaren werknemers werken vaak sneller en maken minder fouten dan beginners.
+# 8 | beweging | Motoriek, sport en bewegen | 8.1.2, p. 350-352
+K: Ervaring maakt vaardig, topsport piekt vroeg, en elke stap telt.
+**Motoriek.** Vaardigheden worden verfijnd en routine. Een jonge bestuurder moet nog nadenken over remmen of uitwijken en verliest kostbare tijd. Een ervaren bestuurder reageert automatisch en raakt minder snel in paniek. Ook op het werk verloopt een taak vlotter, met minder fouten, als je ze al lang doet. Daarom is het onlogisch om iemand te weigeren om zijn leeftijd.
 
-**Sport.** De piek hangt af van de sport:
-- Techniek en soepelheid (zoals gymnastiek): late adolescentie.
-- Uithoudingssporten (lopen, wielrennen): einde twintig, begin dertig.
-- Krachtsporten: rond veertig, soms later. Krachtsporters hebben daarvoor vaak tien jaar aan krachtopbouw nodig.
-Daarna kun je nog veel doen: begin gerust op latere leeftijd, maar bouw rustig op en laat je begeleiden.
+**Sport.** De piek hangt af van de soort:
+| Soort sport | Piek |
+| Techniek, soepelheid, behendigheid (gymnastiek) | Late adolescentie |
+| Uithouding (lopen, wielrennen) | Eind twintig, begin dertig |
+| Kracht (gewichtheffen) | Eind dertig, begin veertig |
 
-**Rust roest.** Stilzitten betekent wegroesten. Veel mensen bewegen te weinig, vooral wie lager opgeleid is (minder tijd en geld). Dagelijks een half uurtje matige beweging, zoals fietsen of wandelen, vermindert al gezondheidsrisico's. Zit je veel, onderbreek dan het zitten: kort opstaan, een sta-bureau of wandelend vergaderen.
+Later beginnen kan, maar bouw rustig op, laat je begeleiden en luister naar je lichaam.
 
-**Bewegingsdriehoek** (Vlaams Instituut Gezond Leven): bovenaan staat wat je het minst doet (lang stilzitten), onderaan wat je dagelijks moet doen (veel bewegen in het dagelijks leven).
+**Rust roest.** Stilzitten is vastroesten. Ongeveer 1 op 3 beweegt te weinig. Mensen met een lagere sociaal-economische status hebben het moeilijker om te sporten. Toch hoeft het niet veel tijd of geld te kosten: een half uur matig bewegen per dag, zoals fietsen, stevig wandelen of stofzuigen, kan al volstaan. Zo ga je **secundaire veroudering** tegen.
 
-**Voedingsdriehoek.** Sinds 2017 staat het belangrijkste onderaan niet meer: het belangrijkste staat bovenaan, dus water en plantaardig voedsel. De zones:
-| Zone | Wat? |
-| Blauw | Water, de basis. Koffie en thee zonder suiker mag ook |
-| Donkergroen | Groenten, fruit, peulvruchten, noten, plantaardige olie |
-| Lichtgroen | Dierlijke producten (vis, zuivel, ei) waarvan het effect neutraal of positief is |
-| Oranje | Wat je kunt eten maar met mate (zoals rood vlees, boter, kokosvet) |
-| Donkerrood | **Ultrabewerkt voedsel**: salami, snacks, fastfood, frisdrank. Zoveel mogelijk vermijden |
-Ook **alcohol** staat in de zone die je moet beperken. Vroeger zei men dat één glas wijn goed was, maar dat klopt niet.
+**Bewegingsdriehoek** (Vlaams Instituut Gezond Leven, 2017), met als motto "elke stap telt":
+- **Dagelijks**: licht bewegen, zoals de trap nemen, wandelen of rechtstaand werken.
+- **Wekelijks**, het kleine stuk bovenaan: sporten met meer inspanning. Elke dag sporten hoeft niet.
+- **Zo weinig mogelijk**: lang stilzitten.
 
-**Blue Zones.** Dan Buettner beschreef gebieden waar veel mensen honderd worden: Sardinië (Italië), Okinawa (Japan), Nicoya (Costa Rica), Ikaria (Griekenland), later ook Loma Linda (Californië). Gemeenschappelijk: veel natuurlijke beweging, sociaal netwerk, weinig stress, plantaardig eten, sociaal engagement en een doel. Kritiek: de gegevens zijn onnauwkeurig en de levensstijl verdwijnt door commerciële invloed.
-N: Ultrabewerkt voedsel zit in de donkerrode zone: dat is niet hetzelfde als gewoon bewerkt voedsel.
-? Een 38-jarige wil topsporter worden in een uithoudingssport. Wat is realistisch?
-+ Zijn piek ligt eerder, maar recreatief kan hij zeker verder
-x Hij haalt zijn piek pas op zijn vijftigste | Voor uithouding ligt de piek rond dertig.
-x Beginnen op die leeftijd is uitgesloten | Voor krachtsport zelfs niet: je kan altijd rustig beginnen.
-! Piek hangt af van het type sport, maar bewegen blijft zinvol.
-? Waar staat ultrabewerkt voedsel in de voedingsdriehoek?
-+ In de donkerrode zone
-x In de blauwe zone | Dat is water.
-x In de lichtgroene zone | Dat is dierlijk voedsel met neutraal of positief effect.
-! Fastfood, snacks en salami horen in de zone die je zoveel mogelijk vermijdt.
+**Zitten is het nieuwe roken**, want de gezondheidsrisico's zijn gelijkaardig. Onderbreek het zitten: sta geregeld recht, gebruik een zit-stabureau of vergader al wandelend.
+N: Dagelijks bewegen is iets anders dan sporten. Bewegen doe je best elke dag, sporten wekelijks.
+? Een bediende wil gezonder leven maar heeft een hekel aan sport. Wat past bij de bewegingsdriehoek?
++ Elke dag licht bewegen en minder lang zitten
+x Eén keer per maand een zware training doen, de rest van de tijd rusten | Dan zit hij nog altijd te veel.
+x Elke dag intensief sporten, anders heeft het geen zin | Dagelijks sporten is niet nodig: elke stap telt.
+! Lichte beweging vormt de dagelijkse basis.
+? Waarom reageert een ervaren bestuurder beter bij een plots obstakel dan een beginner?
++ Zijn reactie is een automatisme
+x Zijn reactiesnelheid blijft levenslang stijgen | In de ouderdom neemt die weer af.
+x Zijn zintuigen worden beter met de jaren | Die gaan net achteruit.
+! Hij hoeft het beslissingsproces niet meer te doorlopen.
+
+# 8 | eten | Blue Zones, voeding en ziekte | 8.1.2, p. 352-355
+K: Gezond leven zit in je gewoontes: veel bewegen, vooral water en planten, en zo weinig mogelijk ultrabewerkt.
+**Blue Zones** zijn streken met opvallend veel honderdjarigen. **Dan Buettner** beschreef Sardinië, demograaf **Michel Poulain** onderzocht ook andere regio's. De eerste vier: Sardinië (Italië), Okinawa (Japan), Nicoya (Costa Rica) en Ikaria (Griekenland). Later kwamen onder meer Loma Linda (Californië) en Martinique erbij. De naam komt van de blauwe balpen waarmee ze op de kaart aangeduid werden.
+
+Vier factoren keren terug:
+1. veel lichaamsbeweging, ook op hoge leeftijd
+2. weinig stress
+3. een gemeenschap of familie die voor ouderen zorgt
+4. vooral lokaal voedsel
+
+**Kritiek:** te weinig wetenschappelijk, geboortegegevens kloppen niet altijd, en Loma Linda is geen streek maar een religieuze gemeenschap. Bovendien verdwijnen de oude gewoontes. Toch zijn veel van die gewoontes gezond en makkelijk over te nemen.
+
+**Voedingsdriehoek.** In 2017 zette het Vlaams Instituut Gezond Leven hem op zijn kop. Hoe hoger iets staat, hoe belangrijker. De breedte toont nu het effect op je gezondheid, vroeger de hoeveelheid voedingsstoffen.
+| Zone | Wat? | Hoeveel? |
+| Blauw | Water, eventueel koffie of thee zonder suiker | Het belangrijkste |
+| Donkergroen | Plantaardig: groenten, fruit, peulvruchten, noten, zaden, plantaardige olie | Veel |
+| Lichtgroen | Dierlijk met een positief of neutraal effect: vis, gevogelte, eieren, zuivel | Gematigd |
+| Oranje | Rood vlees, boter, kokos- en palmolie (veel verzadigde vetzuren) | Weinig |
+| Donkerrode schijf, naast de driehoek | Ultrabewerkt voedsel en alcohol | Zo weinig mogelijk |
+
+**Ultrabewerkt voedsel** bevat vaak toegevoegde suikers, vetten, zout en additieven. Denk aan salami, diepvriespizza, fastfood, kant-en-klaarmaaltijden en frisdrank. **Alcohol**: vroeger dacht men dat één glas wijn per dag gezond was. Nu klinkt steeds vaker dat elk glas schadelijk is.
+
+**Ziekte.** In de volwassenheid stijgt de kans op hart- en vaatziekten, diabetes, kanker en obesitas. Erfelijkheid speelt mee, maar slecht eten en weinig bewegen dragen vaak sterk bij. Daarom zijn controles belangrijk:
+- **Baarmoederhalskanker**: een uitstrijkje om de 3 jaar vanaf 25 jaar, voor vrouwen die al seksueel actief waren.
+- **Glaucoom**: een oogcontrole om de 3 à 4 jaar vanaf 40 jaar. Bij glaucoom is de druk in de oogbol te hoog. Zonder behandeling kan je blind worden.
+N: De blauwe zone in de voedingsdriehoek (water) heeft niets te maken met de Blue Zones (streken met veel honderdjarigen).
+? Waar staat ultrabewerkt voedsel in de nieuwe voedingsdriehoek?
++ In een aparte schijf ernaast
+x In de oranje punt onderaan | Daar staan rood vlees, boter, kokos- en palmolie.
+x In de brede zone bovenaan | Daar staan water en plantaardige voeding.
+! De donkerrode schijf hoort niet bij de basis van gezonde voeding.
+? Welke kritiek op de Blue Zones staat in het boek?
++ De geboortegegevens zijn vaak onnauwkeurig
+x De inwoners bewegen er nauwelijks na hun zestigste | Ze bewegen net veel, ook op hoge leeftijd.
+x De inwoners hebben geen toegang tot gezondheidszorg | Ze hebben voldoende toegang tot moderne zorg.
+! Als leeftijden niet kloppen, klopt ook het aantal honderdjarigen misschien niet.
 
 # 8 | overgang | Controles, PMS en overgang in detail | 8.1.2 en 8.1.3, p. 356-359
 K: Controles vangen ziektes vroeg op maar geven ook vals alarm. Hormonen verschuiven bij vrouwen plots, bij mannen traag.

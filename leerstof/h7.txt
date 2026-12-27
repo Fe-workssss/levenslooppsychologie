@@ -183,7 +183,7 @@ x Subjectieve en optatieve | Dan botst het met wie hij wil zijn.
 x Optatieve en toegekende | Zijn wens komt hier niet aan bod.
 ! Wie hij is, klopt niet met hoe anderen hem zien.
 
-# 7 | zelfbeeld | Zelfbeeld, egocentrisme en gender | 7.3.2, p. 327-332
+# 7 | zelfbeeld | Zelfbeeld, egocentrisme en gender | 7.3.2, p. 327-333
 K: De adolescent kent zichzelf beter, maar denkt dat niemand hem begrijpt.
 **Zelfbeeld.** Genuanceerder dan bij een schoolkind: zelfzeker bij vrienden, verlegen in de klas. Hij gebruikt abstracte woorden zoals "kritisch". Hij kent ook zijn zwakke kanten, en dat maakt onzeker. Meisjes voelen vaker druk rond uiterlijk, jongens vaker rond status en geld.
 
@@ -201,7 +201,15 @@ K: De adolescent kent zichzelf beter, maar denkt dat niemand hem begrijpt.
 | Transgender | Identiteit past niet bij je sekse |
 | Non-binair | Niet (enkel) man of vrouw |
 
-Seksuele aantrekking en romantische aantrekking kunnen verschillen. De **genderbread person** zet dat allemaal uit elkaar.
+De **Genderbread Person** van **Killermann** zet dat allemaal uit elkaar. Hij splitst ook aantrekking op:
+- **Seksuele aantrekking** (vaak seksuele oriëntering genoemd): naar wie je seksueel verlangt. Dat kan naar mannen, vrouwen, allebei of niemand zijn.
+- **Romantische aantrekking**: op wie je verliefd wordt. Dat hoeft niet samen te gaan met seksueel verlangen.
+
+**Transseksualiteit** is soms een gevolg van transgender zijn: iemand gaat in **transitie**, vaak met een operatie en/of hormonen.
+
+**Voor de jongere** kan dit verwarrend zijn, zeker als zijn gevoel niet past bij wat de omgeving verwacht. Steun of afwijzing heeft een grote impact op zijn welzijn.
+
+**Waarom registreren meer jongeren zich als trans?** Critici zien een hype. Het boek noemt andere verklaringen: minder taboe en stigma, sociaal-politieke vooruitgang en betere, makkelijker toegankelijke medische zorg.
 N: Genderidentiteit is wie je bent. Seksuele voorkeur is op wie je valt. Het ene zegt niets over het andere.
 ? Een jongen durft niet naar school door een puist: "Iedereen gaat staren." Wat is dit?
 + Imaginair publiek
@@ -214,66 +222,146 @@ x Genderidentiteit | Dat is hoe je jezelf ziet, niet hoe je je kleedt.
 x Sekse | Dat gaat over het lichaam.
 ! Het is wat je naar buiten toont.
 
-# 7 | sociaal | Ouders, vrienden en risico's | 7.3.3, p. 333-342
-K: Je maakt je los van je ouders en je vrienden wegen zwaarder.
-**Desatellisatieproces**: stap voor stap uit de baan van je ouders. De **peergroup** wordt belangrijk. De druk om mee te doen is het grootst in de eerste helft en daalt daarna.
+# 7 | sociaal | Van ouders naar vrienden | 7.3.3, p. 333-336
+K: Je maakt je los van je ouders en je leeftijdsgenoten wegen zwaarder, maar een echte generatiekloof is er zelden.
+**Desatellisatieproces.** Een kind cirkelt als een satelliet rond zijn ouders, de moederplaneet. In de adolescentie verwijdert die satelliet zich steeds verder. De relatie met de ouders wordt vaak stroever en conflictueuzer. De **peergroup** komt centraal te staan. Daar vindt de jongere nu de geborgenheid en veiligheid die hij vroeger thuis vond, bij mensen die hetzelfde meemaken als hij.
 
-**Botsen ouders en vrienden?**
-- **Conflicthypothese**: ja, ze verwachten tegengestelde dingen.
-- **Terreinhypothese**: nee, ze gaan over andere domeinen.
+**FOMO** (fear of missing out) is de angst om iets te missen. De jongere wil geen feestje, film of shoppingmiddag overslaan, want dan kan hij achteraf niet meepraten.
 
-De **generatiekloof** is minder diep dan vaak gedacht.
+**Autonomie, maar deels schijn.** De jongere staat meer op eigen benen en kiest zelf. Tegelijk gaat hij zich **conformeren**: zich aanpassen aan wat leeftijdsgenoten verwachten en doen. Dat merk je aan zijn keuzes, ideeën, interesses en taal. Conformisme is het sterkst tijdens de puberteit en neemt af in de tweede helft van de adolescentie. Dan zoekt hij meer zijn eigen weg.
 
-**Middelen.** Jongeren proberen uit door groepsdruk en omdat ze risico's onderschatten. Het puberbrein is gevoeliger dan dat van een volwassene. Vlaamse cijfers (12-18 jaar): alcohol meer dan 50%, roken en vapen 20%, cannabis 10%, lachgas 4%, harddrugs minder dan 1,5%. Praten en leren nee zeggen werkt vaak beter dan verbieden.
+**Challenges.** Conformeren en FOMO verklaren mee waarom jongeren meedoen aan uitdagingen op TikTok. Veel zijn onschuldig, zoals de bottle flip. Andere zijn gevaarlijk en eisten al levens. Sommige werken met **graduele ontwikkeling**: het begint onschuldig en wordt bijna ongemerkt zwaarder. Zo ga je zonder het te beseffen voorbij een "point of no return", en dan is stoppen moeilijk. Wie nood heeft aan een gesprek, kan dag en nacht terecht bij de Zelfmoordlijn: 1813.
 
-**Delinquentie**
-| Begrip | Betekenis |
-| Overtreding | Minder ernstig, zoals vuurwerk |
-| Misdrijf | Strafbaar en ernstig, zoals diefstal |
-| MOF | Een als misdrijf omschreven feit |
-| Gesocialiseerde delinquent | Meestal eenmalig, aanvaardt de normen wel |
-| Ondergesocialiseerde delinquent | Vaak onveilige thuis, aanvaardt weinig gezag |
+**Verbod op sociale media.** Australië voerde in 2025 als eerste land een verbod in voor jongeren onder 16 jaar. Redenen: gevaarlijke challenges, schade aan het zelfbeeld en aan de ontwikkeling van het brein.
 
-**Moraal.** De adolescent redeneert vanuit **wederkerigheid**: behandel anderen zoals jij behandeld wil worden. Met **multiperspectiviteit** ziet hij dat meerdere standpunten kunnen kloppen. Ook de thuissituatie bepaalt zijn moraal.
+**Generatiekloof.** Een fundamentele kloof is eerder een mythe. Ruzies gaan meestal over banale dingen en zijn snel vergeten. **De Wit en Van der Veer** geven twee visies:
+| Visie | Idee | Gevolg |
+| Conflicthypothese | Ouders en peergroup verwachten het tegengestelde | De jongere krijgt rolconflicten |
+| Terreinhypothese | Beide hebben veel invloed, maar op een ander terrein | Nauwelijks conflict |
 
-**Spel** blijft: gamen, sport, jeugdbeweging. Gameverslaving is deels vluchten, deels dopamine.
+Bij de terreinhypothese beslissen leeftijdsgenoten mee over kledij, muziek, idolen, vrije tijd en taal. Ouders wegen door bij waarden en normen en bij belangrijke beslissingen over de toekomst.
 N: Conflicthypothese: zelfde terrein, andere eisen. Terreinhypothese: elk zijn eigen terrein.
 ? Een meisje kiest haar kleren met vriendinnen en haar studie met haar ouders, zonder ruzie. Waarbij past dat?
 + Terreinhypothese
 x Conflicthypothese | Dan zouden de eisen botsen.
-x Desatellisatieproces | Dat is het loskomen zelf.
-! De verwachtingen gaan over andere domeinen.
+x Desatellisatieproces | Dat is het loskomen van de ouders zelf.
+! De invloeden spelen op verschillende terreinen.
+? Een jongen van 13 draagt exact dezelfde merken als zijn vrienden. Hoe evolueert dat meestal?
++ Het neemt later in de adolescentie af
+x Het wordt sterker tot hij volwassen is | Het conformisme piekt net tijdens de puberteit.
+x Het blijft gelijk doorheen de adolescentie | In de tweede helft zoekt hij meer zijn eigen weg.
+! Conformeren hoort vooral bij de puberteit.
+
+# 7 | middelen | Verslavende middelen | 7.3.3, p. 336-338
+K: Uitproberen hoort bij de leeftijd. Praten werkt beter dan preken of verbieden.
+**Waarom proberen jongeren uit?**
+- Groepsdruk en conformisme.
+- Ze schatten risico's slecht in, omdat de **frontale cortex** nog niet gerijpt is.
+- De **persoonlijke legende**: "anderen raken verslaafd, ik niet".
+
+**Wie raakt verslaafd?** Dat verschilt. Het hangt af van je verslavingsgevoeligheid, je sociale context en hoeveel je gebruikt.
+
+**Hoe vaak?** Alcohol komt het meest voor: meer dan de helft dronk al eens. Ongeveer een vijfde rookte ooit tabak en 1 op 10 gebruikte ooit cannabis. Lachgas en zeker harddrugs zijn veel zeldzamer. Vapen stijgt snel en begint soms al in de basisschool.
+
+**Waarom is vapen zo populair?**
+- Veel nicotine, dus snel verslaafd.
+- Zoete smaken, felle verpakkingen, cartoonfiguren en influencers.
+- Goedkoop, zeker de wegwerpversie.
+- Je lijkt er ouder door.
+
+**Waarom is het niet onschuldig?** Er zit geen teer in, maar wel nicotine, die de hersenontwikkeling schaadt, en andere schadelijke stoffen. Het is verslavend en verlaagt de drempel naar gewone sigaretten. België verbood in 2025 als eerste Europese land de wegwerp-e-sigaret.
+
+**Wat werkt bij preventie?**
+- **Dialoog** als basis, en je inleven in de leefwereld van de jongere.
+- De realiteit niet ontkennen, anders praat je langs hem heen.
+- Assertief leren "nee" zeggen tegen groepsdruk. Dat toont net maturiteit.
+
+Belerend doen of verbieden werkt vaak averechts: wat verboden is, wordt aantrekkelijker.
+N: De persoonlijke legende verklaart waarom waarschuwen vaak niet helpt: de jongere gelooft dat het hem niet overkomt.
+? "Verslaafd raken? Dat overkomt anderen, ik kan stoppen wanneer ik wil." Welk begrip past hier?
++ Persoonlijke legende
+x Imaginair publiek | Dan denkt hij dat iedereen naar hem kijkt.
+x Conformisme | Dan past hij zich aan de groep aan.
+! Hij voelt zich uitzonderlijk en onkwetsbaar.
+? Een begeleider wil met jongeren werken rond cannabis. Welke aanpak past bij het boek?
++ In gesprek gaan vanuit hun leefwereld
+x Streng verbieden en de gevaren blijven herhalen | Dat werkt vaak averechts.
+x Doen alsof niemand in de groep gebruikt | Dan praat je langs hen heen.
+! Dialoog is de basis van sensibilisering.
+
+# 7 | moraal | Delinquentie en moraal | 7.3.3, p. 338-340
+K: De meeste jonge plegers groeien eruit. Moreel denken groeit mee met het vermogen om je in een ander te verplaatsen.
+**Delinquent gedrag** hangt vaak samen met beïnvloedbaarheid door leeftijdsgenoten of populaire figuren.
+- **Overtreding**: regels niet respecteren of de orde verstoren, zoals zwartrijden of verboden vuurwerk.
+- **Misdrijf**: zwaarder en strafbaar, zoals diefstal, inbraak, mishandeling of verkrachting.
+- Bij minderjarigen spreekt men van een **MOF**, een als misdrijf omschreven feit.
+
+| | Gesocialiseerde delinquent | Ondergesocialiseerde delinquent |
+| Hoeveel? | Overgrote meerderheid | Kleine groep |
+| Normen | Aanvaardt gezag, normen en wetten | Kreeg er thuis weinig of geen mee |
+| Waarom? | Groepsdruk, indruk maken, de kick | Hardvochtige opvoeding, slechte voorbeelden, gezin dat al met het gerecht te maken had |
+| Begin | Eén of enkele keren in de jeugd | Vaak al lang vóór de adolescentie |
+| Later | Stopt meestal | Gaat vaak door als volwassene |
+
+Ondergesocialiseerde delinquenten hebben ook vaker een lager IQ, psychische problemen of een persoonlijkheidsstoornis. Dat maakt begeleiding moeilijker.
+
+**Moreel denken** (het Heinz-dilemma):
+- Een schoolkind denkt in plichten en gevolgen: "stelen mag niet" of "dan moet hij naar de gevangenis".
+- Een adolescent verschuift naar **wederkerigheid**: behandel een ander zoals je zelf behandeld wil worden.
+
+**Robert Selman** bouwt zijn morele fasen op rond **perspectiefname**:
+1. Jong kind: een ander is leuk als hij kan meespelen.
+2. Later in de kindertijd: je beseft dat een ander iets anders kan denken of willen, maar je past je er nog niet aan aan.
+3. Vanaf de puberteit: **multiperspectiviteit**. Je zet standpunten naast elkaar en ziet dat ook dat van een ander verdedigbaar is. Vriendschappen worden intiemer en draaien om wederzijds vertrouwen.
+
+**Theory of Mind** speelt mee: gedachten, gevoelens en gedrag van anderen begrijpen, verklaren en voorspellen. Vooral de **mediale prefrontale cortex** is daarbij betrokken, en die rijpt nog.
+
+**Verstand alleen volstaat niet.** Ook de opvoeding, de voorbeelden van vroeger en de huidige omgeving bepalen je moreel besef. Slim zijn garandeert niet dat je verleidingen weerstaat.
+N: Gesocialiseerd = kent de norm en overtreedt ze soms. Ondergesocialiseerd = heeft de norm nooit goed meegekregen.
 ? Een jongen steelt één keer iets omdat zijn vrienden hem uitdagen, en schaamt zich. Wat is hij?
 + Een gesocialiseerde delinquent
-x Een ondergesocialiseerde delinquent | Die aanvaardt vaak geen regels of gezag.
+x Een ondergesocialiseerde delinquent | Die kreeg weinig normen mee en gaat vaker door.
 x Iemand met een negative identity | Er is geen teken dat hij zich afzet.
 ! Eenmalig, door groepsdruk, en hij aanvaardt de norm.
+? "Ik ben het niet eens met mijn vriendin, maar ik snap dat haar mening ook klopt." Welk begrip van Selman past?
++ Multiperspectiviteit
+x Conventionele moraliteit | Dat is een niveau van Kohlberg.
+x Metafysisch egocentrisme | Dan vindt ze enkel haar eigen denken juist.
+! Ze zet twee standpunten naast elkaar en vindt beide verdedigbaar.
 
-# 7 | vrienden | Los van de ouders: desatellisering, FOMO, games en jeugdbeweging | 7.3.3, p. 332-341
-K: Adolescenten verschuiven van het gezin naar vrienden. Spel verandert van vorm en gamen kan leuk zijn of verslavend worden.
-**Genderidentiteit en seksuele aantrekking (7.3.2)**
-- **Genderidentiteit**: hoe jij jezelf voelt, in je hoofd. **Cisgender**: je genderidentiteit komt overeen met je geboortesekse. **Transgender**: ze komt niet overeen. **Non-binair**: je voelt je niet exclusief man of vrouw.
-- **Genderexpressie**: hoe je jezelf naar buiten toe laat zien, zoals kledij en gedrag.
-- **Seksuele aantrekking**: tot wie voel je je seksueel aangetrokken. **Romantische aantrekking** kan daarvan verschillen: je kunt amoureuze gevoelens hebben zonder seksueel verlangen.
-- Voor jongeren die zich anders voelen, is steun en begrip van de omgeving erg belangrijk voor hun welzijn.
+# 7 | spel | Spel, gamen en jeugdbeweging | 7.3.3, p. 340-341
+K: Adolescenten spelen nog altijd, alleen noemen ze het niet meer zo.
+**Spel krijgt andere vormen.** Dollen op de speelplaats, plagen, elkaar overtroeven in discussies en steken onder water hebben dezelfde functie als spelen bij een kind. Ze scherpen sociale, communicatieve, cognitieve en motorische vaardigheden aan. Velen beginnen te kaarten, wat meer strategie en tactiek vraagt dan de spelletjes van vroeger.
 
-**Desatellisering.** In de kindertijd draaien kinderen als een satelliet rond hun ouders. In de adolescentie verwijdert de jongere zich van het gezin, meer en meer, en zoekt hij zich een eigen baan. Vrienden en leeftijdsgenoten worden belangrijker dan ouders. De jongere zoekt de veiligheid die hij vroeger bij zijn ouders vond, nu in de groep vrienden.
+**Computergames: wat is er goed aan?**
+- Strategisch denken, problemen oplossen en snel beslissen.
+- Oog-handcoördinatie, reactiesnelheid en ruimtelijk inzicht.
+- Een uitlaatklep voor woede of frustratie.
+- **Escapisme**: even ontsnappen aan zorgen en onzekerheden.
 
-**FOMO** (fear of missing out): de angst om iets te missen. Een adolescent wil geen feestje of film missen en spreekt via smartphone en sociale media voortdurend af.
+Dat escapisme kan ook leiden tot te veel gamen. Beloningen in het spel maken **dopamine** aan, wat de kans op verslaving vergroot.
 
-**Spel.** Spelen blijft belangrijk, maar het wordt anders: spelen over de speelplaats wordt discussiëren en "steken onder water", wat dezelfde functie heeft. Ook kaarten en bordspellen oefenen sociale, communicatieve, cognitieve en motorische vaardigheden. Adolescenten spelen ook **computergames**. Strategische games trainen ruimtelijk inzicht, reactiesnelheid en snelle beslissingen. **Serious games** helpen bij het leren van kennis of vaardigheden, of bij het verwerken van problemen.
+**Gameverslaving** is sinds 2018 erkend door de **WHO**. Kenmerken:
+- een volhardend patroon van gamen, online of offline
+- minder controle over hoelang en hoeveel
+- voortdurend aan gamen denken
+- onthoudingsverschijnselen als het niet kan
+- gamen gaat voor op andere activiteiten
+- doorgaan ondanks conflicten, slechtere punten of gezondheidsproblemen
 
-**Gameverslaving** (door de WHO erkend): iemand speelt voortdurend, verliest de controle over hoe lang en hoeveel, geeft prioriteit aan gamen boven al het andere en doet het ondanks negatieve gevolgen. Overmatig gamen kan slaap, concentratie, schoolresultaten en sociaal contact schaden. Gamen op zich is niet slecht, maar gebruik het met mate.
+**Gevolgen van te veel gamen:** last van handen, armen, nek en ogen, slecht slapen, minder sociale contacten, minder bewegen en een slechter humeur. Gamen op zich is niet slecht, zolang het met mate is.
 
-**Jeugdbeweging.** Ze biedt veel kansen: leiderschap, samenwerken, verantwoordelijkheid, vriendschappen die jaren duren.
-N: Gender (hoe je je voelt) is iets anders dan seksuele aantrekking (tot wie je je aangetrokken voelt).
-? Een jongen is bang om iets te missen als hij niet constant online is. Welk begrip past?
-+ FOMO
-x Desatellisering | Dat gaat over het afstand nemen van de ouders.
-x Gameverslaving | Dat gaat over de controle verliezen over gamen.
-! Fear of missing out is de angst om iets mis te lopen.
-? Welke uitspraak past bij desatellisering?
-+ De jongere zoekt zijn eigen baan en komt dichter bij vrienden dan bij zijn ouders
-x De ouders worden belangrijker | Het omgekeerde gebeurt.
-x De jongere trekt zich helemaal terug | Hij zoekt juist de groep vrienden.
-! Een satelliet beweegt zich steeds verder van de planeet.
+**Serious games** hebben een doel buiten het spel. Ze leren je iets (Duolingo), helpen bij angst of rouw, oefenen sociale vaardigheden of maken thema's zoals armoede, pesten en seksualiteit bespreekbaar.
+
+**Jeugdbeweging** combineert sociale, motorische en cognitieve vaardigheden met creativiteit en sport, meestal buitenshuis. Wie later leiding wordt, leert verantwoordelijkheid nemen, leiden, samenwerken en plannen. Vaak levert het vriendschappen voor het leven op.
+N: Veel gamen is niet hetzelfde als verslaafd zijn. Het gaat om controleverlies en doorgaan ondanks de schade.
+? Welke jongere past het best bij de criteria van de WHO voor gameverslaving?
++ Noor speelt door, ook nu ze daardoor niet slaapt en gebuisd is
+x Milan gamet elk weekend uren met vrienden en stopt om te gaan voetballen | Hij houdt controle en heeft andere interesses.
+x Lina speelt dagelijks een half uur een taalspel op haar gsm | Dat is een serious game, met mate.
+! Doorgaan ondanks negatieve gevolgen is een kernkenmerk.
+? Een begeleider gebruikt een computerspel om met jongeren over rouw te praten. Hoe heet zo'n spel?
++ Serious game
+x Symbolisch spel | Dat is het doen-alsof van jonge kinderen.
+x Escapisme | Dat is vluchten uit de werkelijkheid.
+! Het spel heeft een doel buiten het spelen zelf.

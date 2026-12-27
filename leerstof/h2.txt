@@ -268,7 +268,7 @@ K: Stress gaat niet via zenuwen naar het kind, maar wel onrechtstreeks via licha
 
 **Gevolgen later:** meer kans op gedragsproblemen, agressief gedrag, hyperactiviteit en problemen met impulscontrole. Stress kan ook zorgen voor slechter eten, slaapstoornissen, medicatie, meer alcohol en roken, verstrooidheid en dus meer ongevallen.
 
-**Zwangerschapsdementie?** Wel en niet. Er zijn echte cognitieve effecten, maar het is geen dementie. De stofwisseling verandert (minder omega 3-vetzuren en choline, meer progesteron). Het volume grijze stof in de hersenschors daalt zelfs met ongeveer 13% en herstelt zich ongeveer een half jaar na de bevalling. Slaaptekort en vermoeidheid helpen ook. Meestal zijn het geen noemenswaardige problemen.
+**Zwangerschapsdementie?** Ja en nee. Er zijn echte cognitieve effecten, maar het is geen dementie. De stofwisseling verandert (minder omega 3-vetzuren en choline, meer progesteron). Het volume grijze stof in de hersenschors daalt zelfs met ongeveer 13% en herstelt zich ongeveer een half jaar na de bevalling. Ook slaaptekort en vermoeidheid werken het in de hand. Meestal zijn het geen noemenswaardige problemen.
 
 **Wat helpt?** Goede **copingstrategieën** en psychische weerbaarheid. Is die er niet, dan is het cruciaal dat de omgeving ondersteunt en dat het vroedkundig personeel de situatie opvolgt.
 
@@ -329,7 +329,7 @@ x Een bewuste herinnering aan de zwangerschap | Het gaat om het herkennen van kl
 x Zelfbewustzijn | Dat heeft de foetus volgens het boek niet.
 ! De baby herkent bepaalde opeenvolgingen van klanken.
 ? Waarom is "pijn begint zodra er één neuron is" onjuist?
-+ Pijn wordt ervaren in de hersenen, niet in een neuron
++ De hersenen moeten eerst genoeg ontwikkeld zijn
 x Een foetus kan nooit pijn voelen, ook later in de zwangerschap niet | Ook dat klopt niet, vermoedelijk voelt hij zelfs sterker.
 x Pijn zit enkel in de plek van de weefselschade | Het ervaren van pijn gebeurt in de hersenen.
 ! Het netwerk om pijn te registreren is pas laat in de zwangerschap helemaal gevormd.
@@ -377,7 +377,7 @@ Over deze grenzen is discussie. Sommigen spreken pas van prematuur onder 35 weke
 2. **Uitdrijvingsfase of verlossingsfase.** Persweeën drijven het kind naar buiten. Ze duurt doorgaans ongeveer anderhalf uur. Soms is een **episiotomie** (de knip) nodig om de geboortemond ruim genoeg te maken. Die krijgt de laatste jaren meer kritiek omdat de genezing trager en minder mooi verloopt dan bij een natuurlijke scheuring.
 3. **Nageboorte.** Met zwakkere weeën worden de resten van de placenta en de vruchtwaterzak naar buiten geduwd, naast de navelstreng, die nog aan de baby vastzit. Dit duurt enkele minuten tot een half uur.
 
-**Voor het kind** is de geboorte allicht een schokkende ervaring: van een warm, donker milieu naar een koude, fel belichte omgeving. Daarom kiest men soms voor een zo donkere en warme ruimte mogelijk. Meestal legt men het kind meteen op de warme buik van de moeder en doorknipt men de navelstreng voorlopig niet.
+**Voor het kind** is de geboorte allicht een schokkende ervaring: van een warm, donker milieu naar een koude, fel belichte omgeving. Daarom kiest men soms voor een zo donkere en warme ruimte mogelijk. Meestal legt men het kind meteen op de warme buik van de moeder en knipt men de navelstreng nog niet meteen door.
 
 **Bonding** (Engels voor binding): het moeder-kindcontact meteen na de geboorte zou de hechting verbeteren. De eerste uren zouden een kritische periode zijn. Dat is wetenschappelijk niet bewezen en weinig hoopgevend voor moeders wier kind meteen medische zorg nodig heeft.
 N: Ontsluiting = opening maken. Uitdrijving = kind naar buiten. Nageboorte = placenta en vruchtwaterzak naar buiten.
@@ -399,7 +399,7 @@ K: Prematuur gaat over de tijd, dysmatuur over het gewicht. Een te licht kind lo
 - **Heel laag geboortegewicht**: minder dan 1250 gram.
 - Vaak geldt: hoe meer prematuur, hoe meer dysmatuur.
 
-**Oorzaken** van prematuriteit en dysmatuurheid: schadelijke invloeden (slechte leefgewoonten, infecties), een hogere leeftijd van de moeder, meerlingen en vruchtbaarheidsbehandelingen.
+**Oorzaken** van prematuriteit en dysmaturiteit: schadelijke invloeden (slechte leefgewoonten, infecties), een hogere leeftijd van de moeder, meerlingen en vruchtbaarheidsbehandelingen.
 
 **Gevolgen van een laag geboortegewicht**
 - Lichamelijk: kinderen hebben het moeilijker, omdat hun organen nog onvoldoende volgroeid zijn om hen te wapenen tegen ongunstige omstandigheden buiten de baarmoeder. Meer risico op verwikkelingen en wiegendood.
@@ -500,7 +500,7 @@ x Hij moet haar gevoelens volledig overnemen | De partner moet begripvol zijn, m
 K: Een zwangere heeft een steunende omgeving nodig. Partnergeweld is dan zeker uit den boze.
 "It takes a village to raise a child." De omgeving moet de moeder fysiek (huishoudelijke taken) en emotioneel steunen, en de vader of partner heeft daarin een belangrijke taak. Dat zijn niet noodzakelijk dezelfde personen.
 
-- **Roken en drinken.** Ontmoediging is moeilijk als de partner rustig verder rookt en drinkt. Beter is dat ze samen proberen te stoppen. Een partner die blijft roken in de buurt zorgt voor passief meeroken, met onder meer een lager geboortegewicht.
+- **Roken en drinken.** Stoppen is moeilijk als de partner rustig verder rookt en drinkt. Beter is dat ze samen proberen te stoppen. Een partner die blijft roken in de buurt zorgt voor passief meeroken, met onder meer een lager geboortegewicht.
 - **Begrip.** De partner toont begrip voor de situatie en laat hevige emoties toe. De omgeving moet een veilige omgeving zijn waarin stress zo veel mogelijk vermeden wordt.
 
 **Partnergeweld.** Het is volledig uit den boze, maar komt vaak voor. In Vlaanderen krijgt 3 tot 8% van de zwangere vrouwen te maken met fysiek of seksueel geweld. Bij de helft begon het geweld pas tijdens de zwangerschap. Mogelijke verklaringen: de vrouw heeft veel zorg nodig, kan minder huishoudelijke taken doen en is mogelijk minder seksueel responsief.
