@@ -278,3 +278,32 @@ x Hij herkent zichzelf in de spiegel | Dat is een ander voorbeeld.
 x Het lacht naar het spiegelbeeld | Dat doen baby's ook.
 x Het zegt "mama" | Dat is geen herkenning van zichzelf.
 ! Het ziet dat de stip bij hemzelf zit.
+
+# 4 | taal2 | Lacan, het knuffelbeest en de eerste woorden | 4.2.3, p. 196-207
+K: Een troostobject helpt de peuter los van mama, en de taal groeit in vaste stappen.
+**Transitioneel object (Winnicott).** Veel kinderen hebben een knuffel of lapje (de "dekentje") dat ze overal meenemen, vooral bij het slapengaan. Dat is geen toeval. Het is een overgang (transitie) tussen mama en de buitenwereld. Het kind voelt zich getroost als mama er niet is, doordat het knuffelobject mama symboliseert. Het geeft een gevoel van veiligheid. Ook de geur van het dekentje is belangrijk. Als de ouders op reis gaan, zorgt dit object ervoor dat de peuter zich minder alleen voelt.
+
+**Begin van het preoperationeel stadium.** De peuter kan nu verkennen op mentaal niveau. Hij kan zich al voorstellingen maken van een boom, maar kan nog niet logisch redeneren of mentale bewerkingen uitvoeren. Hij verwart soms fantasie met realiteit. Zo denkt hij dat mama weet wat hij droomt. De droom is voor hem echt. Dat verklaart angsten, zoals de **pavor nocturnus**. Ook angstaanjagende dingen die ouders opmerken, zoals een peuter die iets ziet dat er niet is, horen bij de ongelimiteerde fantasie. Voorbeeld: een peuter zegt "Mama, de mevrouw daar in de hoek zwaait naar mij". Het kind ziet een schaduw en maakt er een figuur van, of een monster onder het bed.
+
+**Lacan: de betekenaar en het betekende.** Lacan maakt een onderscheid tussen de **betekenaar** (het woord of symbool) en het **betekende** (waar het naar verwijst). Het woord "bal" is de betekenaar en verwijst naar het object, de ronde bal. Voorbeeld: iemand heeft een bepaalde buurman nooit gemogen en ontwikkelt een angst voor die buurman. De angst is een symptoom dat verwijst naar het onderliggende, verdrongen trauma. Volgens Lacan helpt het niet om de angst weg te werken: zodra het ene symptoom verdwijnt, duikt er een nieuw op. Je kan een woord opzoeken in het woordenboek, maar het verwijst altijd naar andere woorden: het betekende zelf bereik je nooit helemaal.
+
+**Taalontwikkeling in stappen** (indicatief, grote individuele verschillen):
+| Leeftijd | Wat lukt? |
+| 8 à 12 maanden | Ongericht "mama" of "papa" zeggen, geluiden imiteren en klanken oefenen |
+| 12 à 16 maanden | Holofrasen, gericht "mama" of "papa" zeggen, één woord zeggen |
+| 18 à 20 maanden | Twee woorden combineren (tweewoordzinnetjes), plaatjes benoemen, eenvoudige verbale opdrachtjes uitvoeren |
+| 24 à 30 maanden | Drie woorden combineren, tegen zichzelf praten, naamvraag-fase ("Wat is dat?") |
+| 30 maanden tot 5 jaar | Differentiatiefase, eigen voornaam zeggen, meervouden gebruiken |
+
+De leeftijden zijn indicatief en verschillen sterk van kind tot kind. Vooral de latere **taalontwikkeling** (woordenschat, grammatica en zinsbouw) hangt af van de omgeving: ouders, vrienden en leerkrachten.
+N: De betekenaar is het woord of symbool. Het betekende is waarnaar het verwijst.
+? Een peuter neemt zijn knuffel overal mee en slaapt er niet zonder. Welk begrip van Winnicott?
++ Transitioneel object
+x Betekenaar | Dat is een term van Lacan.
+x Holofrase | Dat is een eenwoordzin.
+! Het knuffelobject staat symbool voor mama en geeft veiligheid.
+? Een peuter zegt "koek" en bedoelt "geef mij een koek". Wat is dat?
++ Een holofrase
+x Een tweewoordzin | Hij gebruikt maar één woord.
+x Een naamvraag | Dat is "Wat is dat?".
+! Eén woord dat een hele zin vervangt.

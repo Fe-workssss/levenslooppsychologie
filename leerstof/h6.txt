@@ -207,3 +207,26 @@ x Emotionele coping | Dan leert het met het gevoel omgaan.
 x Heteronome moraal | Dan telt enkel de schade.
 x Preconventionele moraal | Dat is Kohlberg, over straf en beloning.
 ! Het kind weegt de bedoeling mee.
+
+# 6 | hersen2 | Hersenen en motoriek van het schoolkind | 6.1.2 en 6.1.3, p. 264-265
+K: De hersenen zijn bijna volgroeid maar blijven plastisch. Stress en onveiligheid schaden ze, stimulatie bouwt ze op.
+**Neurologisch.** Bij het begin van de schoolperiode zijn de hersenen voor het grootste deel volgroeid. Toch stopt de rijping daar niet. De **frontale cortex** (prefrontale cortex, achter het voorhoofd) rijpt nog door. Daar zitten de **executieve functies**: plannen, beslissen, impulscontrole en het sturen van emoties en gedrag.
+- Hersenen zijn in de kindertijd nog erg **plastisch**: nieuwe verbindingen worden snel gelegd. Het kind leert een nieuwe taal, een muziekinstrument of de namen van dinosaurussen veel makkelijker dan een volwassene.
+- **Sociale stimulatie** is naast leervermogen cruciaal. Kinderen die veel positieve sociale interacties krijgen, ontwikkelen hun hersenen beter.
+- **Stress en trauma** hebben een negatieve impact: mishandeling, misbruik of een gevaarlijke thuissituatie zetten het kind in overlevingsmodus (**fight-or-flight**). Dan is er geen energie meer over om te leren, sociale rollen uit te proberen of emoties te controleren. Dit kan leiden tot een emotionele en cognitieve achterstand. Er kan ook **miswiring** optreden: foute hersenverbindingen als gevolg van een onveilige omgeving.
+
+**Motoriek.** Het schoolkind krijgt meer meesterschap over zijn lichaam, zowel op grof- als op fijnmotorisch gebied.
+- **Grof**: bewegingen worden beter dankzij sport, zoals schaatsen, zwemmen, boomklimmen, voetbal en tennis. Reactiesnelheid, snelheid en kracht verbeteren, en er komt coördinatie bij.
+- **Fijn**: het schrijven is belangrijk. Het kind leert lijntjes volgen en netter schrijven. Ook knopen, ritssluitingen en veters worden beheerst. Kinderen die een muziekinstrument bespelen trainen fijne en grove motoriek en gebruiken hun handen onafhankelijk van elkaar.
+- Pianospelen vraagt dat beide hersenhelften tegelijk werken: de pianist leest twee notenbalken tegelijk en bespeelt met elke hand iets anders. Muziekles stimuleert de hersenontwikkeling en leidt tot betere prestaties op cognitieve vaardigheden.
+N: De frontale cortex rijpt het laatst. Hij stuurt plannen, impulsen en emoties.
+? Welk hersengebied rijpt in de schoolleeftijd nog sterk door en stuurt impulscontrole?
++ De prefrontale cortex
+x De visuele cortex | Die is veel eerder rijp.
+x De hersenstam | Die regelt basisfuncties.
+! Daar zitten de executieve functies.
+? Waarom leert een kind in onveilige thuissituatie vaak minder?
++ Het zit in overlevingsmodus en heeft geen energie voor leren
+x Het slaapt te weinig | Dat is niet de kern.
+x De hersenen zijn nog te klein | Ze zijn al grotendeels volgroeid.
+! Stress en onveiligheid schaden de hersenontwikkeling.

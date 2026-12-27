@@ -187,3 +187,31 @@ x Doordat hij leert lezen | Dat gebeurt later.
 x Een tekening van een gebeurtenis | Dat is geen script.
 x Een geheugentest | Dat is iets anders.
 ! Zo onthoud je "naar school gaan" als een vaste volgorde.
+
+# 5 | fantasie | Fantasie, rollenspel en sprookjes | 5.2.4, p. 244-245
+K: De kleuter speelt rollen om de wereld te begrijpen. Sprookjes helpen hem de wereld te ordenen.
+**Magisch denken** blijft bestaan in de kleutertijd, al wordt het minder. Het **fantasiespel** komt nu pas echt goed op gang. De typische vorm is het **rollenspel**: speelkamertje, schooltje, ridderspel. Je krijgt een rol toebedeeld en moet binnen die rol improviseren. De kleuter speelt de winkelier en heeft op een tafel allerlei producten uitgestald, en mama wordt de klant.
+
+**Fantasie als hulpmiddel.** Het spel kan helpen bij het verwerken van moeilijke of beangstigende situaties. Een kleuter die bij de dokter is geweest, speelt het nadien na met een pop of knuffel: hij wordt de dokter, de pop de patiënt. Volgens de levenslooppsycholoog **Jutta Heckhausen** is dit een manier om de onverwerkte ervaring te ontladen: de kleuter probeert door fantasie de ervaring aan te passen, zodat hij de controle over de gebeurtenis terugkrijgt. Het belangrijkste verschil met vroeger: de kleuter is wél beter in staat om de fantasiewereld los te laten en terug in de realiteit te stappen. Fantasie is beter beheersbaar. Fantasie en realiteit onderscheiden is nog niet zo goed als later.
+
+**Sprookjes.** Volgens veel onderzoekers, onder wie Freud, spelen sprookjes een cruciale rol in het fantasieleven van de kleuter. Ze hebben typische kenmerken:
+- Ze maken een **zwart-witbeeld** van de wereld: goed of slecht, sterk of zwak, braaf of stout.
+- Ze bevatten een **moraal**: het goede wordt beloond, het kwade bestraft. Dat helpt het kind te leren wat mag en niet mag.
+- Ze zijn **tijdloos** en komen uit een volkscultuur. Ze gaan over ingrijpende of beangstigende dingen die vaak al eeuwen leven.
+- De **situaties** zijn herkenbaar: verdwalen in een bos is een beetje als verdwalen in de supermarkt. Wolf is een waarschuwing van mama voor vreemden.
+- De **personages** zijn herkenbaar: mama en papa, oma, broertjes en zusjes, een koning, een jager, een prins.
+- Het **hoofdpersonage** is een kind, zodat het kind zich er makkelijk in kan verplaatsen.
+- Ze zijn **veilig**: ze beginnen meestal met "er was eens, heel lang geleden, in een ver land", zodat de beangstigende situatie op afstand blijft.
+
+**Imaginaire vriendjes.** Ook dit hoort bij de fantasie van de kleuter. Een kleuter kan een onzichtbaar vriendje hebben dat hij overal meeneemt. Dat is normaal en past bij de grenzeloze fantasie van deze leeftijd.
+N: Sprookjes helpen het kind te ordenen wat goed en slecht is. Ze zijn bewust veilig verpakt in een ver-van-mijn-bedverhaal.
+? Een kleuter speelt na een dokterbezoek dokter met zijn knuffel. Wat doet hij volgens Heckhausen?
++ Hij verwerkt de ervaring en krijgt er controle over
+x Hij zoekt een imaginair vriendje | Dat is een ander verschijnsel.
+x Hij verwart fantasie en realiteit | Hij weet wel dat het spel is.
+! Fantasiespel kan spanning van een ervaring ontladen.
+? Waarom beginnen sprookjes met "er was eens, heel lang geleden"?
++ Zo blijft de beangstigende situatie veilig op afstand
+x Zodat het kind de datum leert | Dat is geen doel.
+x Zodat het kind niet gaat fantaseren | Het is net bedoeld voor fantasie.
+! Het veilige kader maakt het verhaal minder bedreigend.
