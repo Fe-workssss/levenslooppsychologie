@@ -222,3 +222,104 @@ x Een behoeftefrustratie | Dan werkt iemand anders je tegen.
 x Autonomie | Die heeft ze net wel.
 x Competentie | Daarover zegt de vraag niets.
 ! Ze hoort er niet bij.
+
+# 8 | beweging | Motoriek, sport, bewegen en eten in detail | 8.1.2, p. 350-355
+K: Ervaring maakt vaardig, maar topsport vraagt jeugd. Beweeg dagelijks en eet vooral planten. Dat remt secundaire veroudering.
+**Motoriek.** Wat je als volwassene dagelijks oefent, wordt een routine. Een ervaren bestuurder remt automatisch, een beginner moet nadenken. Met de jaren daalt vooral de **reactiesnelheid** en minder de kalmte. Ervaring compenseert dat: ervaren werknemers werken vaak sneller en maken minder fouten dan beginners.
+
+**Sport.** De piek hangt af van de sport:
+- Techniek en soepelheid (zoals gymnastiek): late adolescentie.
+- Uithoudingssporten (lopen, wielrennen): einde twintig, begin dertig.
+- Krachtsporten: rond veertig, soms later. Krachtsporters hebben daarvoor vaak tien jaar aan krachtopbouw nodig.
+Daarna kun je nog veel doen: begin gerust op latere leeftijd, maar bouw rustig op en laat je begeleiden.
+
+**Rust roest.** Stilzitten betekent wegroesten. Veel mensen bewegen te weinig, vooral wie lager opgeleid is (minder tijd en geld). Dagelijks een half uurtje matige beweging, zoals fietsen of wandelen, vermindert al gezondheidsrisico's. Zit je veel, onderbreek dan het zitten: kort opstaan, een sta-bureau of wandelend vergaderen.
+
+**Bewegingsdriehoek** (Vlaams Instituut Gezond Leven): bovenaan staat wat je het minst doet (lang stilzitten), onderaan wat je dagelijks moet doen (veel bewegen in het dagelijks leven).
+
+**Voedingsdriehoek.** Sinds 2017 staat het belangrijkste onderaan niet meer: het belangrijkste staat bovenaan, dus water en plantaardig voedsel. De zones:
+| Zone | Wat? |
+| Blauw | Water, de basis. Koffie en thee zonder suiker mag ook |
+| Donkergroen | Groenten, fruit, peulvruchten, noten, plantaardige olie |
+| Lichtgroen | Dierlijke producten (vis, zuivel, ei) waarvan het effect neutraal of positief is |
+| Oranje | Wat je kunt eten maar met mate (zoals rood vlees, boter, kokosvet) |
+| Donkerrood | **Ultrabewerkt voedsel**: salami, snacks, fastfood, frisdrank. Zoveel mogelijk vermijden |
+Ook **alcohol** staat in de zone die je moet beperken. Vroeger zei men dat één glas wijn goed was, maar dat klopt niet.
+
+**Blue Zones.** Dan Buettner beschreef gebieden waar veel mensen honderd worden: Sardinië (Italië), Okinawa (Japan), Nicoya (Costa Rica), Ikaria (Griekenland), later ook Loma Linda (Californië). Gemeenschappelijk: veel natuurlijke beweging, sociaal netwerk, weinig stress, plantaardig eten, sociaal engagement en een doel. Kritiek: de gegevens zijn onnauwkeurig en de levensstijl verdwijnt door commerciële invloed.
+N: Ultrabewerkt voedsel zit in de donkerrode zone: dat is niet hetzelfde als gewoon bewerkt voedsel.
+? Een 38-jarige wil topsporter worden in een uithoudingssport. Wat is realistisch?
++ Zijn piek ligt eerder, maar recreatief kan hij zeker verder
+x Hij haalt zijn piek pas op zijn vijftigste | Voor uithouding ligt de piek rond dertig.
+x Beginnen op die leeftijd is uitgesloten | Voor krachtsport zelfs niet: je kan altijd rustig beginnen.
+! Piek hangt af van het type sport, maar bewegen blijft zinvol.
+? Waar staat ultrabewerkt voedsel in de voedingsdriehoek?
++ In de donkerrode zone
+x In de blauwe zone | Dat is water.
+x In de lichtgroene zone | Dat is dierlijk voedsel met neutraal of positief effect.
+! Fastfood, snacks en salami horen in de zone die je zoveel mogelijk vermijdt.
+
+# 8 | overgang | Controles, PMS en overgang in detail | 8.1.2 en 8.1.3, p. 356-359
+K: Controles vangen ziektes vroeg op maar geven ook vals alarm. Hormonen verschuiven bij vrouwen plots, bij mannen traag.
+**Controles in detail**
+- **Borstkanker**: vrouwen van 50 tot 69 krijgen gratis een mammografie. Wie erfelijk belast is, begint vroeger.
+- **Prostaatkanker**: mannen bespreken met hun huisarts of ze zich laten testen (**PSA-waarde** in het bloed, rectaal onderzoek, echografie of biopsie).
+- **Huidkanker**: een jaarlijkse controle is niet nodig, tenzij je al een melanoom had, familiaire aanleg hebt, veel moedervlekken hebt of een moedervlek verandert.
+- **Algemene check-up**: bij 65 plus een jaarlijkse controle en inenting tegen pneumokokken en griep.
+
+**Vals-positieven.** Een test geeft aan dat er iets is terwijl dat niet zo is. Dat kan onnodige angst en onnodige behandeling veroorzaken. Daarom raadt men jaarlijkse check-ups zonder klachten af.
+
+**Premenstrueel syndroom (PMS).** Klachten in de dagen voor de menstruatie door hormoonschommelingen: stemmingswisselingen, prikkelbaarheid, vermoeidheid, gevoelige borsten, hoofdpijn en buikpijn. Veel vrouwen hebben het, een kleiner deel heeft het zwaar. Omgeving en man reageren vaak onbegrijpend, en vrouwen horen soms "ze heeft haar regels". **PMDD** is de ernstige vorm: depressieve gevoelens, hopeloosheid en hevige angst, en het wordt vaak pas na jaren herkend.
+
+**Menopauze.** De laatste menstruatie (pas vast te stellen na een jaar zonder). Meestal rond de leeftijd van 51. Het hormoon oestrogeen daalt plots. Gevolgen:
+- Opvliegers, nachtelijk zweten, slaapproblemen
+- Vaginale droogte, minder libido
+- Blaasproblemen
+- Botontkalking (**osteoporose**), met kans op breuken
+- Soms stemmingsklachten
+
+Het **climacterium** begint al 5 jaar vóór de menopauze en duurt tot ongeveer 5 jaar erna. Veel vrouwen ervaren het negatief, maar anderen ervaren het als een bevrijding: geen zwangerschap meer, wijsheid en status. Bij wie nog kinderwens had, kan het een verliesgevoel geven. Vrouwen praten er op het werk zelden over.
+
+**Mannen.** Het testosteron daalt vanaf zo'n 35 à 40 jaar langzaam, veel trager dan bij vrouwen. Men spreekt van **andropauze** of penopauze, maar dat is geen plotse stop. Gebeurtenissen zoals verlies van een geliefde, een baan of status kunnen het testosteron ook doen dalen.
+N: Vals-positief is niet hetzelfde als vals-negatief: bij vals-positief zegt de test ten onrechte dat je ziek bent.
+? Een test zegt dat iemand een ziekte heeft, maar onderzoek toont dat dat niet zo is. Hoe heet dat?
++ Vals-positief
+x Vals-negatief | Dat is een test die een ziekte mist.
+x Climacterium | Dat is de overgangsperiode bij vrouwen.
+! De test geeft ten onrechte alarm.
+? Waarom daalt het testosteron anders dan oestrogeen?
++ Bij mannen verloopt de daling geleidelijk
+x Bij mannen stopt de productie plots | Dat gebeurt bij het oestrogeen van vrouwen.
+x Bij mannen stijgt het met de leeftijd | Het daalt vanaf zo'n 35 à 40 jaar.
+! De mannelijke daling is traag en nooit zo scherp.
+
+# 8 | flynn | Het Flynn-effect en intelligentie in de volwassenheid | 8.2, p. 366-368
+K: IQ-scores stegen decennialang per generatie. Bij volwassenen dalen vloeiend denken en executieve functies eerder dan kennis.
+**Flynn-effect.** James Flynn merkte in 1984 dat de gemiddelde score op intelligentietests per generatie steeg: wie nu een oude test maakt, scoort hoger dan mensen toen. Dit is een verschil tussen **generaties** (cohorten), niet binnen één mens.
+
+**Verklaringen** (geen enkele is zeker)
+- Betere scholing en voeding, minder ziektes.
+- Meer toegang tot informatie (pers, media, internet).
+- Een complexere maatschappij die abstract denken oefent.
+- De stijging zit vooral in prestatietaken zoals redeneren en ruimtelijk inzicht, minder in kennis.
+
+**Reverse Flynn-effect.** In de laatste decennia vlakt de stijging in sommige landen af of keert ze om. De oorzaak is niet duidelijk en wordt besproken: mogelijk milieu of onderwijs, niet zomaar migratie.
+
+**Binnen een persoon**
+- **Vloeiende intelligentie** (Cattell): redeneren, nieuwe informatie verwerken. Begint al in de volwassenheid te dalen.
+- **Gekristalliseerde intelligentie**: kennis en ervaring, kan blijven stijgen tot ongeveer 70 jaar.
+- De **executieve functies** (plannen, redeneren, afwegen) hangen samen met de frontale cortex en gaan het eerst achteruit. Woordenschat en rekenen blijven langer goed.
+- Hart- en vaatziektes en bloeddoorstroming van de hersenen spelen een rol, evenals roken, slechte voeding, weinig beweging en geen mentale uitdaging.
+
+**Voorbeelden.** Wiskundigen presteren vaak vroeger op hun best (abstract denken). Historici en literatuurwetenschappers vaker later (kennis). Een ervaren bedrijfsleider mist misschien de nieuwste technologie, maar kent de organisatie en onderhandelt beter. Mensen compenseren verlies met ervaring.
+N: Het Flynn-effect gaat over verschillen tussen generaties, niet over de groei van één persoon.
+? Een onderzoeker merkt dat 30-jarigen nu gemiddeld hoger scoren op een IQ-test dan 30-jarigen vijftig jaar geleden. Wat is dit?
++ Het Flynn-effect
+x Een cohorte-effect binnen één persoon | Het gaat om verschillende generaties, niet één persoon.
+x Het hertesteffect | Dat is beter scoren omdat je dezelfde test al kent.
+! Intelligentietests geven per generatie hogere scores.
+? Welk deel van intelligentie blijft het langst goed?
++ Gekristalliseerde intelligentie
+x Vloeiende intelligentie | Die begint al vroeg te dalen.
+x Executieve functies | Die nemen als eerste af.
+! Kennis en ervaring blijven lang stijgen of stabiel.
