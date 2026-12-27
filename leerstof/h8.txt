@@ -74,73 +74,229 @@ x Bij de man daalt geen enkel hormoon | Het testosteron daalt wel, maar traag.
 x Bij de man begint het voor zijn twintigste | De daling komt pas in de volwassenheid.
 ! De daling verloopt bij mannen geleidelijk.
 
-# 8 | denken | Denken en intelligentie | 8.2, p. 361-369
-K: Je redeneert wat trager, maar je weet steeds meer en denkt praktischer.
+# 8 | denken | Postformeel denken | 8.2.1, p. 361-363
+K: Volwassenen denken minder zwart-wit: ze wegen logica, gevoel en wat praktisch haalbaar is tegen elkaar af.
 De hersenen zijn gerijpt rond 22 à 24 jaar. Echt multitasken kan het brein niet.
 
-**Postformeel denken**: logica plus gevoel plus wat praktisch haalbaar is. Niet iedereen bereikt het. **Labouvie-Vief** vroeg: Mary dreigt John te verlaten als hij nog eens dronken is, en het gebeurt. Jongeren zeggen dat ze vertrekt. Volwassenen zeggen: dat hangt ervan af.
+**Postformeel denken** komt na het formeel-operationeel denken van de adolescent: logica plus gevoel plus wat praktisch haalbaar is. Niet iedereen bereikt het.
 
-**Nieuwe interesses.** Wat je als kind haatte, zoals geschiedenis, wordt nu leuk. Een mogelijke uitleg is **overrechtvaardiging**: krijg je punten of een beloning, dan verdwijnt je eigen plezier.
+**Onderzoek van Labouvie-Vief: Mary en John.** John komt dronken thuis en Mary zegt dat ze hem verlaat als dat nog eens gebeurt. Hij komt opnieuw dronken thuis. De deelnemers moeten zeggen wat er nu gebeurt.
+| Wie? | Wat zeggen ze? | Waarom? |
+| Preadolescenten en jongere adolescenten | Mary pakt haar koffers | "Het staat zo in de tekst": als A, dan B. Puur logisch |
+| Oudere adolescenten | Ze snappen dat interpretatie en menselijke aspecten meespelen, maar krijgen dat niet bij de logica | Objectieve en subjectieve elementen verzoenen is moeilijk |
+| Een paar deelnemers | Dat hangt ervan af | Ze denken niet meer in 'of/of'. Objectief zijn is ook rekening houden met je eigen subjectiviteit en die van anderen |
 
-**Intelligentie** is problemen kunnen oplossen.
-| | Vloeiend | Gekristalliseerd |
-| Wat? | Redeneren, nieuwe info verwerken | Kennis, woordenschat, ervaring |
-| Evolutie | Daalt al vanaf jongvolwassen leeftijd | Blijft lang groeien |
+Er is dus geen pasklaar antwoord: het hangt af van persoonlijke factoren, context en emotie. Het vertrek van Mary is niet onvermijdelijk.
 
-**Flynn-effect**: elke 10 jaar steeg het gemiddelde IQ met ongeveer 3 punten, dankzij betere school, voeding en gezondheid. Nu valt dat stil, misschien keert het zelfs om (**reverse Flynn**). Ouderen scoren lager, maar dat komt ook door minder scholing en door de vraagstelling.
-N: Vloeiend is snel nadenken. Gekristalliseerd is wat al vastzit in je hoofd.
-? Oma verslaat iedereen in een kruiswoordraadsel, maar een nieuwe app leert ze traag. Wat is er sterk bij haar?
-+ Gekristalliseerde intelligentie
-x Vloeiende intelligentie | Die is nodig voor de nieuwe app.
-x Formeel-operationeel denken | Dat is een denkstadium, geen soort intelligentie.
-! Woordenschat en kennis blijven lang groeien.
+**Waarom lukt dat sommige volwassenen?** Door een **relativeringsvermogen** dat in de loop van het leven groeit:
+- analogieën met eerdere, vergelijkbare ervaringen
+- omgaan met je eigen waarden en normen
+- ervaren dat situaties zelden zwart-wit zijn
+
+Het is pragmatisch, relativerend en persoonlijk denken, met de ingesteldheid dat er altijd wat te zeggen valt voor het andere standpunt.
+N: Formeel denken is als A, dan B. Postformeel denken is: dat hangt ervan af.
+? Een 13-jarige leest het verhaal van Mary en John en zegt: "Ze vertrekt, want zo staat het in de tekst." Welk denken zie je?
++ Puur logisch denken, zonder oog voor de menselijke kant
+x Postformeel denken met oog voor context | Dan zou hij ook rekening houden met emotie en praktische gevolgen.
+x Concreet-operationeel denken met tastbaar materiaal | Dat is het denken van het schoolkind, met zichtbare dingen.
+! Hij redeneert enkel volgens als A, dan B.
+? Wat verklaart volgens het boek dat sommige volwassenen relativerend kunnen denken?
++ Ervaringen waaruit blijkt dat situaties zelden zwart-wit zijn
+x Ze hebben op school meer logische regels geleerd | Logica alleen leidt net tot als A, dan B.
+x Hun hersenen zijn pas na hun dertigste volgroeid | Dat is geen verklaring in het boek.
+! Het relativeringsvermogen groeit met analogieën en levenservaring.
+
+# 8 | interesses | Veranderende interesses en overrechtvaardiging | 8.2.2, p. 363-364
+K: Wat je als kind saai vond, kan je als volwassene boeien. Beloningen kunnen je eigen plezier doven.
+**Nieuwe interesses.** Als volwassene moet je je leefomstandigheden zelf regelen: woning, gezin, financiën en gezondheid. Daardoor worden bankzaken en beleggingen, binnenhuisarchitectuur en design, of een opgeruimd huis plots boeiend. Een gezinsreis wekt interesse voor verre landen en historische gebouwen. Ook werkgerelateerde thema's komen in beeld: je leest vakliteratuur en volgt vormingen en opleidingen.
+
+**Vreemde vaststelling.** Veel volwassenen raken geïnteresseerd in iets waar ze als kind of tiener een hekel aan hadden, zoals geschiedenis, fysica of wiskunde. Nu kijken ze naar documentaires over het heelal of naar films als Oppenheimer en Interstellar, en luisteren ze naar historische podcasts. Hersenrijping of postformeel denken verklaart dat niet volledig.
+
+**Overrechtvaardiging** (overjustification) verklaart er mogelijk een deel van: intrinsieke motivatie daalt wanneer extrinsieke motivatie erbij komt.
+| | Betekenis | Voorbeeld bij fietsen |
+| **Intrinsieke motivatie** | Een gedrag stellen omwille van het plezier in het gedrag zelf | Je fietst omdat je het gewoon leuk vindt |
+| **Extrinsieke motivatie** | Een gedrag stellen omwille van iets extra's | De fietsvergoeding van je werkgever, je conditie, trots op je inspanning |
+
+Er zijn te veel motieven die het gedrag rechtvaardigen, dus een motivatie moet verdwijnen. Vaak is dat de intrinsieke. Krijg je voor een taak een beloning of kun je een straf vermijden, dan beleef je er minder plezier aan. Het is alsof je de boodschap krijgt: "het is vervelend, dus moeten we je paaien met een beloning." Zo wordt tafel dekken of je kamer opruimen plots onaantrekkelijk.
+
+**Op school.** Misschien las je als kind graag boeken, maar zodra je er een móést lezen voor Nederlands, om punten te halen, vond je het vervelend. Zo kunnen leerlingen een hekel krijgen aan Frans, geschiedenis, aardrijkskunde of fysica: ze worden beloond voor hun inspanning, maar hun eigen interesse daalt. Valt dat 'moeten' weg in de volwassenheid, dan krijgt de interesse plots weer ruimte om te groeien.
+N: Intrinsiek is plezier in de activiteit zelf. Extrinsiek is een beloning of straf erbuiten.
 ? Een kind las graag, tot het per boek geld kreeg. Nu leest het niet meer zonder. Wat is dat?
 + Overrechtvaardiging
 x Aangeleerde hulpeloosheid | Dan gelooft het dat niets helpt.
 x Klassieke conditionering | Dat koppelt twee prikkels.
 ! De beloning verdringt de eigen zin.
+? Welke van deze motivaties is extrinsiek?
++ Je gaat fietsen voor de fietsvergoeding van je werkgever
+x Je gaat fietsen omdat je dat gewoon een fijne bezigheid vindt | Dat is plezier in het gedrag zelf.
+x Je leest een boek omdat het verhaal je meesleept | Ook dat komt uit het gedrag zelf.
+! Een vergoeding of beloning komt van buiten de activiteit.
 
-# 8 | identiteit | Identiteit, generaties en persoonlijkheid | 8.3.1 en 8.3.2, p. 369-377
-K: Je persoonlijkheid ligt grotendeels vast, en je generatie kleurt wie je bent.
-**Erikson in hoofdstuk 8**
-| Leeftijd | Kernconflict | Kern |
-| 18-40 jaar | Intimiteit vs. isolement | Je binden, wederkerig, met passie |
-| 40-65 jaar | Generativiteit vs. stagnatie | Zorgen voor wie na jou komt |
+# 8 | intelligentie | Wat is intelligentie? | 8.2.3, p. 365
+K: Intelligentie is de vaardigheid om problemen op te lossen, en welke problemen dat zijn, hangt af van je omgeving.
+Het denken staat in de volwassenheid op zijn hoogtepunt, en dus ook de intelligentie.
 
-Kritiek: hij vergeet singles, homoseksuele en kinderloze koppels. Freud zegt over de volwassenheid niets meer.
+**Het probleem met definities.** Er bestaan veel meningen over wat intelligentie is. Elke ontwikkelaar van een intelligentietest vindt andere onderdelen belangrijk. Daarom zei de Amerikaanse experimenteel psycholoog **Edwin Boring** dat intelligentie gewoon is wat de test meet. De test bepaalt dus in zekere zin wat intelligentie is.
 
-**Generaties**
-| Naam | Geboren | Typisch |
-| Silent generation | 1925-1945 | Jong trouwen, werken, seks is taboe |
-| Babyboomers | 1946-1964 | Seksuele vrijheid, los van de Kerk, carrière |
-| Generatie X | 1965-1979 | Individualistisch, privacy, eerste gsm |
-| Millennials (Y) | 1980-1994 | Heel divers, zorgeloze jeugd, later somberder |
-| Generatie Z | 1995-2012 | Digitaal, influencers, vaker eenzaam |
-| Generatie Alfa | vanaf 2013 | AI, "polars" |
+**Een werkbare definitie:** de vaardigheid om problemen op te lossen. Die past op elke soort intelligentietest (want tests bestaan uit problemen) en is ook buiten de testomgeving bruikbaar:
+- technische problemen: een poort automatiseren
+- sociale problemen: uit een conflict raken
+- een vreemde taal onder de knie krijgen
 
-**Persoonlijkheid** is stabiel over tijd en situaties, deels aangeboren en deels aangeleerd. De **Big Five** vormen in het Engels het woord **OCEAN**:
-- **Openheid**: nieuwsgierig en tolerant
-- **Consciëntieusheid**: ijverig en stipt
-- **Extraversie**: uitbundig
-- **Aangenaamheid**: vriendelijk en behulpzaam
-- **Neuroticisme**: snel overspoeld door emoties
+**Cultuur en context.** Andere omgevingen leggen andere problemen voor. Een 16-jarige in Siberië heeft een heel andere intelligentie nodig om de winter te overleven dan een jongen uit Roeselare om met groepsdruk om te gaan.
+N: Boring zegt dat de test bepaalt wat intelligentie is. De werkbare definitie zegt: problemen oplossen.
+? Waarom vindt het boek "intelligentie is wat de test meet" een weinig werkbare definitie?
++ Elke testontwikkelaar kiest zelf wat hij in de test opneemt
+x Intelligentie kan enkel bij volwassenen gemeten worden | Het begrip geldt voor alle leeftijden.
+x Een intelligentietest meet enkel het geheugen | Dat staat niet in het boek.
+! Daardoor zou het begrip van test tot test verschillen.
+? Een 16-jarige overleeft een winter in Siberië, een jongen uit Roeselare gaat vlot om met groepsdruk. Wat toont dit?
++ Wat als intelligent geldt, hangt af van de problemen in je omgeving
+x Enkel de jongen uit Roeselare is intelligent | Beiden lossen hun eigen problemen op.
+x Intelligentie bestaat enkel in een testomgeving | De definitie werkt net ook daarbuiten.
+! Problemen oplossen kan technisch, sociaal of cultureel verschillen.
 
-**Midlifecrisis**: "Is dit het nu?" Lang niet iedereen maakt ze mee.
+# 8 | identiteit | Erikson: intimiteit en generativiteit | 8.3.1, p. 369-370
+K: Volgens Erikson draait de jongvolwassenheid om je binden, en de middenvolwassenheid om iets doorgeven.
+**Wat verandert er?** Je gaat op eigen benen staan, draagt zelf verantwoordelijkheid, koopt misschien een woning, begint een serieuze relatie, studeert af en begint te werken. Je krijgt nieuwe vrienden en collega's, wordt misschien papa of mama en verliest je ouders en soms vrienden. Je identiteit en persoonlijkheid krijgen hun finale plooi.
+
+Freud haakte na de adolescentie af. **Erikson** gaat wel door en geeft de volwassenheid twee kernconflicten, voor twee deelfasen.
+| | Jongvolwassenheid | Middenvolwassenheid |
+| Leeftijd in dit hoofdstuk | 18 tot 40 jaar | 40 tot 65 jaar |
+| Kernconflict | **Intimiteit** tegenover **isolement** | **Generativiteit** tegenover **stagnatie** |
+| Wat is de taak? | Hechte relaties ontwikkelen en onderhouden | Zorgen voor de volgende generatie of een bredere gemeenschap |
+| Als het misloopt | Isolatie, eenzaamheid, aliënatie | Gevoel onproductief te zijn, weinig impact, leegte |
+
+**Intimiteit vraagt drie dingen**
+1. Opoffering en wederkerigheid: je eigen belangen worden soms ondergeschikt aan die van de ander.
+2. Passie en opwinding, waarbij de behoeften van de partner minstens even belangrijk zijn als je eigen bevrediging.
+3. De bereidheid om je identiteit te laten samenvallen of versmelten met die van de ander.
+
+Het resultaat is een gelukkige, veilige relatie met inzet, betrokkenheid en zorg. Het mislukt als iemand nog worstelt met rolverwarring en moeite heeft om een identiteit te vinden, of kampt met angst voor verwerping of verlating.
+
+**Generativiteit** is zorgen voor de volgende generatie: het eigen gezin, kinderen en later kleinkinderen, maar ook buurtwerking, mentorschap of jongerenwerking. Je geeft je eigen leven door: ervaring, kennis en wijsheid. Via je job kun je betekenisvol zijn voor de sector waarin je werkt. Je drukt een stempel of laat een blijvende indruk na.
+
+**Kritiek op Erikson.** Hij gaat vooral uit van een volwassene in een relatie, dus weinig oog voor bewust alleenstaande 'happy singles'. Hij vertrekt bijna enkel van heteroseksuele koppels met kinderen als ideale situatie, dus nauwelijks oog voor homoseksuele of bewust kinderloze koppels.
 N: Hoofdstuk 1 geeft bij Erikson 18-35 en 35-65 jaar. Hoofdstuk 8 geeft 18-40 en 40-65 jaar.
 ? Een vrouw van 52 begeleidt jonge collega's en vindt daar voldoening in. Wat toont ze?
 + Generativiteit
 x Intimiteit | Dat gaat over je binden aan een ander.
 x Ego-integriteit | Dat is terugblikken in de ouderdom.
 ! Ze geeft iets door aan de volgende generatie.
+? Een man van 28 vermijdt hechte relaties en voelt zich steeds eenzamer. Welk conflict loopt mis?
++ Intimiteit tegenover isolement
+x Generativiteit tegenover stagnatie | Dat hoort bij 40 tot 65 jaar.
+x Identiteit tegenover rolverwarring | Dat is het kernconflict van de adolescentie.
+! Hij komt niet tot een hechte relatie en eindigt in isolement.
+
+# 8 | generaties | Generaties | 8.3.2, p. 371-375
+K: Een generatie is een groep met een leeftijdsrange van 15 à 20 jaar en een gedeelde identiteit. De namen zijn arbitrair, de verschillen zijn echt.
+**Identiteit in de volwassenheid** is grotendeels gevormd in kindertijd en adolescentie, maar hangt ook samen met je partner, je werk (of werkloosheid), je sociale kringen, hobby's, gezondheid, financiële situatie, vaardigheden, prestaties, etniciteit, religie en de gemeenschap waartoe je behoort. Een identiteit is dus zelden louter persoonlijk: ze is verweven met de context, en die kan nog wijzigen. De volwassene identificeert zich ook vaak met zijn **generatie**.
+
+De indeling is nogal arbitrair en niet per se wetenschappelijk, maar er vallen toch verschillen op in interesses, gedragingen, levenservaringen en levensomstandigheden. Generaties kijken soms wat meewarig of onbegrijpend naar elkaar.
+| Generatie | Geboren | Kenmerken |
+| **Silent generation** | 1925-1945 | Meegemaakt: Tweede Wereldoorlog. Jong huwen en veel kinderen. Dwong burgerrechten af (algemeen en vrouwenstemrecht, gelijkheid voor zwarten, einde van de kolonies). Technologie: vaste telefoon, wasmachine, badkamer. Zwaar werk. Naam uit Time Magazine (1951): ze klommen niet op het podium. Opgevoed om zichtbaar maar niet hoorbaar te zijn |
+| **Babyboomers** | 1946-1964 | Babyboom na de oorlog, zelf minder kinderen. Love and peace. Los van de Kerk en seksuele vrijheid, seksualiteit bespreekbaar en makkelijker echtscheiding. Meer belezen en geschoold: school tot 18 jaar, ook vrouwen. Tv en auto in het gezin, voorbehoedsmiddelen, computer op het werk. Vatbaar voor werkstress, druggebruik en depressie. Werk moet inspirerend, voldoening scheppend en hoogbetaald zijn: carrière |
+| **Generatie X** | 1965-1979 | Moeilijker te definiëren: nogal cynisch, minder revolutionair. Eerste generatie die internet, gsm en smartphone moest leren. Huwelijk geen voorwaarde voor ouderschap. Individualistisch: op jezelf aangewezen zijn is een sterkte. Eerste generatie die haar privacy koestert. Vaak een moeilijke adolescentie, maar als volwassene een goede mentale gezondheid |
+| **Millennials (Gen Y)** | 1980-1994 | Kinderen van babyboomers, volwassen rond de millenniumwisseling. Eerste erg diverse generatie (etniciteit, religie, seksuele oriëntatie): homoseksualiteit veel minder een probleem. Eerste generatie waarbij de leerkracht ter verantwoording wordt geroepen bij slechte prestaties, niet meer vanzelfsprekend het kind. Economisch vaak goed af, maar voelen zich armer dan hun ouders. Zorgeloze adolescentie, als volwassene neerslachtiger |
+| **Generatie Z** | 1995-2012 | Vertrouwd met digitale bronnen en technologie, eerste generatie die AI op school gebruikt. Weinig kritisch tegenover online bronnen en beïnvloedbaar door influencers en TikTok, dus vatbaar voor fake news, complottheorieën en extreme ideeën. Weinig kennis van politiek en actualiteit, lezen weinig kranten en halen hun nieuws uit korte, oppervlakkige berichten. Sociale contacten digitaal, dus vaker eenzaam en vatbaarder voor depressie en zelfbeschadiging. Corona heeft dat versterkt |
+| **Generatie Alfa** | vanaf 2013 | Nog weinig over te zeggen. Verwacht: veel invloed van technologie en AI. Ook **polars** genoemd: de gepolariseerde wereld en de smeltende poolkappen en gletsjers die hun klimaat en levensomstandigheden bepalen |
+
+**Let op.** We zijn geen klonen van elkaar: iedereen is anders, met een eigen persoonlijkheid.
+N: Generatie X komt vóór de millennials. Gen Alfa komt na Gen Z.
+? Welke generatie is volgens het boek de eerste die haar privacy erg koestert?
++ Generatie X
+x Babyboomers | Zij maakten de seksuele revolutie en de computer in de werkcontext mee.
+x Millennials | Zij zijn de eerste erg diverse generatie.
+! Gen X is individualistisch: op jezelf aangewezen zijn is een sterkte.
+? Na een slecht rapport vraagt een ouder in de eerste plaats: "Wat heeft de leerkracht gedaan?" Welke generatie is hier de eerste mee?
++ Millennials
+x Silent generation | Zij leerden zichtbaar maar niet hoorbaar te zijn.
+x Generatie Z | Zij zijn vooral gekend voor digitale bronnen en AI op school.
+! Bij millennials werd niet meer vanzelfsprekend het kind bestraft.
+
+# 8 | generatiekloof | Generatiekloof: punt, flaking en vocal fry | 8.3.2, p. 373-374
+K: Tussen generaties botsen kleine zaken: een punt in een berichtje, een afspraak afzeggen of de manier van praten.
+Er is wellicht geen onoverbrugbare generatiekloof tussen senioren en jongeren. Meestal raken conflicten snel opgelost en begrijpen ze elkaar niet over triviale zaken, zoals:
+| Onderwerp | Oudere generaties | Gen Z |
+| **Punt op het einde van een zin** | Boomers, Gen X en millennials leerden te schrijven met een hoofdletter en een leesteken. "We zijn onderweg." of "Oké." is neutraal en correct bedoeld | Vindt dit intimiderend of zelfs agressief (studie van Lauren Fonteyn, Universiteit Leiden), alsof de afzender nors is |
+| **Flaking** | Afspraakjes zeg je enkel af bij overmacht of als er iets tussenkomt | De neiging om last minute af te zeggen, niet door overmacht maar omdat je geen zin of fut hebt. Reden vaak: nood aan mentale rust. Ze verwachten er begrip voor |
+| **Vocal fry** | Boomers, Gen X en millennials vinden het irritant, arrogant en ongeïnteresseerd | Sommige jongeren, geïnspireerd door influencers zoals Kim Kardashian en Zooey Deschanel, spreken traag met een lage, krakerige stem naar het einde van de zin (zoals spek in de pan). Gen Z vindt dat ontspannen, succesvol, daadkrachtig en zelfbewust |
+
+Vooral vrouwen met een vocal fry worden vaak ingeschat als minder competent, lager opgeleid en minder betrouwbaar. Dat kan hun kansen op de arbeidsmarkt verlagen. In Nederland en Vlaanderen komt vocal fry nog nauwelijks voor: vooral in het Engelse taalgebied.
+N: Flaking is last minute afzeggen zonder echte reden. Vocal fry is een krakerige stem op het einde van een zin.
+? Een 24-jarige zegt een uur voor de afspraak af omdat ze geen fut heeft en rust nodig heeft. Hoe heet dat?
++ Flaking
+x Vocal fry | Dat gaat over een lage, krakerige stem.
+x Musturbation | Dat is een dwingende moet-gedachte van Albert Ellis.
+! Last minute afzeggen zonder overmacht.
+? Een jonge vrouw spreekt met vocal fry bij een sollicitatiegesprek. Hoe komt dat volgens het boek vaak over bij oudere generaties?
++ Als minder competent, lager opgeleid en minder betrouwbaar
+x Als ontspannen, succesvol en zelfbewust | Zo ervaren Gen Z het, niet de oudere generaties.
+x Als bescheiden en behulpzaam | Dat staat niet in het boek.
+! Oudere generaties vinden het irritant en arrogant, wat de jobkansen kan verlagen.
+
+# 8 | persoonlijkheid | Persoonlijkheid en de Big Five | 8.3.2, p. 375-376
+K: Persoonlijkheid stuurt je gedrag, maakt je uniek en blijft redelijk stabiel. De Big Five beschrijven ze met vijf dimensies.
+**Stabiel.** De persoonlijkheid vormt zich in de adolescentie en blijft daarna ongeveer 45 jaar, dus de hele volwassenheid, min of meer stabiel. In de ene groep ben je zelfverzekerd en grappig, in een andere onzeker en stil. Dat zijn geen twee persoonlijkheden: het is jouw unieke 'ik' dat je anders laat voelen en gedragen.
+
+**Vier kenmerken van persoonlijkheid**
+1. Ze stuurt je gedrag. Volgens sommigen is ze gewoon het geheel van je gedragingen.
+2. Ze zorgt dat je gedragingen een logisch geheel vormen. Erg stipt zijn en weinig plichtsbewust zou onlogisch zijn.
+3. Ze maakt je uniek: zelfs een eeneiige tweeling kan verschillen.
+4. Ze is vrij stabiel over tijd en over situaties heen.
+
+Net als bij andere ontwikkeling is het geen of/of tussen genen en opvoeding: **nature en nurture** vormen samen je persoonlijkheid.
+
+**Van types naar dimensies.** Vroeger deelde men mensen in types in, zoals het opvliegende of het melancholische type. Nu beschrijft men persoonlijkheid met **bipolaire dimensies**: continuüms met twee uitersten, waarop iedereen ergens tussen de polen scoort. Er is een brede consensus over vijf dimensies, de **Big Five**, in het Engels het acroniem **OCEAN**:
+| Letter | Dimensie | Vraag |
+| **O** | Openheid voor ervaringen (tegenover gebrek aan openheid) | Sta je open voor esthetische ervaringen, nieuwe ideeën en intellectuele nieuwsgierigheid? |
+| **C** | Consciëntieusheid (tegenover laksheid) | Ben je plichtsbewust, ijverig, doorzettend en ambitieus? |
+| **E** | Extraversie (tegenover introversie) | Ben je spraakzaam, enthousiast en een ambiancemaker, of eerder gereserveerd en rustig? |
+| **A** | Aangenaamheid (tegenover onvriendelijkheid) | Ben je zachtaardig, toegeeflijk, behulpzaam en vrijgevig, en luister je makkelijk naar anderen? |
+| **N** | Neuroticisme (tegenover emotionele stabiliteit) | Reageer je erg emotioneel, met onrust, angst of neerslachtigheid, en raak je snel overspoeld? |
+
+Je kunt op elke dimensie ergens in het midden zitten of extreem. Zo kun je veeleer introvert of extravert zijn, of ertussen.
+
+Zijn vijf dimensies niet te weinig? De Gentse persoonlijkheidspsycholoog **Ivan Mervielde** zegt: met drie basiskleuren kun je een oneindig aantal kleurschakeringen mengen. Vijf dimensies volstaan dus voor het oneindig aantal verschillen tussen mensen. Soms voegt men een zesde dimensie toe: **eerlijkheid en nederigheid**, waarin mensen integer en bescheiden zijn en het eigenbelang ondergeschikt maken aan dat van de gemeenschap.
+N: Neuroticisme gaat over emotionele stabiliteit, niet over een stoornis. Aangenaamheid gaat over vriendelijkheid voor anderen.
 ? Iemand is altijd op tijd, werkt hard en maakt alles af. Welke trek scoort hoog?
 + Consciëntieusheid
 x Aangenaamheid | Dat gaat over vriendelijk zijn voor anderen.
 x Extraversie | Dat gaat over uitbundig zijn.
 ! Plichtsbewust en stipt.
+? Een man is op het werk zelfverzekerd en grappig, maar onder onbekenden onzeker en stil. Wat zegt het boek hierover?
++ Het is één persoonlijkheid die in verschillende situaties anders naar boven komt
+x Hij heeft twee verschillende persoonlijkheden | Het is jouw unieke 'ik', niet twee personen.
+x Zijn persoonlijkheid is helemaal niet stabiel | Persoonlijkheid blijft stabiel over tijd en situaties heen.
+! Persoonlijkheid is stabiel, maar de situatie bepaalt hoe ze zich toont.
+
+# 8 | midlife | Midlifecrisis | 8.3.2, p. 377
+K: Rond de veertig vragen sommigen zich af of dit het nu is, maar de midlifecrisis is een overroepen cliché.
+Een volwassene heeft in kindertijd en jeugd een unieke persoonlijkheid en identiteit opgebouwd. Hij of zij heeft belangrijke beslissingen genomen: een studie, een partner, een beroep, kinderen. Maar rond de veertig bekruipt sommigen een angst: "is dit het dan?" Het besef van een eindig leven dringt door en men vraagt zich af of men alles uit het leven heeft gehaald en of er nog kansen zijn om te grijpen.
+
+**De midlifecrisis** gaat gepaard met wanhoop, angst, teleurstelling, spijt en de wens om achterstanden in te halen, keuzes uit het verleden ongedaan te maken of weer jong te zijn. Het cliché: de veertiger die een motor koopt of zich in een buitenechtelijke relatie stort om zich weer jong en aantrekkelijk te voelen.
+
+**Maar** het cliché is erg overroepen. Lang niet alle volwassenen maken een midlifecrisis door. Veel volwassenen voelen net veel voldoening over hun situatie en de kansen die ze al kregen. Wel twijfelen velen nu en dan, voelt elke verjaardag wat zwaarder, of vinden ze het beangstigend dat ze de tweede helft van hun leven zijn gestart. Een echte crisis hoeft dat niet te zijn: een goed gesprek met een partner, vriend of vriendin is vaak al genoeg om te ventileren en de spanning te laten afnemen.
+N: Twijfel op je veertigste is geen crisis. Een midlifecrisis is een uitzondering, geen regel.
+? Een man van 44 koopt een motor en zegt "ik wil weer jong zijn". Wat zegt het boek over dit beeld?
++ Het is een cliché dat lang niet bij alle volwassenen voorkomt
+x Elke veertiger maakt dit onvermijdelijk door | Lang niet elke volwassene maakt een midlifecrisis door.
+x Het toont altijd dat de relatie op instorten staat | Dat staat nergens in het boek.
+! De midlifecrisis wordt overroepen.
+? Wat helpt volgens het boek vaak al om de spanning bij twijfel in het midden van het leven te verminderen?
++ Een goed gesprek met een partner of goede vriend of vriendin
+x Een nieuwe job zoeken om weer jong te voelen | Dat is het cliché, niet wat het boek aanraadt.
+x Alle keuzes uit het verleden ongedaan maken | Dat is een gevolg van de crisis, geen oplossing.
+! Ventileren geeft al verlichting.
 
 # 8 | liefde | Liefde en relaties | 8.3.3, p. 377-381
 K: Liefde bestaat uit intimiteit, passie en verbintenis.
-**Sternberg: triangulair model.** Intimiteit is nabijheid. Passie is aantrekking. Verbintenis is ervoor kiezen samen te blijven.
+**Van adolescentie naar volwassenheid.** Het amoureuze en seksuele leven van de adolescent was nog nieuw, stormachtig en zoekend. De liefdesrelatie van de volwassene is meestal meer gefundeerd en volwaardig: het gaat niet meer enkel om verliefdheid, maar om een liefde met een realistische toekomstvisie. Er komt veel meer engagement bij kijken: een huwelijk, een woning, wederzijdse financiële verbintenissen, kinderen. Het is niet meer zo vrijblijvend als tijdens de adolescentie.
+
+Een goede, standvastige en veilige relatie bepaalt ook de identiteit van beide partners. Je vormt samen met je partner één onlosmakelijk geheel, zoals 'WardenMyriam'. Tegelijk is het belangrijk om je eigenheid te bewaren en elkaar ruimte te geven: een relatie mag nooit verstikkend zijn.
+
+**Sternberg: triangulair model.** Deze Amerikaanse psycholoog bedacht zijn theorie halverwege de jaren 80, en ze blijft in recentere studies nog overeind. Intimiteit is nabijheid en verbinding: je begrijpt elkaar. Passie is lichamelijke opwinding, aantrekkingskracht en seksualiteitsbeleving. Verbintenis is de beslissing om van elkaar te houden en na verloop van tijd een langdurige relatie op te bouwen.
 | Soort | Intimiteit | Passie | Verbintenis |
 | Aardig vinden | ja | | |
 | Uitzinnigheid | | ja | |
@@ -183,11 +339,14 @@ Een echt moeder- of vaderinstinct is niet bewezen. Wel smelten we van een baby, 
 2. **Verhoogde zorg**: zien waarmee het kind worstelt en er zijn.
 3. **Geweldloos verzet**: bij ernstige problemen een duidelijke grens stellen en je netwerk inschakelen, zonder dreigen of dwingen.
 
-De ouder is een **anker**. Wordt de zee ruwer, dan span je het touw wat strakker.
+De ouder is een **anker**. Het ankertouw mag losser als de omstandigheden dat toelaten en het kind ermee kan omgaan. Wordt de zee ruwer, dan kort je het touw in (meer controle, minder vrijheid) en kunnen er meerdere ankers komen: de anderen in het netwerk op wie je een beroep doet.
 
-**Als kinderen vertrekken**
-- **Legenestsyndroom**: leegte en somberheid, of net nieuwe vrijheid.
-- **Sandwichgeneratie**: tegelijk zorgen voor je kinderen en je ouders.
+**Als kinderen vertrekken.** De opvoeding loopt op haar einde als de kinderen het ouderlijk huis verlaten en zelfstandig gaan leven. Voor ouders kan dat een soort rouwproces zijn, met verlies, leegte, neerslachtigheid, bezorgdheid en eenzaamheid. Soms wordt het vergeleken met liefdesverdriet. Dat heet het **legenestsyndroom**. Het wordt meestal meer toegeschreven aan moeders dan aan vaders, maar het is lang niet zeker dat mannen er minder last van hebben: vrouwen praten er wellicht gewoon sneller over.
+- Het kan even duren voor ouders hun weg vinden in een huis zonder kinderen.
+- Soms blijken de partners uit elkaar gegroeid: jarenlang stonden de kinderen centraal en was er weinig aandacht voor elkaar.
+- Vaak zien ze ook de voordelen van de herwonnen vrijheid: meer tijd, ruimte en geld om weer te doen waar ze zin in hebben.
+
+**Sandwichgeneratie.** Rond dezelfde tijd, of iets later, komt de zorg voor de eigen ouders in de plaats van of bovenop de zorg voor de kinderen. Mensen in hun middelbare leeftijd ervaren dan druk: ze dragen nog zorg voor hun eigen kinderen (zeker als die nog thuis wonen) en houden ook rekening met de behoeften van hun ouders.
 
 N: Gezaghebbend heet ook autoritatief en is met overleg. Autoritair is zonder overleg.
 ? "In dit huis is bedtijd 21 uur. Ik leg uit waarom, en in het weekend kunnen we overleggen." Welke stijl?
@@ -201,18 +360,29 @@ x Verhoogde zorg | Dat is het niveau ervoor, zonder heel het netwerk.
 x Autoritair opvoeden | Dan zouden ze dwingen.
 ! Het derde niveau van waakzame zorg.
 
-# 8 | werk | Werk | 8.3.3, p. 386-390
-K: We werken niet enkel voor geld, maar ook voor contact, uitdaging en groei.
-Mensen zoeken in hun job:
-- goede relaties, **horizontaal** (collega's) en **verticaal** (met de baas)
-- uitdaging en verantwoordelijkheid
-- creativiteit en ontplooiing
+# 8 | werk | Werk | 8.3.3, p. 386-388
+K: We werken niet enkel voor geld, maar ook voor contact, uitdaging en groei. Ongeveer de helft van een mensenleven is loopbaan.
+**Waarom werken mensen?**
+- Tot de jaren 1920: vooral om brood te verdienen en onderdak te betalen.
+- Vanaf de jaren 20: ook voor sociale relaties. **Horizontaal**: een collegiale sfeer onder medewerkers. **Verticaal**: een goede verstandhouding, open communicatie en wederzijds respect tussen werkgever en werknemer.
+- Later: de taakinhoud. Werknemers willen uitdagingen, zich verantwoordelijk en competent voelen, creatief zijn en zich ontplooien.
 
-**Carrière** is een statussymbool geworden. Het probleem is dat het als een verplichting voelt.
+**Carrière en promotie.** Promotie is een statussymbool geworden, met meer verantwoordelijkheid, macht, aanzien en financiële en extralegale voordelen. Veel werknemers voelen het als een verplichting tegenover zichzelf en de omgeving. De vraag is of dat voor werkvoldoening zorgt.
 
-**Albert Ellis** noemt zulke dwingende gedachten **musturbations**: ik móét promotie maken, ik móét het perfect doen. Ze maken je zelden gelukkig.
+**Albert Ellis** (rationeel-emotieve gedragstherapie) noemt dit **musturbation**, een samentrekking van 'must' en 'masturbation': de overtuiging dat je pas een bevredigend leven hebt als je voldoet aan verwachtingen over succes, erkenning en status. Je móét de beste resultaten halen, een duurbetaalde baan hebben, almaar hoger klimmen, met een statuswagen rijden, en perfectionisme nastreven. Dat legt veel druk, geeft angst om de doelen niet te halen en ondermijnt de intrinsieke motivatie. Een cognitieve gedragstherapie kan die foute aannames bijsturen en vervangen door realistischer doelen.
 
-De **zelfdeterminatietheorie** uit hoofdstuk 6 geldt ook hier. Een goede job geeft autonomie, verbondenheid en competentie.
+**Zelfdeterminatietheorie** (Deci en Ryan, hoofdstuk 6): drie basisvoorwaarden voor welbevinden en groei.
+| Behoefte | Op het werk |
+| **Autonomie** | Niet voortdurend gestuurd en gecontroleerd worden. Ook zelf kunnen plannen, beslissen, organiseren, jezelf controleren en bijsturen |
+| **Verbondenheid** | Met collega's, leidinggevenden, ondergeschikten, klanten en leveranciers, leerlingen, studenten of patiënten, en zelfs met de taak, het bedrijf, de merknaam of het product |
+| **Competentie** | Goed zijn in je werk en regelmatig bevestigd worden, met een schouderklopje of positieve feedback |
+
+**Behoeftefrustratie** ontstaat bij tegenwerking: de beloofde promotie gaat naar een collega, je wordt gepest, of je krijgt onmogelijke doelen en wordt erop afgerekend.
+
+**Sociale contacten op het werk.** De meesten beginnen tussen hun 20e en 25e te werken en stoppen tussen hun 60e en 65e. Je brengt veel tijd door met dezelfde mensen, dus is het sociale aspect cruciaal. Een goede band met collega's houdt je soms bij een job die je intrinsiek niet boeit of die te weinig betaalt. Maar goede contacten kunnen ook contraproductief werken.
+| Landschapskantoor | Gevolg |
+| Voordeel | Meer onderlinge samenhorigheid en een aangename sfeer. Via informele gesprekken help je elkaar en weet je wie het moeilijk heeft |
+| Nadeel | Afleiding, dus minder productiviteit en efficiëntie voor wie zich moeilijk kan concentreren |
 N: Horizontaal is op hetzelfde niveau. Verticaal is tussen leidinggevende en medewerker.
 ? "Ik moet voor mijn dertigste teamleider zijn, anders ben ik mislukt." Hoe noemt Ellis dat?
 + Een musturbation
@@ -294,7 +464,7 @@ x De inwoners bewegen er nauwelijks na hun zestigste | Ze bewegen net veel, ook 
 x De inwoners hebben geen toegang tot gezondheidszorg | Ze hebben voldoende toegang tot moderne zorg.
 ! Als leeftijden niet kloppen, klopt ook het aantal honderdjarigen misschien niet.
 
-# 8 | overgang | Controles, PMS en overgang in detail | 8.1.2 en 8.1.3, p. 356-359
+# 8 | overgang | Controles, PMS en overgang in detail | 8.1.2 en 8.1.3, p. 356-360
 K: Controles vangen ziektes vroeg op maar geven ook vals alarm. Hormonen verschuiven bij vrouwen plots, bij mannen traag.
 **Controles in detail**
 - **Borstkanker**: vrouwen van 50 tot 69 krijgen gratis een mammografie. Wie erfelijk belast is, begint vroeger.
@@ -315,7 +485,13 @@ K: Controles vangen ziektes vroeg op maar geven ook vals alarm. Hormonen verschu
 
 Het **climacterium** begint al 5 jaar vóór de menopauze en duurt tot ongeveer 5 jaar erna. Veel vrouwen ervaren het negatief, maar anderen ervaren het als een bevrijding: geen zwangerschap meer, wijsheid en status. Bij wie nog kinderwens had, kan het een verliesgevoel geven. Vrouwen praten er op het werk zelden over.
 
-**Mannen.** Het testosteron daalt vanaf zo'n 35 à 40 jaar langzaam, veel trager dan bij vrouwen. Men spreekt van **andropauze** of penopauze, maar dat is geen plotse stop. Gebeurtenissen zoals verlies van een geliefde, een baan of status kunnen het testosteron ook doen dalen.
+**Mannen.** Ook bij mannen verandert het hormoonniveau, maar trager. Het mannelijke hormoon **testosteron** neemt toe in de adolescentie en begint vanaf zo'n 35 à 40 jaar langzaam te dalen. Die daling begint zelfs vroeger dan bij de vrouw, maar is veel minder plots en steil, en komt nooit zo laag. Mannen maken ook wat estradiol (een oestrogeen) aan en vrouwen wat testosteron, maar veel minder dan hun eigen geslachtshormoon (grafiek van Ober, Loisel en Gilad, 2008).
+- Allerlei gebeurtenissen beïnvloeden de hormoonaanmaak: verliefdheid of seksuele opwinding, sport (ook het winnen of verliezen van je favoriete team) en zelfs de aanblik van een wapen. Mannen die vader zijn geworden maken minder testosteron aan dan kinderloze mannen.
+- Men spreekt als tegenhanger van de menopauze soms van **penopauze** (de penis gaat in pauze) of **andropauze** (de androgenen, de mannelijke hormonen, gaan in pauze). Veel artsen pleiten voor de accuratere, maar complexere benaming 'partiële androgene deficiëntie bij ouder wordende mannen'.
+- Anders dan bij de vrouw eindigt de vruchtbaarheid niet: in principe kan een man levenslang vader worden, al daalt de kans door de zaadkwaliteit en door libido- en potentieproblemen.
+- Er is geen duidelijk lichamelijk moment of symptoom waarop het begint: het testosteron, het libido en de potentie nemen geleidelijk af. Dat kan twijfels, teleurstelling en de behoefte geven om te bewijzen dat je nog aantrekkelijk en seksueel actief bent.
+- Ook energie, spiermassa en spierkracht dalen, de botten worden wat fragieler, de immuniteit daalt, er zijn soms slaapproblemen, stemmingswisselingen en prikkelbaarheid, en het algemene welbevinden daalt.
+
 N: Vals-positief is niet hetzelfde als vals-negatief: bij vals-positief zegt de test ten onrechte dat je ziek bent.
 ? Een test zegt dat iemand een ziekte heeft, maar onderzoek toont dat dat niet zo is. Hoe heet dat?
 + Vals-positief
@@ -328,8 +504,10 @@ x Bij mannen stopt de productie plots | Dat gebeurt bij het oestrogeen van vrouw
 x Bij mannen stijgt het met de leeftijd | Het daalt vanaf zo'n 35 à 40 jaar.
 ! De mannelijke daling is traag en nooit zo scherp.
 
-# 8 | flynn | Het Flynn-effect en intelligentie in de volwassenheid | 8.2, p. 366-368
+# 8 | flynn | Het Flynn-effect en intelligentie in de volwassenheid | 8.2, p. 365-368
 K: IQ-scores stegen decennialang per generatie. Bij volwassenen dalen vloeiend denken en executieve functies eerder dan kennis.
+**Blijft intelligentie stabiel?** Het denkvermogen bereikt zijn hoogtepunt op het einde van de adolescentie of bij het postformeel denken. Tot enkele decennia geleden leek het antwoord op die vraag 'nee': **crosssectioneel** onderzoek, waarin mensen van verschillende cohorten op hetzelfde moment worden vergeleken, toonde dat intelligentie in de volwassenheid en ouderdom achteruit leek te gaan. Maar allicht speelde de onderzoeksmethode zelf een rol.
+
 **Flynn-effect.** James Flynn merkte in 1984 dat de gemiddelde score op intelligentietests per generatie steeg: wie nu een oude test maakt, scoort hoger dan mensen toen. Dit is een verschil tussen **generaties** (cohorten), niet binnen één mens.
 
 **Verklaringen** (geen enkele is zeker)
