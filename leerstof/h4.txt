@@ -253,3 +253,28 @@ x Symbiotische fase | Dan is hij nog één met mama.
 x Scheidingsangst na de oefenfase | Dat is een andere periode.
 x Castratieangst | Dat is een term van Freud.
 ! Het hoort bij de differentiatiefase.
+
+# 4 | spiegel | Fort-da, spiegelstadium en gemengde gevoelens | 4.3.2 en 4.3.3, p. 210-219
+K: Peuters verwerken ervaringen in spel, herkennen zichzelf in de spiegel en voelen tegenstrijdige dingen voor dezelfde persoon.
+**Het fort-da-spel (Freud).** Een kindje van 18 maanden gooit een klosje garen over de rand van zijn bedje en zegt "o-o-o-oh" (het klosje is "fort": weg). Dan haalt hij het terug en zegt "da" (hier). Zo verwerkt hij dat mama weggaat en terugkomt. Hij oefent op symbolische wijze controle over een situatie waarin hij machteloos is. Spel is dus ook een manier om te **verwerken**. Volgens **Lacan** is de taal hier belangrijk: de woorden "fort" en "da" betekenen dat het kind via taal het verlies van mama en haar terugkeer aanduidt. Het klosje is het symbool.
+
+**Symbolisch spel (fantasiespel)** ontstaat in het tweede jaar: het kind "doet alsof". Het poppetje dat papa naar zijn werk ziet vertrekken, kan hij zelf laten vertrekken en weer laten terugkomen. Zo krijgt hij controle.
+
+**Het spiegelstadium van Lacan.** Rond 12 à 15 maanden herkent de peuter zichzelf in de spiegel. Hij ontdekt dat hij losstaat van mama en papa, en dat hij een eigen persoon is. Zijn eigen lichaam lijkt in de spiegel een **geheel**, terwijl hij zichzelf vaak nog als losse delen ervaart. Test: een stipje rouge op de neus. Wijst het kind naar de eigen neus, dan herkent het zichzelf. Dat gebeurt meestal vanaf ongeveer 15 maanden, al is er individuele variatie. Daarna herkent hij zich ook op foto en video, en leert hij zijn naam: hij weet dat hij een kind is en bij de grote mensen hoort.
+
+**Nieuwe emoties.** Naast blijdschap, angst en woede ontstaan **sociale emoties** zoals trots, schaamte, verlegenheid, **sympathie** en nijd. Ook **nieuwe angsten** ontstaan: angst voor het toilet, voor de kapper, voor een poes of een vlieg. Sommige zijn restanten van evolutionaire overlevingsdrang. Een **signaalangst** wijst op een onderliggend probleem, zoals een angst die voortkomt uit een vroegere ervaring.
+
+**Ambivalente gevoelens.** Een peuter kan heel boos zijn op mama of papa en toch van hen houden. Die tegenstrijdige gevoelens zijn bangmakend, maar horen erbij. Wie ze niet kan combineren en dezelfde persoon afwisselend verheerlijkt en verguist, kan later last krijgen van een **borderlinepersoonlijkheidsstoornis**.
+
+**Spel en bouwen.** Het **constructiespel** (blokken) kan voor het leren stappen staan: een toren valt en wordt weer gebouwd. Bij het **kiekeboe-spel** hebben baby's en peuters plezier doordat de spanning stijgt als mama verdwijnt en daalt als ze opnieuw verschijnt. Dit is de **activeringscyclus** van Heckhausen: de spanning moet hoog genoeg zijn maar niet te hoog.
+N: Fort betekent weg, da betekent hier.
+? Een peuter gooit steeds een klosje weg en haalt het terug terwijl hij "weg" en "hier" zegt. Wat doet hij?
++ Hij verwerkt dat mama weggaat en terugkomt
+x Hij oefent zijn grove motoriek | Het gaat om betekenis, niet om motoriek.
+x Hij herkent zichzelf in de spiegel | Dat is een ander voorbeeld.
+! Hij maakt het weggaan van mama symbolisch hanteerbaar.
+? Welk teken toont dat een kind zich in de spiegel herkent?
++ Het wijst naar zijn eigen neus als er een stip op staat
+x Het lacht naar het spiegelbeeld | Dat doen baby's ook.
+x Het zegt "mama" | Dat is geen herkenning van zichzelf.
+! Het ziet dat de stip bij hemzelf zit.
