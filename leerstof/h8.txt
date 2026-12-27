@@ -22,7 +22,7 @@ Bij het gehoor verdwijnen eerst de hoge tonen. **Tinnitus** is een fantoomgeluid
 - uithouding: rond 30 jaar
 - kracht: rond 40 jaar
 
-**Bewegen.** 1 op 2 beweegt nog steeds te weinig. Een half uur per dag kan al volstaan.
+**Bewegen.** 1 op 3 beweegt te weinig. Een half uur per dag kan al volstaan.
 
 **Blue zones** zijn plekken waar mensen opvallend lang leven. Ze bewegen veel, hebben weinig stress, eten lokaal en zorgen voor elkaar.
 N: Smaak gaat achteruit vóór geur: eerst 60, dan 70.
@@ -434,7 +434,7 @@ K: Ervaring maakt vaardig, topsport piekt vroeg, en elke stap telt.
 
 Later beginnen kan, maar bouw rustig op, laat je begeleiden en luister naar je lichaam.
 
-**Rust roest.** Stilzitten is vastroesten. Ongeveer 1 op 2 beweegt nog steeds te weinig. Mensen met een lagere sociaal-economische status hebben het moeilijker om te sporten. Toch hoeft het niet veel tijd of geld te kosten: een half uur matig bewegen per dag, zoals fietsen, stevig wandelen of stofzuigen, kan al volstaan. Zo ga je **secundaire veroudering** tegen.
+**Rust roest.** Stilzitten is vastroesten. Ongeveer 1 op 3 beweegt te weinig. Mensen met een lagere sociaal-economische status hebben het moeilijker om te sporten. Toch hoeft het niet veel tijd of geld te kosten: een half uur matig bewegen per dag, zoals fietsen, stevig wandelen of stofzuigen, kan al volstaan. Zo ga je **secundaire veroudering** tegen.
 
 **Bewegingsdriehoek** (Vlaams Instituut Gezond Leven, 2017), met als motto "elke stap telt":
 - **Dagelijks**: licht bewegen, zoals de trap nemen, wandelen of rechtstaand werken.
@@ -464,7 +464,15 @@ Vier factoren keren terug:
 3. een gemeenschap of familie die voor ouderen zorgt
 4. vooral lokaal geproduceerd voedsel
 
-Het zijn vaak enigszins geïsoleerde (en daardoor vrij hechte) leefgemeenschappen die toch voldoende toegang hebben tot moderne gezondheidszorg. Wat de drie bekendste zones (Sardinië, Loma Linda, Okinawa) delen: familie, niet roken, plantaardig voedsel, veel lichaamsbeweging en sociaal engagement.
+Het zijn vaak enigszins geïsoleerde (en daardoor vrij hechte) leefgemeenschappen die toch voldoende toegang hebben tot moderne gezondheidszorg. De figuur in het boek vergelijkt Sardinië, Loma Linda en Okinawa:
+| Wie deelt wat? | Kenmerken |
+| Alle drie | Familie, niet roken, plantaardig voedsel, veel lichaamsbeweging, sociaal engagement |
+| Enkel Loma Linda | Een gezond sociaal netwerk, noten |
+| Enkel Sardinië | Wijn met veel tannine, tuinbonen |
+| Enkel Okinawa | Sympathieke ingesteldheid, weinig tijdsdruk, kurkuma |
+| Loma Linda en Sardinië | Volkoren, geïsoleerde cultuur |
+| Loma Linda en Okinawa | Soja, geen alcohol, geloof |
+| Sardinië en Okinawa | Geëmancipeerde vrouwen, zonneschijn, tuinieren |
 
 **Kritiek:** te weinig wetenschappelijk, geboortegegevens kloppen niet altijd, en Loma Linda is geen streek maar een religieuze gemeenschap. Bovendien verdwijnen de oude gewoontes. Toch zijn veel van die gewoontes gezond en makkelijk over te nemen.
 
