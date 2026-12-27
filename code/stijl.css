@@ -154,3 +154,19 @@ header h1{padding-right:4px}
 @media (max-width:400px){h1{font-size:23px}.agrow.ag3{grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))}}
 .chip{min-height:40px}
 .tips summary{padding:10px 0}
+
+/* Om te herhalen: elke fout als eigen kaartje */
+.card:has(>.wl){background:none;border:0;padding:0;box-shadow:none}
+.wl{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.wl li{margin:0;padding:16px 18px;border:2px solid var(--outl);border-radius:14px;background:var(--card);box-shadow:0 3px 0 var(--shd);font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+.wq{display:block;font-weight:600;font-size:16px;line-height:1.4}.wq b{font-weight:800}
+.wa{display:block;margin-top:10px;padding:8px 12px;border-radius:10px;font-size:15px}
+.wa i{display:block;font-style:normal;font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;margin-bottom:2px}
+.wa.bad{background:var(--bad-bg);color:var(--bad)}.wa.ok{background:var(--ok-bg);color:var(--ok)}.wa.ok b{font-weight:800}
+.wl .hint{color:var(--muted);font-size:14px}.wl .wu{display:block;margin-top:10px}
+.wa .hint{color:inherit;opacity:.85}
+/* donkere stand: markeerstift wordt een dunne streep, anders ligt hij achter lichte tekst */
+:root[data-theme=dark] .sech{background:linear-gradient(transparent 86%,var(--p6) 86%)}
+:root[data-theme=dark] .lart b,:root[data-theme=dark] .lart strong{background:linear-gradient(transparent 90%,var(--p4) 90%)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .sech{background:linear-gradient(transparent 86%,var(--p6) 86%)}
+:root:not([data-theme=light]) .lart b,:root:not([data-theme=light]) .lart strong{background:linear-gradient(transparent 90%,var(--p4) 90%)}}

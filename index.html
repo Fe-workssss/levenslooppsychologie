@@ -423,6 +423,22 @@ header h1{padding-right:4px}
 @media (max-width:400px){h1{font-size:23px}.agrow.ag3{grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))}}
 .chip{min-height:40px}
 .tips summary{padding:10px 0}
+
+/* Om te herhalen: elke fout als eigen kaartje */
+.card:has(>.wl){background:none;border:0;padding:0;box-shadow:none}
+.wl{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.wl li{margin:0;padding:16px 18px;border:2px solid var(--outl);border-radius:14px;background:var(--card);box-shadow:0 3px 0 var(--shd);font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+.wq{display:block;font-weight:600;font-size:16px;line-height:1.4}.wq b{font-weight:800}
+.wa{display:block;margin-top:10px;padding:8px 12px;border-radius:10px;font-size:15px}
+.wa i{display:block;font-style:normal;font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;margin-bottom:2px}
+.wa.bad{background:var(--bad-bg);color:var(--bad)}.wa.ok{background:var(--ok-bg);color:var(--ok)}.wa.ok b{font-weight:800}
+.wl .hint{color:var(--muted);font-size:14px}.wl .wu{display:block;margin-top:10px}
+.wa .hint{color:inherit;opacity:.85}
+/* donkere stand: markeerstift wordt een dunne streep, anders ligt hij achter lichte tekst */
+:root[data-theme=dark] .sech{background:linear-gradient(transparent 86%,var(--p6) 86%)}
+:root[data-theme=dark] .lart b,:root[data-theme=dark] .lart strong{background:linear-gradient(transparent 90%,var(--p4) 90%)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .sech{background:linear-gradient(transparent 86%,var(--p6) 86%)}
+:root:not([data-theme=light]) .lart b,:root:not([data-theme=light]) .lart strong{background:linear-gradient(transparent 90%,var(--p4) 90%)}}
 /*EINDE-STIJL-CSS*/
 </style>
 </head>
@@ -3389,7 +3405,7 @@ function peRender(){const it=pe.q[pe.i],n=pe.q.length,done=Object.keys(pe.a).len
 function confirmFin(open){const b=$('#fin');if(b.dataset.c)return true;b.dataset.c=1;b.textContent=`Nog ${open} open. Toch indienen?`;return false}
 function peEnd(){const n=pe.q.length;let ok=0;const wrong=[];
   pe.q.forEach((it,k)=>{const a=pe.a[k],g=a!==undefined&&it.o[a]===it.d.c;if(g)ok++;else{logMiss(qKey(it.d));const why=a===undefined?'':(it.d.w.find(x=>x[0]===it.o[a])||[])[1]||'';
-    wrong.push(`<b>Vraag ${k+1}.</b>${pe.z[k]===1?' <span class="zk1">zeker, maar fout</span>':''} ${esc(it.d.q)}<br>Jouw antwoord: ${a===undefined?'<i>niet ingevuld</i>':esc(it.o[a])}${why?` <span class="hint">(${esc(why)})</span>`:''}<br>Juist: <b>${esc(it.d.c)}</b><br><span class="hint">${esc(it.d.e)}</span>`)}});
+    wrong.push(`<span class="wq"><b>Vraag ${k+1}.</b>${pe.z[k]===1?' <span class="zk1">zeker, maar fout</span>':''} ${esc(it.d.q)}</span><span class="wa bad"><i>Jouw antwoord</i>${a===undefined?'niet ingevuld':esc(it.o[a])}${why?` <span class="hint">(${esc(why)})</span>`:''}</span><span class="wa ok"><i>Juist</i><b>${esc(it.d.c)}</b></span><span class="hint wu">${esc(it.d.e)}</span>`)}});
   const conv=n===20?PECONV[ok]:Math.round(ok/n*20);const ph={};pe.q.forEach((it,k)=>{const h=it.d.h;ph[h]=ph[h]||[0,0];ph[h][1]++;if(it.o[pe.a[k]]===it.d.c)ph[h][0]++});const pht=Object.keys(ph).sort().map(h=>{const [a,b]=ph[h];return `<span class="phc${a/b<0.67?' low':''}">H${h}: ${a}/${b}</span>`}).join(' ');const zs=[1,0].map(z=>{const ks=pe.q.map((_,k)=>k).filter(k=>pe.z[k]===z);return [ks.filter(k=>pe.q[k].o[pe.a[k]]===pe.q[k].d.c).length,ks.length]});
   const zt=zs[0][1]+zs[1][1]?`<b>Zeker:</b> ${zs[0][0]} van ${zs[0][1]} juist · <b>Gok:</b> ${zs[1][0]} van ${zs[1][1]} juist.${zs[0][1]&&zs[0][0]<zs[0][1]?` Let op: ${zs[0][1]-zs[0][0]} keer was je zeker, maar fout. Daar zit een misverstand in je kennis.`:''}`:'';addXP(ok*3);
   const hist=store.get('proef',[]);hist.push([ok,conv]);store.set('proef',hist.slice(-20));
@@ -3670,7 +3686,7 @@ function fjRender(){const it=fj.q[fj.i];const opts=it.fixed?it.opts:shuffle(it.o
   <div id="fb"></div><div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" id="nx" hidden>Volgende →</button></div></div>`;
   let done=false;
   const pick=i=>{if(done||!opts[i])return;done=true;const g=opts[i].ok,r=opts.find(o=>o.ok);
-    if(g){fj.ok++;addXP(6);clearMiss(it.k);if(it.card){boxes[key(it.card)]=2;store.set('boxes',boxes)}}else fj.wrong.push(`${esc(it.q)}<br>Juist: <b>${esc(r.t)}</b><br><span class="hint">${esc(it.e)}</span>`);
+    if(g){fj.ok++;addXP(6);clearMiss(it.k);if(it.card){boxes[key(it.card)]=2;store.set('boxes',boxes)}}else fj.wrong.push(`<span class="wq">${esc(it.q)}</span><span class="wa ok"><i>Juist</i><b>${esc(r.t)}</b></span><span class="hint wu">${esc(it.e)}</span>`);
     document.querySelectorAll('.opt').forEach((b,k)=>{b.disabled=true;if(opts[k].ok)b.classList.add('ok');else if(k===i)b.classList.add('bad')});
     $('#fb').innerHTML=fbBox(g,`${!g&&opts[i].why?esc(opts[i].why)+' ':''}${g?'Deze verdwijnt uit je foutenlijst. ':''}<span class="hint">${esc(it.e)}</span>`);$('#nx').hidden=false;$('#nx').focus()};
   document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>pick(+b.dataset.i));
