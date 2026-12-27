@@ -1,47 +1,121 @@
-# 3 | hersenen | Hersenen van de baby | 3.1 en 3.1.1, p. 126-131
-K: Een baby heeft al zijn hersencellen, maar nog weinig verbindingen.
-Een mens wordt eigenlijk te vroeg geboren: een hulpeloze **nestvlieder**. Dat heet de **fysiologische vroeggeboorte**. Het voordeel: hij moet wel leren, en de band met de moeder wordt sterker.
+# 3 | hulpeloos | Hulpeloos geboren en vaccinaties | Inleiding H3 en 3.1, p. 125-128
+K: Een baby kan bijna niets, en net dat dwingt hem om te leren en zich te hechten.
+**Neonatale periode** is de naam voor de eerste levensweken. Een pasgeborene (neonatus) verschilt zo sterk van een baby van tien maanden dat het boek ze vaak apart bespreekt.
 
-**Een hersencel (neuron)** bestaat uit:
-- **cellichaam** met kern: samen vormen die de **grijze stof**
-- **dendrieten**: vertakkingen die informatie ontvangen
-- **axon**: lange uitloper die informatie doorstuurt
-- **synaps**: het uiteinde, waar de informatie overgaat naar de volgende cel
+| | Nestvlieder | Nestblijver |
+| Voorbeeld | Kalf, veulen | Muis, kat, hond |
+| Geboren | Meestal alleen | Met velen in een nest |
+| Bij de geboorte | Vrij zelfredzaam | Hulpeloos |
 
-Een pasgeborene heeft ongeveer 100 miljard neuronen. **Verbindingen** ontstaan pas door te leren en dingen mee te maken.
+De mens is een buitenbeentje: hij wordt meestal alleen geboren zoals een nestvlieder, maar is hulpeloos. **Adolf Portmann** noemt dat de **fysiologische vroeggeboorte**.
 
-Rond het axon groeit een isolerend laagje, de **myelineschede**. Zo gaan signalen sneller. Ze springen van opening naar opening, de **knopen van Ranvier**.
+**Voordelen van die hulpeloosheid**
+- De baby moet zich op anderen richten, wat de hechting sterker kan maken.
+- Hij wordt gedwongen om zich snel motorisch en cognitief te ontwikkelen.
 
-**Pruning** is snoeien: wat je niet gebruikt, verdwijnt. Zo werken de overblijvende verbindingen efficiënter. Daarom is stimulatie zo belangrijk.
+**Vaccinatie.** In België is het poliovaccin verplicht. De andere worden sterk aanbevolen en zijn gratis, op het rotavirus na. Niet vaccineren is een risico voor het eigen kind én vergroot de kans op een epidemie.
+
+**Voorbeeld: mazelen.** De ziekte is erg besmettelijk en soms dodelijk. Baby's krijgen het vaccin pas rond één jaar, dus in hun eerste levensjaar zijn ze afhankelijk van de vaccinatiegraad om hen heen. Goede, wetenschappelijk onderbouwde voorlichting aan ouders is daarom belangrijk.
+N: De mens lijkt een nestvlieder (alleen geboren), maar gedraagt zich als een nestblijver (hulpeloos).
+? Waarom spreekt Portmann van een fysiologische vroeggeboorte?
++ Elke baby komt hulpeloos ter wereld
+x Steeds meer kinderen worden voor 37 weken geboren | Dat is prematuriteit, iets anders.
+x Baby's hebben bij de geboorte te weinig hersencellen | Ze hebben er net iets meer dan een volwassene.
+! Het gaat over de mens als soort, niet over te vroeg geboren kinderen.
+? Wat is volgens het boek een voordeel van die hulpeloosheid?
++ Ze kan de hechting versterken
+x Ze beschermt de baby tegen infecties | Daarvoor dienen antistoffen en vaccins.
+x Ze zorgt dat de baby meer instincten heeft | Hij heeft er net weinig of geen.
+! De baby moet zich wel tot anderen richten.
+
+# 3 | hersenen | Hersenen van de baby | 3.1.1, p. 128-131
+K: Een baby heeft al zijn hersencellen, maar nog weinig verbindingen. Ervaring bepaalt welke blijven.
+**Een neuron (hersencel)**
+| Deel | Functie |
+| Dendrieten | Vertakkingen die informatie ontvangen |
+| Axon | Lange uitloper die informatie doorgeeft |
+| Synaps | Uiteinde van het axon. Raakt het volgende neuron net niet |
+| Myelineschede | Isolerend laagje rond het axon, voor snellere overdracht |
+| Knopen van Ranvier | Onderbrekingen in de myeline, waarover het signaal springt |
+
+**Grijze stof**: cellichamen, dendrieten en synapsen, vooral in de buitenste lagen. **Witte stof**: de verbindingen, wit door de myeline, onder de grijze stof.
+
+**Wat gebeurt er na de geboorte?**
+- **Synaptische verbindingen** ontstaan volop door ervaring en leren.
+- **Myelinisatie** maakt de overdracht sneller. Ze is pas rond 5 jaar min of meer voltooid.
+- **Pruning (snoeien)**, vanaf ongeveer 7 maanden: neuronen en verbindingen die je niet gebruikt, verdwijnen. Een soort natuurlijke selectie die het netwerk efficiënter maakt.
+- **Lateralisatie**: links vooral sequentiële functies (taal), rechts vooral holistische (ruimtelijk inzicht).
+
+**Plasticiteit.** Tot de lateralisatie rond is, kunnen andere hersengebieden een beschadigde functie vrij goed overnemen. Daarna is uitval vaak ernstiger, al blijft er een leven lang wat plasticiteit.
+
+**Stimulatie is cruciaal.** Verbindingen die niet geprikkeld worden, kunnen verdwijnen. Elke functie heeft dus een gevoelige periode.
+
+**Verkeerde stimulatie bestaat ook.** Snelle, felle programma's zoals Cocomelon overprikkelen het brein. Het gevolg is een oppervlakkige aandacht, en verveling of een soort ontwenning zonder scherm. Als rustmiddel werkt het op lange termijn averechts.
 
 Een baby door elkaar schudden kan zware hersenschade geven: het **shaken baby syndrome**.
-N: Dendrieten ontvangen, axonen versturen.
+N: Dendrieten ontvangen, axonen versturen. Myelinisatie versnelt, pruning ruimt op.
 ? Wat gebeurt er bij pruning?
 + Weinig gebruikte verbindingen verdwijnen
 x Er komt een isolerende laag rond het axon | Dat is myelinisatie.
 x Er ontstaan nieuwe hersencellen | Het aantal neuronen neemt net af.
 ! Snoeien maakt het netwerk efficiënter.
-? Welk deel van een neuron vangt informatie op?
-+ De dendrieten
-x Het axon | Dat stuurt informatie door.
-x De myelineschede | Dat is isolatie.
-! Dendrieten zijn de ontvangers.
+? Waarom herstelt een jong kind vaak beter van een hersenletsel dan een volwassene?
++ De lateralisatie is nog niet definitief
+x De myelinisatie is al helemaal voltooid | Die is pas rond 5 jaar min of meer klaar.
+x De pruning is nog niet begonnen | Die start al rond 7 maanden en verklaart dit niet.
+! Andere gebieden kunnen de functie dan nog makkelijker overnemen.
 
-# 3 | motoriek | Bewegen: van reflex tot stappen | 3.1.2 en 3.1.3, p. 131-141
-K: Eerst zijn er reflexen, daarna groeit de controle van hoofd naar voeten en van midden naar buiten.
-**Reflexen** zijn automatisch. Sommige blijven (niezen, slikken), andere verdwijnen:
-- **Zoekreflex**: aai je over de wang, dan draait het hoofd mee.
-- **Zuigreflex**: iets in de mond wordt aangezogen.
-- **Grijpreflex**: iets in de handpalm wordt vastgepakt.
-- **Mororeflex**: bij schrikken gaan de armen open en weer dicht.
-- **Babinskireflex**: strijk over de voetzool en de tenen spreiden.
-- **Asymmetrische tonische halsreflex**: hoofd opzij geeft de schermhouding.
+# 3 | reflexen | Reflexen en gedragstoestanden | 3.1.2, p. 131-135
+K: Een pasgeborene leeft op reflexen en slaapt het grootste deel van de dag.
+De bewegingen van een neonatus zijn vooral onwillekeurig: **houdingen** (opgetrokken beentjes, gebalde vuistjes) en **reflexen**.
 
-**Slapen.** Een pasgeborene slaapt 16 à 20 uur per dag, in cycli van ongeveer 40 minuten. Er zijn vijf **gedragstoestanden**, van rustige slaap tot huilen.
+| Soort | Betekenis | Welke? |
+| Blijvend | Heb je als volwassene ook | Hoesten, niezen, slikken, braken, ooglid, kniepees |
+| Voorbijgaand, archaïsch | Vroeger in de evolutie nuttig, nu niet meer nodig | Grijp-, voetzoolgrijp-, stap-, kruip-, zwem-, Moro-, Babinski- en tonische nekreflexen |
+| Voorbijgaand, niet-archaïsch | Nog altijd nodig om te overleven | Snuffel- of zoekreflex en zuigreflex |
 
-**Twee richtingen** in de motoriek:
+De meeste voorbijgaande reflexen verdwijnen rond 3 maanden. Zijn ze er niet, of verdwijnen ze niet, dan kan dat wijzen op een motorisch of neurologisch probleem.
+
+**De archaïsche reflexen**
+- **Grijpreflex**: vinger in de handpalm, het handje sluit stevig.
+- **Voetzoolgrijpreflex**: druk op de voetzool, de teentjes krullen.
+- **Stapreflex** en **kruipreflex**: raakt hij een oppervlak, dan maakt hij stap- of kruipbewegingen.
+- **Zwemreflex**: spartelen met het gezicht naar beneden in water.
+- **Mororeflex**: bij een plotse beweging van het hoofd gooit hij armen en handen open en sluit ze weer.
+- **Babinskireflex**: strijk langs de rand van de voetzool, de teentjes strekken en de grote teen gaat omhoog. Verdwijnt pas tegen het einde van het eerste jaar.
+- **Asymmetrische tonische nekreflex**: hoofd opzij, dan strekken arm en been aan die kant en buigen ze aan de andere kant, zoals een schermer.
+- **Symmetrische tonische nekreflex**: hoofd naar voren, dan plooien de armen en strekken de benen. Naar achteren is het omgekeerd.
+
+**Geautomatiseerd voedingsschema**: zoekreflex (mond naar de aanraking), dan zuigreflex, dan slikreflex. Enkel de slikreflex is blijvend.
+
+**Vijf gedragstoestanden (Prechtl).** Een neonatus slaapt 16 tot 20 uur per dag, in cycli van ongeveer 40 minuten.
+| Toestand | Kenmerken |
+| 1. Rustige, diepe slaap | Regelmatige ademhaling, bijna geen beweging |
+| 2. Actieve slaap (remslaap) | Onregelmatige ademhaling, snelle oogbewegingen, grimassen, dromen |
+| 3. Halfslaap (passieve of rustige waaktoestand) | Subtiele beweging, tussen waken en slapen |
+| 4. Actieve waaktoestand | Heldere blik, reageert op prikkels en op mensen dichtbij |
+| 5. Huilen | Weinig gericht op de buitenwereld, reageert vooral op voeding |
+
+Bij een neonatus is ongeveer de helft van de slaap remslaap. Dat aandeel daalt met de leeftijd.
+N: Archaïsch = vroeger nuttig. Niet-archaïsch = nu nog nuttig. Allebei gaan ze voorbij.
+? Welke reflex is voorbijgaand maar wel nodig om te overleven?
++ De zuigreflex
+x De slikreflex | Die is ook nodig, maar blijvend.
+x De stapreflex | Die is archaïsch en nu niet meer nodig.
+! Zuig- en zoekreflex zijn niet-archaïsche voorbijgaande reflexen.
+? Een pasgeborene ligt met gesloten ogen, ademt onregelmatig en trekt grimassen. In welke toestand is hij?
++ De actieve slaap
+x De rustige slaap | Dan is de ademhaling regelmatig en beweegt hij amper.
+x De actieve waaktoestand | Dan kijkt hij helder rond.
+! Dit is remslaap, waarin hij wellicht droomt.
+
+# 3 | motoriek | Bewegen: van hoofd naar voeten | 3.1.3, p. 135-141
+K: De controle groeit van hoofd naar voeten en van midden naar buiten.
+Lichaam en motoriek helpen elkaar: sterkere spieren en betere zenuwbanen maken nieuwe bewegingen mogelijk, en oefenen maakt het lichaam weer sterker. Stimulatie door de verzorgers is daarbij erg belangrijk.
+
+**Twee groeirichtingen**
 - **Cefalo-caudaal**: van hoofd naar voeten.
-- **Proximo-distaal**: van het midden naar de uiteinden.
+- **Proximodistaal**: van het midden van het lichaam naar de uiteinden.
 | Stadium | Maanden | Wat lukt? |
 | Kijkstadium | 0-3 | Scherp zien op 20 cm, blikveld wordt ruimer |
 | Grijpstadium | 3-6 | Gericht grijpen |
@@ -51,17 +125,17 @@ K: Eerst zijn er reflexen, daarna groeit de controle van hoofd naar voeten en va
 
 N: Cefaal komt van hoofd, caudaal van staart. Proximaal is dichtbij de romp, distaal is ver weg.
 ? Een baby kan eerst zijn schouder sturen en pas later zijn vingers. Welke richting is dat?
-+ Proximo-distaal
++ Proximodistaal
 x Cefalo-caudaal | Dat gaat van hoofd naar voeten.
 x Asymmetrisch-tonisch | Dat is een reflex.
 ! Van het midden van het lichaam naar de uiteinden.
-? Een deur slaat dicht, de baby gooit zijn armen open en brengt ze weer samen. Welke reflex?
-+ Mororeflex
-x Grijpreflex | Die komt door aanraking van de handpalm.
-x Babinskireflex | Die gaat over de tenen.
-! Dit is de schrikreflex.
+? Een baby kan zijn hoofd al optillen maar nog niet op zijn benen steunen. Welke richting zie je?
++ Cefalo-caudaal
+x Proximodistaal | Dat gaat van de romp naar handen en voeten.
+x Archaïsch | Dat is een soort reflex.
+! De controle begint bij het hoofd en zakt naar de voeten.
 
-# 3 | waarnemen | Waarnemen en eerste leren | 3.2.1 en 3.2.2, p. 141-154
+# 3 | waarnemen | Waarnemen en eerste leren | 3.2.1 en 3.2.2, p. 141-153
 K: Baby's nemen meer waar en leren sneller dan je denkt.
 **Zintuigen.**
 - **Zicht**: scherp op 20 à 30 cm. Voorkeur voor gezichten en voor prikkels die niet té complex zijn.
@@ -93,134 +167,6 @@ x De baby heeft hoogtevrees | Dan zou de hartslag stijgen.
 x De baby ziet geen diepte | Dan zou er niets veranderen.
 ! Een dalende hartslag wijst op aandacht, niet op angst.
 
-# 3 | sensomotorisch | Piaget: zes stapjes tot 2 jaar | 3.2.3, p. 154-159
-K: Van reflex naar denken in het hoofd, in zes deelstadia.
-| Maanden | Deelstadium | In gewone taal |
-| 0-1 | Ongecoördineerde reflexhandelingen | Mijn lichaam reageert vanzelf |
-| 1-4 | Primaire circulaire reacties | Dit voelt leuk aan mijn lijf, nog eens |
-| 4-8 | Secundaire circulaire reacties | Dit doet iets met dat ding, nog eens |
-| 8-12 | Intentioneel handelen | Ik doe dit om dat te krijgen |
-| 12-18 | Tertiaire circulaire reacties | Wat als ik het anders doe? |
-| 18-24 | Geïnterioriseerde tertiaire reacties | Ik bedenk het eerst in mijn hoofd |
-
-**Circulair** betekent: het is leuk, dus ik herhaal het. Bij primair draait het om het **eigen lichaam**, zoals duimzuigen. Bij secundair om de **buitenwereld**, zoals een rammelaar. Bij tertiair om **iets nieuws** uitproberen.
-
-Bij het intentioneel handelen horen **objectpermanentie** (iets bestaat nog, ook als je het niet ziet), **scheidingsangst** en **vreemdenangst**.
-
-Bij de laatste stap kan het kind zich iets voorstellen. Dat is de brug naar het preoperationeel denken.
-N: Secundair lijkt bewust, maar is semi-intentioneel. Echt een doel nastreven begint pas bij 8 maanden.
-? Een baby van 14 maanden laat zijn lepel telkens van een andere hoogte vallen. Welk deelstadium?
-+ Tertiaire circulaire reacties
-x Secundaire circulaire reacties | Dan herhaalt hij hetzelfde effect, zonder variatie.
-x Primaire circulaire reacties | Dan gaat het om het eigen lichaam.
-! Hij varieert om te zien wat er gebeurt.
-? Een baby trekt een doek weg om de bal eronder te pakken. Wat toont dat?
-+ Objectpermanentie
-x Uitgestelde imitatie | Hij doet niemand na.
-x Adualisme | Dat is geen verschil voelen tussen zichzelf en de ander.
-! Hij weet dat de bal er nog is.
-
-# 3 | gevoel | Gevoel, zelf en persoonlijkheid | 3.3.1 en 3.3.2, p. 159-164
-K: Gevoelens beginnen simpel en worden fijner. Ook het zelfgevoel groeit stap voor stap.
-**De eerste 1000 dagen** lopen van conceptie tot 2 jaar. Hersenen en organen zijn dan extra kwetsbaar. Slechte omstandigheden verhogen de kans op latere problemen. Maar het is niet allesbepalend, en het mag ouders niet bang maken: ook beleid en steun zijn nodig.
-
-**Freud**: orale fase. Loopt het mis, dan zou je later pessimistisch, achterdochtig of afgunstig zijn. **Erikson**: basisvertrouwen, dankzij veilige en geborgen zorg.
-
-**Emoties** in volgorde:
-1. Aantrekking en afkeer, bij de geboorte
-2. Sociale glimlach, 2 à 3 maanden
-3. Woede, angst en hechting, rond een half jaar
-4. Zelfbewuste emoties zoals schaamte, schuld en trots, in het tweede levensjaar
-
-**Zelfgevoel volgens Stern.** Eerst voelt een baby wellicht geen grens tussen zichzelf en de wereld (**adualisme**).
-| Sense of a... | Vanaf | In gewone taal |
-| emergent self | Geboorte | Ik leg verbanden in mijn lijf |
-| core self | 3 maanden | Ik ben één geheel |
-| subjective self | 7 maanden | Jij voelt iets anders dan ik |
-| verbal self | 15 maanden | Ik kan erover praten met jou |
-
-**Persoonlijkheid** is deels aangeboren, deels aangeleerd. **Temperament** is hoe **sterk** je reageert, vooral aangeboren. **Karakter** is de **richting** van je gedrag, vooral aangeleerd.
-N: Temperament is het volume, karakter is het lied.
-? Een baby beseft dat mama iets anders kan beleven dan hijzelf. Welk zelfgevoel van Stern?
-+ Sense of a subjective self
-x Sense of a core self | Dan voelt hij zich één geheel, los van de ander.
-x Sense of a verbal self | Dan deelt hij zijn beleving via taal.
-! Rond 7 maanden, de theory of separate minds.
-? Welke emotie verschijnt pas in het tweede levensjaar?
-+ Trots
-x Woede | Die is er rond een half jaar.
-x Angst | Die is er rond een half jaar.
-! Voor trots moet je jezelf kunnen zien door andermans ogen.
-
-# 3 | sociaal | Sociaal contact en taal | 3.3.3, p. 164-168
-K: Een baby zoekt van bij de geboorte contact, en oefent taal lang voor het eerste woord.
-**Glimlach.** Tot 6 à 8 weken is hij **endogeen**: van welbehagen. Daarna is hij **sociaal**: gericht naar mensen.
-
-**Angst rond 8 maanden** is een teken van vooruitgang. **Vreemdenangst**: bang voor onbekenden. **Verlatingsangst**: bang als de ouder weggaat, met een piek rond 14 maanden.
-
-**Huilen** is eerst **respondent** (een reactie op honger of pijn) en later ook **operant** (om iets te krijgen).
-
-**Winnicott** spreekt van de **good enough mother**: eerst goed ingaan op de noden, daarna stilaan loslaten. Perfect hoeft niet.
-
-**Taal in de prelinguale periode:**
-| Leeftijd | Fase |
-| 0-6 weken | Huilen |
-| 6 weken - 4 maanden | Vocaliseren ("aaah") |
-| 4-8 maanden | Polyglot brabbelen: klanken uit alle talen |
-| 8-12 maanden | Monoglot brabbelen: klanken van de eigen taal |
-| ongeveer 12 maanden | Eerste woordjes |
-
-**Verwachtingen van ouders** kunnen zwaar wegen. Soms moet een kind een relatie redden, een partner vervangen, bondgenoot zijn of een overleden kind vervangen.
-N: Poly is veel, mono is één. Polyglot komt eerst.
-? Een baby van 10 maanden brabbelt met een Vlaamse zinsmelodie. Hoe heet dat?
-+ Monoglot brabbelen
-x Polyglot brabbelen | Dan gebruikt hij klanken uit allerlei talen.
-x Vocaliseren | Dat zijn losse klinkers, vroeger in de ontwikkeling.
-! Klanken en melodie van de eigen taal, 8-12 maanden.
-? Een baby van 3 weken glimlacht in zijn slaap. Wat is dat?
-+ Een endogene glimlach
-x Een sociale glimlach | Die is naar iemand gericht, vanaf 6 à 8 weken.
-x Een imitatie | Hij ziet niemand.
-! Hij komt van binnenuit.
-
-# 3 | hechting | Hechting | 3.4, p. 168-179
-K: Een kind hecht zich aan wie warm en juist reageert op zijn signalen.
-**Sensitieve responsiviteit** is signalen zien, goed begrijpen en er gepast op reageren. **Mind-mindedness** is je kind zien als iemand met een eigen binnenwereld. Knuffelen maakt **oxytocine** vrij, wat stress en angst verlaagt. Het **still face experiment** toont hoe snel een baby van streek raakt als mama niet meer reageert.
-
-**Bowlby: vier fasen**
-| Fase | Maanden | Kern |
-| Voorhechtingsfase | 0-3 | Voorkeur voor mensen, nog niet voor een persoon |
-| Beginnende gehechtheid | 3 tot 6 à 8 | Voorkeur voor bekenden, geen afkeer van anderen |
-| Feitelijke gehechtheid | 6 à 8 tot 18 à 24 | Heel nauwe band met enkelen |
-| Doelgecorrigeerd partnerschap | vanaf 18 à 24 | Rekening houden met wat de ander wil |
-
-**Ainsworth: de vreemde situatie.** Kijk vooral naar de hereniging:
-| Type | % | Bij de hereniging |
-| Veilig | 58 | Zoekt troost en kalmeert snel |
-| Vermijdend | 23 | Negeert de ouder |
-| Afwerend | 19 | Zoekt de ouder maar duwt hem ook weg |
-| Gedesorganiseerd | minder dan 1 | Verward, tegenstrijdig, bevriest |
-
-**Bosmans: hechting als leerproces (veiligheidsleren)**
-- Klassiek: de ouder wordt de voorspeller van iets goeds.
-- Operant: steun zoeken werkt, dus doe ik het vaker.
-- **Toestandsvertrouwen** is vertrouwen op één moment. Herhaalt dat zich, dan wordt het **trekvertrouwen**: algemeen en stabiel. Zo ontstaat een **secure base script**.
-
-Daaruit komt **ABFT**, een gezinstherapie bij onder meer gedragsproblemen en suïcidale jongeren.
-
-**Intergenerationele overdracht**: hoe je opgevoed bent, geef je vaak door. Dat is een kans, geen vaststaand lot.
-N: Enkel het vermijdende kind zoekt de ouder niet op. Opzoeken alleen bewijst dus nog geen veilige hechting.
-? Een kind loopt bij de hereniging naar mama, maar slaat haar en blijft ontroostbaar. Welk type?
-+ Afwerend gehecht
-x Vermijdend gehecht | Dat kind negeert mama.
-x Veilig gehecht | Dat kind kalmeert snel.
-! Tegelijk zoeken en wegduwen.
-? Een peuter wacht even met spelen omdat papa eerst wil bellen. Welke fase van Bowlby?
-+ Doelgecorrigeerd partnerschap
-x Feitelijke gehechtheid | Daar draait het om nabijheid bij enkele personen.
-x Beginnende gehechtheid | Daar is er enkel voorkeur voor bekenden.
-! Hij houdt rekening met het plan van de ander.
-
 # 3 | logica | Wat weet een baby al? Experimenten en leerprocessen | 3.2.2, p. 146-153
 K: Baby's kijken langer naar wat onmogelijk lijkt. Dat toont een soort aangeboren inzicht, maar bewijst geen echt begrip.
 **Het onmogelijke gebeuren van Baillargeon.** Een baby van 3,5 tot 4,5 maanden ziet een schermpje dat 180 graden kantelt, zoals een ophaalbrug. Daarna wordt een blokje achter de baan gezet. Bij het **mogelijke** gebeuren stopt het schermpje op het blokje. Bij het **onmogelijke** gebeuren kantelt het schermpje door het blokje heen, alsof het blokje niet bestaat. De baby kijkt dan veel langer. Hij verwacht dus dat een voorwerp blijft bestaan en ruimte inneemt.
@@ -248,3 +194,256 @@ x Hij is moe | Het gaat om het verschil tussen mogelijk en onmogelijk.
 x Klassieke conditionering | Daar worden twee prikkels gekoppeld.
 x Habituatie | Daar neemt de reactie af door wennen.
 ! Het gedrag wordt bekrachtigd door het bewegende mobiel.
+
+# 3 | sensomotorisch | Piaget: zes stapjes tot 2 jaar | 3.2.3, p. 154-158
+K: Van reflex naar denken in het hoofd, in zes deelfasen. Denken is hier nog prikkels krijgen en reageren.
+**Twee processen**
+- **Assimilatie**: iets nieuws past in wat je al kan. De baby zuigt aan de fles zoals aan de borst.
+- **Accommodatie**: je past je schema aan. De speen werkt anders, dus leert hij anders zuigen.
+
+Zijn beide op elkaar afgestemd, dan is er **equilibrium**. Assimilatie zonder accommodatie geeft **desequilibrium**.
+
+| Maanden | Deelfase | In gewone taal |
+| 0-1 | Ongecoördineerde reflexhandelingen | Mijn lichaam reageert vanzelf op een prikkel |
+| 1-4 | Primaire circulaire reacties | Dit voelt leuk aan mijn lijf, nog eens |
+| 4-8 | Secundaire circulaire reacties | Dit doet iets leuks met dat ding, nog eens |
+| 8-12 | Intentioneel handelen | Ik doe dit om dat te krijgen |
+| 12-18 | Tertiaire circulaire reacties | Wat als ik het anders doe? |
+| 18-24 | Geïnterioriseerde tertiaire circulaire reacties | Ik probeer het eerst in mijn hoofd |
+
+**Circulaire reactie (kringreactie)**: gedrag is leuk, dus herhaalt de baby het. Dat is operante conditionering.
+| | Primair | Secundair |
+| Gericht op | Eigen lichaam | De buitenwereld |
+| Motivatie | Intrinsiek: het gedrag zelf is leuk | Extrinsiek: het gevolg is leuk |
+| Voorbeeld | Spartelen, geluidjes, zuigen op een fopspeen | Het mobieltje raken zodat het draait |
+
+Bij secundaire reacties lijkt de baby een doel te hebben, maar dat is schijn: hij is **semi-intentioneel**. Het begon toevallig.
+
+**Intentioneel handelen**: nu scheidt hij middel en doel. Hij tilt het kussen op (middel) om de fopspeen te vinden (doel). Dat toont **objectpermanentie**: iets bestaat nog, ook als je het niet ziet.
+
+**Angsten die daarbij horen**
+- **Achtmaandenangst of scheidingsangst**: mama blijft in zijn hoofd, dus hij mist haar. In alle culturen, met een piek rond 14 maanden.
+- **Vreemdenangst**: vaak iets eerder, volgens sommigen al rond 6 maanden. Baby's reageren negatiever op mannen dan op vrouwen, en op volwassenen dan op kinderen.
+
+**Kritiek van Baillargeon.** In haar proef houden baby's van ongeveer 4 maanden al rekening met een blokje dat ze niet zien. Volgens haar begrijpen ze dus vroeger dat iets blijft bestaan, maar kunnen ze dat vóór 8 maanden nog niet omzetten in een gerichte actie.
+
+**Laatste twee stappen.** Een peuter gooit vanuit zijn stoel verschillende dingen op de grond om te zien en te horen wat er gebeurt (tertiair). Later doet hij dat in gedachten: hij gooit het níet, want hij weet dat mama boos wordt (geïnterioriseerd). Daarvoor is voorstellingsvermogen en **symbolisering** nodig, typisch voor de peuter.
+N: Secundair lijkt doelgericht, maar is semi-intentioneel. Echt een doel nastreven begint pas rond 8 maanden.
+? Een baby van 14 maanden laat zijn lepel telkens van een andere hoogte vallen. Welke deelfase?
++ Tertiaire circulaire reacties
+x Secundaire circulaire reacties | Dan herhaalt hij hetzelfde effect, zonder variatie.
+x Primaire circulaire reacties | Dan gaat het om het eigen lichaam.
+! Hij experimenteert: wat als ik het anders doe?
+? Waarom vinden baby's volgens Baillargeon een verstopt speeltje vóór 8 maanden niet?
++ Ze kunnen nog geen gerichte actie uitvoeren
+x Ze weten niet dat het speeltje blijft bestaan | Dat is net de uitleg van Piaget.
+x Ze zien nog niet scherp genoeg om het te zoeken | Dat zegt ze niet.
+! Het besef is er volgens haar wel, de gecoördineerde handeling nog niet.
+
+# 3 | dagen | De eerste duizend dagen, Freud en Erikson | 3.3 en 3.3.1, p. 159-161
+K: De periode van conceptie tot twee jaar is erg gevoelig, maar ze beslist niet alles.
+**De eerste duizend dagen** lopen van de conceptie tot de tweede verjaardag. Hersenen en organen zijn volop in ontwikkeling en dus kwetsbaar.
+- **Schadelijk**: onder meer roken, alcohol, stress, verwaarlozing, misbruik, voedingstekort, ongezonde huisvesting en psychische problemen van ouders.
+- **Mogelijk gevolg**: een achterstand die moeilijk in te halen is, en meer risico op diabetes, depressie, gedragsproblemen of een zwakkere immuniteit.
+
+**Vicieuze cirkel van stress.** Een gestreste moeder reageert gespannener. Het kind krijgt **regulatieproblemen**: meer huilen, moeilijker slapen en eten. Dat geeft de moeder weer meer stress.
+
+**Kritiek van Noens en Ramaekers (2024).** Ze ontkennen het belang niet, maar waarschuwen voor overdrijving:
+- Het legt veel druk op ouders. Krampachtig opvoeden werkt averechts.
+- "Je krijgt maar één kans" klinkt deterministisch, alsof niets nog te herstellen is.
+- Wat stress is normaal. Enkel toxische stress is schadelijk.
+- Ook de omgeving en het beleid zijn verantwoordelijk: opvang, scholen, betaalbaar wonen.
+- Na die duizend dagen komen er nog duizenden die ook tellen.
+
+**Freud: orale fase.** Eten geeft het hoogste genot, de mond is een erogene zone en ook een zintuig om te verkennen. De moeder is het object van de driften. Veel frustratie rond voeding zou later pessimistisch, achterdochtig en afgunstig maken. Het boek neemt dat met een korrel zout, door de zwakke wetenschappelijke basis.
+
+**Erikson: basisvertrouwen versus basiswantrouwen** (oraal-sensorische fase, eerste 18 maanden). De baby komt uit de veilige baarmoeder in een koude wereld en begint met wantrouwen. Verzorgers buigen dat om naar **fundamenteel vertrouwen**, in de wereld én in zichzelf. Lukt dat niet, dan kunnen vriendschappen en liefdesrelaties later moeilijker lopen.
+N: De eerste duizend dagen beginnen bij de conceptie, niet bij de geboorte.
+? Een mama durft niets meer, uit angst haar baby voor het leven te schaden. Bij welke kritiek past dat?
++ Die van Noens en Ramaekers
+x Die van Baillargeon op Piaget | Dat gaat over objectpermanentie.
+x Die van Erikson op Freud | Dat gaat over driften en sociale relaties.
+! Zij waarschuwen dat het idee ouders te veel onder druk zet.
+? Hoe ontstaat volgens Erikson basisvertrouwen?
++ Door positieve, bevestigende ervaringen met verzorgers
+x Door de baby zo vroeg mogelijk zelfstandig te laten slapen en eten | Daar gaat het in deze fase niet om.
+x Vanzelf, want elke baby wordt met vertrouwen geboren | Hij begint net met wantrouwen.
+! De omgeving buigt het wantrouwen om.
+
+# 3 | gevoel | Emoties, zelfgevoel en persoonlijkheid | 3.3.2, p. 162-164
+K: Gevoelens beginnen simpel en worden fijner. Ook het zelfgevoel groeit stap voor stap.
+**Banham-Bridges (1932).** Een baby start met één gevoel: **opwinding**. Na 3 maanden splitst dat in ongenoegen en genoegen. Ongenoegen wordt angst, afkeer, woede en jaloezie. Genoegen wordt verrukking en affectie. Kritiek: er is geen degelijke verklaring voor, en je kan emoties van een baby enkel afleiden uit zijn gezicht.
+
+**Recenter onderzoek**
+| Wanneer? | Wat? |
+| Geboorte | Aantrekking tot aangename prikkels, afkeer van onaangename |
+| 2 à 3 maanden | Sociale glimlach, een maand later lachen bij actieve prikkels |
+| Rond 6 maanden | Boosheid, angst (vreemden, scheiding), meer hechting |
+| 9-12 maanden | Gelaatsuitdrukkingen worden logisch en begrijpelijk voor anderen |
+| Tweede levensjaar | **Zelfbewuste emoties**: schaamte, spijt, schuld, trots |
+
+Dit hangt samen met de rijping van het **limbisch systeem** en de frontale cortex. Mensen wereldwijd herkennen de uitdrukkingen van baby's, dus ze zijn wellicht aangeboren. Toch tonen Chinese baby's er vanaf 11 maanden minder: ook de omgeving speelt mee.
+
+**Zelfbeleving.** Een pasgeborene voelt geen grens tussen zichzelf en de rest: **eenheidsbeleven** of **adualisme** (Piaget). Zichzelf herkennen begint rond het einde van het eerste jaar en is pas volledig in de tweede helft van het tweede jaar.
+
+**Daniel Stern: vier vormen van zelfgevoel**
+| Sense of... | Vanaf | In gewone taal |
+| an emergent self | Geboorte | Delen van mij raken met elkaar verbonden |
+| a core self | 3 maanden | Ik ben één geheel, los van de ander |
+| a subjective self | 7 maanden | Jij beleeft iets anders dan ik (theory of separate minds) |
+| a verbal self | 15 maanden | Ik kan mijn ervaringen onder woorden brengen |
+
+**Persoonlijkheid** is het geheel van stabiele eigenschappen die je gedrag sturen en je uniek maken. Deels genetisch, deels gevormd door ervaring.
+- **Temperament**: de **sterkte** van je reactie, vooral aangeboren.
+- **Karakter**: de **richting** van je gedrag, wellicht vooral aangeleerd.
+N: Temperament is het volume, karakter is het lied.
+? Een baby beseft dat mama iets anders kan beleven dan hijzelf. Welk zelfgevoel van Stern?
++ Sense of a subjective self
+x Sense of a core self | Dan voelt hij zich één geheel, los van de ander.
+x Sense of a verbal self | Dan brengt hij ervaringen onder woorden.
+! Rond 7 maanden, met de theory of separate minds.
+? Twee baby's schrikken van hetzelfde geluid. De ene krijst, de andere knippert even. Waarin verschillen ze?
++ Temperament
+x Karakter | Dat bepaalt de richting van het gedrag.
+x Hechtingsstijl | Die zie je in de band met een verzorger.
+! Het gaat om de sterkte van de reactie.
+
+# 3 | sociaal | Glimlach, angst en verwachtingen | 3.3.3, p. 164-167
+K: Een pasgeborene trekt naar mensen, maar echt sociaal lachen begint pas na zes weken.
+**Is een neonatus sociaal?** Hij verkiest de menselijke stem, een gezicht, huidcontact en de geur van mama. Tot in de jaren 70 zag men hem net als presociaal. **Mahler** sprak van een autistische fase, **Piaget** van adualisme. Het boek nuanceert: hij heeft voorkeuren, maar beseft nog niet dat er andere mensen zijn.
+
+| Glimlach | Wanneer? | Waarom? |
+| **Solitaire** of endogene glimlach (gastric smile) | Vanaf de geboorte | Hij voelt zich goed, soms na de voeding. Ook bij figuurtjes |
+| **Sociale** glimlach of contactglimlach | Vanaf 6 à 8 weken | Hij ziet graag mensen, vooral zijn ouders |
+
+**Verlatingsangst en vreemdenangst** rond 8 maanden zijn een teken van vooruitgang: het kind onderscheidt nu personen en gezichten. Misschien bereidt het hem ook voor op kruipen en lopen: niet met iedereen meegaan.
+
+**Verwachtingen van ouders** zijn normaal, maar niet altijd realistisch. Ze kunnen veel druk leggen. Soms moet een kind:
+- de gemiste droom van een ouder waarmaken (kind als substituut voor zichzelf)
+- hoogbegaafd zijn, omdat dat op de ouder afstraalt
+- een relatie redden
+- een partner vervangen of bondgenoot zijn in een gespannen huwelijk
+- een overleden kind vervangen
+
+Los eerst de relatieproblemen op of verwerk eerst het verlies.
+N: Een endogene glimlach komt van binnenuit. Een sociale glimlach is naar iemand gericht.
+? Een baby van 3 weken glimlacht in zijn slaap. Wat is dat?
++ Een solitaire glimlach
+x Een sociale glimlach | Die is naar iemand gericht, vanaf 6 à 8 weken.
+x Een imitatie | Hij ziet niemand om na te doen.
+! Hij voelt zich gewoon goed.
+? Een vader die nooit profvoetballer werd, laat zijn zoontje van 4 elke dag trainen. Welk patroon is dat?
++ Het kind als substituut voor zichzelf
+x Het kind als redder van het huwelijk of de relatie | Er is geen sprake van relatieproblemen.
+x Het kind als bondgenoot tegen de andere ouder | Er is geen conflict tussen de ouders.
+! Het kind moet de droom van de ouder waarmaken.
+
+# 3 | taal | Van huilen tot het eerste woord | 3.3.3, p. 165-166
+K: Lang voor zijn eerste woord oefent een baby al taal, eerst zoals alle baby's ter wereld en daarna zoals zijn moedertaal.
+**Huilen is communicatie**, ook al beseft de baby dat niet.
+- **Respondent**: een reactie op kou, honger, pijn, een volle luier of vermoeidheid.
+- **Operant**: na enkele maanden, om iets te bereiken. Dat wordt versterkt als de ouder er telkens op ingaat.
+
+**Donald Winnicott**: een **good enough mother** laat haar kind geleidelijk los. Dat is beter dan een perfecte moeder.
+
+**De prelinguale periode (Schaerlaekens)**
+| Vanaf | Stadium | Wat hoor je? |
+| 0 weken | Schreien | Huilen. De baby hoort al klankverschillen in taal |
+| 6 weken | Vocaliseren | Kirren en klanken zoals "ba!" of "di!", omdat het leuk is |
+| 4 maanden | **Polyglot brabbelen** | Reeksen klanken, wereldwijd dezelfde |
+| 8 maanden | **Monoglot** of sociaal brabbelen | Klanken en zinsmelodie van de moedertaal |
+| Rond 1 jaar | Eerste woord | Snel gevolgd door andere |
+
+**Beurt nemen**: vanaf ongeveer 6 maanden stopt de baby met brabbelen als een ander praat.
+
+**Waarom wordt brabbelen monoglot?** Klanken die hij niet hoort, worden niet versterkt. Klanken uit zijn omgeving imiteert hij.
+N: Poly is veel, mono is één. Polyglot komt eerst.
+? Een baby van 10 maanden brabbelt met een Vlaamse zinsmelodie. Hoe heet dat?
++ Monoglot brabbelen
+x Polyglot brabbelen | Dan maakt hij klanken die alle baby's maken.
+x Vocaliseren | Dat zijn losse klanken, vanaf 6 weken.
+! Hij neemt de klanken en melodie van zijn moedertaal over.
+? Een baby van 8 maanden huilt en stopt zodra papa hem opneemt. Er is geen honger, pijn of vuile luier. Welk huilen is dit?
++ Operant huilen
+x Respondent huilen | Dat is een antwoord op een onaangename prikkel.
+x Reflexmatig huilen | Huilen is volgens het boek meer dan een reflex.
+! Hij leerde dat huilen iets oplevert.
+
+# 3 | hechting | Hechting | 3.4, p. 168-176
+K: Een kind hecht zich aan wie warm en juist reageert op zijn signalen.
+Hechting (**attachment**) begint meteen na de geboorte, en misschien al ervoor. Voeding, verzorging, koestering en vooral een goede responsiviteit bouwen ze op.
+
+**Sensitieve responsiviteit** is signalen zien, goed begrijpen en er gepast op reageren. **Mind-mindedness** is je kind zien als iemand met een eigen binnenwereld.
+
+**Oxytocine**, het knuffelhormoon, komt vrij bij aanraking. Het verlaagt stress en angst, versterkt vertrouwen en regelt ook de moedermelk. Een tekort wordt gelinkt aan depressie, ook na de bevalling.
+
+**Still Face Experiment (Edward Tronick)**, in drie stappen:
+1. Mama speelt gewoon met haar baby.
+2. Mama kijkt strak en reageert niet. De baby probeert eerst haar aandacht te trekken, wendt zich dan af, raakt onrustig of angstig en huilt vaak.
+3. Hereniging: mama reageert weer normaal.
+
+Een ouder die de hele tijd op zijn smartphone zit, heeft wellicht een gelijkaardig effect.
+
+**Veilige hechting** geeft meer vertrouwen, zelfvertrouwen, weerbaarheid en betere relaties. Onveilige hechting verhoogt de kans op psychische problemen, maar dat is niet onvermijdelijk: ook andere mensen kunnen een veilige hechting bieden.
+
+**John Bowlby** zag in de jaren 60 dat eten en drinken niet volstaan. Kinderen hebben bij stress nabijheid, stabiliteit en steun nodig: verzorgers zijn hechtingsfiguren.
+
+**Bowlby: vier fasen**
+| Fase | Maanden | Kern |
+| Voorhechtingsfase | 0 tot 2 à 3 | Nog geen gehechtheid, wel sociale voorkeuren en huilen |
+| Beginnende gehechtheid | 2 tot 6 à 8 | Voorkeur voor gezinsleden. Vreemden staart hij aan, maar hij wijst ze niet af |
+| Feitelijke gehechtheid | 6 à 8 tot 18 à 24 | Sterke band met één of enkelen, vaak wie het meest sensitief-responsief is, niet per se wie er het meest is |
+| Doelgecorrigeerd partnerschap | vanaf 18 à 24 | Rekening houden met wat de ander wil |
+
+**Ainsworth: de vreemde situatie.** Kijk vooral naar de hereniging:
+| Type | % | Bij de hereniging |
+| Veilig | 58 | Zoekt troost en kalmeert snel |
+| Vermijdend | 23 | Negeert de ouder |
+| Afwerend | 19 | Zoekt de ouder maar duwt hem ook weg |
+| Gedesorganiseerd | minder dan 1 | Verward, tegenstrijdig, bevriest |
+
+**Intergenerationele overdracht**: hoe je opgevoed bent, geef je vaak door. Dat is een kans, geen vaststaand lot.
+N: Enkel het vermijdende kind zoekt de ouder niet op. Opzoeken alleen bewijst dus nog geen veilige hechting.
+? Een kind loopt bij de hereniging naar mama, maar slaat haar en blijft ontroostbaar. Welk type?
++ Afwerend gehecht
+x Vermijdend gehecht | Dat kind negeert mama.
+x Veilig gehecht | Dat kind kalmeert snel.
+! Tegelijk zoeken en wegduwen.
+? Een peuter wacht even met spelen omdat papa eerst wil bellen. Welke fase van Bowlby?
++ Doelgecorrigeerd partnerschap
+x Feitelijke gehechtheid | Daar draait het om nabijheid bij enkele personen.
+x Beginnende gehechtheid | Daar is er enkel voorkeur voor bekenden.
+! Hij houdt rekening met het plan van de ander.
+
+# 3 | veiligheid | Hechting als leerproces | 3.4, p. 176-178
+K: Een kind leert door ervaring of zijn ouder veiligheid voorspelt.
+Dit is de leertheorie over gehechtheid van **Guy Bosmans**. Het **gehechtheidssysteem** is aangeboren: elk kind zoekt veiligheid bij verzorgers. Hoeveel vertrouwen het heeft, hangt af van zijn ervaringen. Dat heet **veiligheidsleren** (safety conditioning).
+
+**Klassieke conditionering: mama voorspelt veiligheid**
+| Stap | Voorbeeld |
+| Onvoorwaardelijke prikkel (OP) | Warmte die de kou en de stress wegneemt |
+| Onvoorwaardelijke reactie (OR) | Opluchting |
+| Voorwaardelijke prikkel (VP) | Mama, na vele herhalingen |
+| Voorwaardelijke reactie (VR) | Een goed gevoel bij mama zelf |
+
+**Operante conditionering: steun zoeken loont.** Krijgt een kind troost als het erom vraagt, dan doet het dat vaker.
+
+**Van moment naar basis**
+1. **Toestandsvertrouwen**: vertrouwen in één situatie. Cortisol daalt, dopamine en oxytocine stijgen.
+2. **Trekvertrouwen**: na veel zulke ervaringen, algemeen en vrij stabiel.
+3. **Secure base script**: een innerlijk scenario waarin de ouder negatieve gevoelens wegneemt.
+
+**Als het misloopt.** Krijgt een kind geen steun of wordt het afgewezen, dan groeit de stress en niet het vertrouwen. Het leert dat troost zoeken geen zin heeft of bestraft wordt, en doet het steeds minder.
+
+**Later in de adolescentie.** Een jongere die het moeilijk heeft, durft er thuis misschien niet over te praten. Therapie zoekt dan niet wat er mis is met het kind, maar hoe ouders en kind elkaar zijn kwijtgeraakt en elkaar kunnen terugvinden. Dat is het idee achter **ABFT**, een gezinstherapie op basis van gehechtheid.
+N: Toestandsvertrouwen hoort bij één moment. Trekvertrouwen is een stabiele eigenschap.
+? Een baby kalmeert al als hij mama ziet, nog voor ze iets doet. Wat is mama hier geworden?
++ Een voorwaardelijke prikkel
+x Een onvoorwaardelijke prikkel | Dat is de warmte of troost zelf.
+x Een neutrale prikkel | Dat was ze voor het leerproces.
+! Ze voorspelt veiligheid.
+? Een peuter wordt telkens uitgelachen als hij troost zoekt, en komt niet meer. Welk leerproces is dat?
++ Operante conditionering
+x Klassieke conditionering | Dan worden twee prikkels gekoppeld.
+x Habituatie | Dan went hij aan een prikkel.
+! Het gevolg van zijn gedrag maakt dat hij het minder stelt.
