@@ -220,3 +220,31 @@ x Veilig gehecht | Dat kind kalmeert snel.
 x Feitelijke gehechtheid | Daar draait het om nabijheid bij enkele personen.
 x Beginnende gehechtheid | Daar is er enkel voorkeur voor bekenden.
 ! Hij houdt rekening met het plan van de ander.
+
+# 3 | logica | Wat weet een baby al? Experimenten en leerprocessen | 3.2.2, p. 146-153
+K: Baby's kijken langer naar wat onmogelijk lijkt. Dat toont een soort aangeboren inzicht, maar bewijst geen echt begrip.
+**Het onmogelijke gebeuren van Baillargeon.** Een baby van 3,5 tot 4,5 maanden ziet een schermpje dat 180 graden kantelt, zoals een ophaalbrug. Daarna wordt een blokje achter de baan gezet. Bij het **mogelijke** gebeuren stopt het schermpje op het blokje. Bij het **onmogelijke** gebeuren kantelt het schermpje door het blokje heen, alsof het blokje niet bestaat. De baby kijkt dan veel langer. Hij verwacht dus dat een voorwerp blijft bestaan en ruimte inneemt.
+
+**Rekenen bij baby's (Karen Wynn).** Een baby van 5 maanden ziet een Mickey Mouse-poppetje achter een scherm verdwijnen en daarna een tweede erbij. Zijn er achter het scherm drie poppetjes in plaats van twee, dan kijkt hij langer. Hij lijkt dus te weten dat 1 + 1 gelijk is aan 2 en niet aan 3. Voorzichtig: dit betekent niet dat de baby echt kan rekenen. Mogelijk heeft hij een aangeboren soort module die een basis vormt voor latere cognitieve vaardigheden.
+
+**Causaliteit.** Baby's lijken gevoelig voor **oorzaak-gevolgpatronen**. Albert **Michotte** onderzocht dit: blokje A botst tegen blokje B en blokje B beweegt meteen. Vanaf ongeveer 4 maanden vinden baby's dat normaal. Wacht blokje B even voor het beweegt, dan kijken ze langer. Bij **Kotovsky en Baillargeon** zag een baby een bal die een blokje raakt. In de 'not possible'-conditie komt het blokje niet in beweging terwijl het in de weg stond. Ook hier kijken baby's langer naar het onmogelijke. Opgelet: je kan niet zeggen dat de baby de causaliteit echt begrijpt of intelligent is. Hij heeft mogelijk een bepaalde gevoeligheid voor causale verbanden.
+
+**Automatische leerprocessen** zijn bij een pasgeborene belangrijker dan de beperkte cognitieve vaardigheden.
+- **Habituatie**: wennen aan een constante prikkel. De baby kijkt er niet meer naar, en slaapt zelfs door lawaai heen. Een pasgeborene went snel aan het licht in de kamer.
+- **Klassieke conditionering** (Pavlov): een neutrale prikkel wordt gekoppeld aan een onvoorwaardelijke prikkel (OP) die een onvoorwaardelijke reactie (OR) uitlokt. Pavlov liet de hond speeksel afscheiden bij eten. Na koppeling aan een belletje lokt het belletje (nu de voorwaardelijke prikkel, VP) dezelfde reactie uit. Bij de baby: het gelaat van mama wordt gekoppeld aan de aangename melk, dus het gezicht roept vanzelf een positieve reactie op.
+- **Operante conditionering**: leren via **beloning** (bekrachtiging) en **straf**. Gedrag dat bekrachtigd wordt, komt vaker voor. Gedrag dat bestraft wordt, komt minder voor. Een pasgeborene heeft maar weinig willekeurig gedrag, dus voorbeelden zijn beperkt: zuigen en het hoofdje draaien. Een baby kan zijn zuiggedrag aanpassen om een zin of geluid te horen.
+
+**Imitatie.** Meltzoff en Moore (1977) lieten zien dat baby's tussen 12 en 21 dagen oud al een tong uitsteken of de mond openen als ze het zien. Dit hangt samen met **spiegelneuronen**: neuronen die actief worden bij het zelf uitvoeren van een handeling en bij het zien dat iemand anders het doet. Ze zorgen ook voor empathie, zoals meelachen met iemand die lacht.
+
+**Geheugen.** Vanaf 9 maanden is er **uitgestelde imitatie**. Maar baby's kunnen veel eerder geconditioneerde reacties onthouden. **Rovee-Collier**: een baby van 3 maanden heeft een mobiel boven zijn bedje dat verbonden is met zijn voetje via een lintje. Door te schoppen beweegt het mobiel. Zelfs 4 weken later schopt de baby vaker als het mobiel boven zijn bedje hangt. Dit toont geheugen aan, al is dit niet per se expliciet geheugen.
+N: Een baby die langer kijkt naar het onmogelijke toont verrassing. Daarmee bewijs je geen echt begrip.
+? Een baby van 4 maanden kijkt langer als een schermpje door een blokje heen lijkt te kantelen. Wat toont dat?
++ Hij verwacht dat het blokje bestaat en ruimte inneemt
+x Hij kan al logisch redeneren zoals een schoolkind | Dat is te veel afgeleid uit kijktijd.
+x Hij is moe | Het gaat om het verschil tussen mogelijk en onmogelijk.
+! Langer kijken wijst op verrassing bij iets wat niet klopt.
+? Baby Pieter schopt vaker als een lintje zijn voetje met een mobiel verbindt omdat het dan beweegt. Welk leerproces?
++ Operante conditionering
+x Klassieke conditionering | Daar worden twee prikkels gekoppeld.
+x Habituatie | Daar neemt de reactie af door wennen.
+! Het gedrag wordt bekrachtigd door het bewegende mobiel.
