@@ -59,8 +59,8 @@ Momenteel is iets meer dan 1 op de 5 Belgen ouder dan 67. Per 67-plusser zijn er
 
 **Drie soorten veroudering**
 | Soort | Wat? |
-| **Primair** | Het onvermijdelijke ouder worden van cellen (telomeren worden korter) |
-| **Secundair** | Achteruitgang door ziektes, omgeving en levensstijl. Dat kun je deels beïnvloeden |
+| **Primair** | Het levenslange proces van weefselvernieuwing door celdeling valt stil. De **telomeren** aan de uiteinden van chromosomen beschermen die tegen 'uitrafeling' (zoals het plastic kapje aan een schoenveter). Hoe meer celdelingen, hoe korter en minder effectief ze worden. Hoe korter, hoe sneller de veroudering. De telomeren van vrouwen zouden iets langer zijn dan die van mannen, een extra verklaring waarom vrouwen langer leven. Een biologische klok die je nooit helemaal tegenhoudt |
+| **Secundair** | Door slechte levensgewoonten of leefomstandigheden stapelt het lichaam toxische stoffen op: suiker- en vetrijke voeding, te weinig beweging, roken, alcohol, drugs, straling, fijnstof. Dat versnelt de degeneratie. Dat kun je deels afremmen. Ook ziektes die niet onder je controle staan, werken de veroudering in de hand |
 | **Tertiair** | De acute en ingrijpende afakeling kort voor de dood |
 
 Voorbeeld van primair én secundair: **ouderdomsdiabetes (type 2)**. Het lichaam reageert minder op insuline, dus glucose in het bloed wordt minder goed afgebroken. Overgewicht, ongezonde voeding, roken en weinig bewegen vergroten het risico. De bloedvaten slibben dicht en zenuwen worden minder gevoelig, met kans op hart- en nierproblemen, amputaties en blindheid. Zo'n 7% van de Belgen heeft diabetes type 2, en het aantal stijgt snel.
@@ -127,7 +127,11 @@ K: Lichamelijke veranderingen raken het zelfbeeld. Whitbourne beschrijft drie pr
 
 **Voorbeeld.** Een student haalt slechte punten. Assimilatie: "De docent is oneerlijk." Accommodatie: "Ik moet anders studeren."
 
-**Te veel assimilatie** betekent de achteruitgang ontkennen en jezelf overschatten, bijvoorbeeld de realiteit niet erkennen. **Te veel accommodatie** betekent alles op je leeftijd gooien en een negatief zelfbeeld krijgen, soms tot depressie. Een goede **balans** helpt je flexibel om te gaan met verlies. Een discrepantie tussen zelfbeeld en realiteit kan aanleiding geven tot een realitycheck.
+**Assimilatie** kan een tijdlang goed werken, maar wordt problematisch als de realiteit te groot wordt om nog te ontkennen of te minimaliseren. **Accommodatie**: de student die inziet dat hij zichzelf overschatte, ontwikkelt op lange termijn een realistisch zelfbeeld, maar in eerste instantie voelt dat confronterend en teleurstellend. Het kan volgens Whitbourne ook leiden tot een negatief zelfbeeld of een depressieve stoornis. Bij senioren kan het ook leiden tot overcompenseren (extreem gezond leven, overgevoelig voor elk signaal van ziekte). Maar het kan er ook toe leiden dat de senior zijn 'ouder worden' omarmt, er het beste van maakt en nieuwe rollen en identiteiten zoekt, zoals de wijze oma of geduldige grootvader (zie ook SOC).
+
+**Identity balance**: een ideale en werkbare balans. De eigen identiteit blijft grotendeels behouden en het zelfbeeld komt niet te veel onder druk, maar de persoon houdt voldoende rekening met de nieuwe realiteit. De student erkent zijn tekortkomingen, past zijn studiemethode aan of kiest een geschiktere studierichting. De theorie pleit dus voor een combinatie van **stabiliteit en flexibiliteit** om een coherent en gezond zelfbeeld te behouden, soms met emotiegerichte of probleemgerichte copingmechanismen (zie hoofdstuk 6).
+
+**Meer psychologische gevolgen (p. 407).** Autorijden of fietsen wordt minder evident of beangstigend, dus senioren blijven meer thuis en raken sociaal geïsoleerd. Slecht horen kan paranoïde ideeën geven: hij verstaat niet wat er aan tafel verteld wordt, denkt dat de anderen doelbewust stil converseren en dat het gesprek wel over hem zal gaan. Vrouwen kijken negatiever tegen veroudering aan dan mannen, omdat het jonge schoonheidsideaal vooral voor vrouwen geldt. Pas op met goedbedoelde opmerkingen: "ze ziet er nog goed uit voor haar leeftijd" kan confronterend of beledigend overkomen.
 N: Assimilatie is niet aanpassen: het zelfbeeld blijft gelijk en de werkelijkheid wordt omgebogen.
 ? Een man van 78 trilt en laat dingen vallen, maar zegt: "Dat komt door koude handen, ik ben nog even handig." Welk proces?
 + Identity assimilation
@@ -216,7 +220,7 @@ K: Dementie is een verzamelnaam voor hersenziektes met geheugen-, taal- en gedra
 | Vasculaire dementie | Slechte doorbloeding (herseninfarct, beroerte), vaak plots of stapsgewijs, taal- en evenwichtsproblemen |
 | Gemengde dementie | Combinatie van Alzheimer en vasculair |
 | Lewy-body dementie | **Lewy-lichaampjes** in de hersenen, schommelend verloop, hallucinaties, traagheid, stijfheid en tremor (zoals Parkinson) |
-| Frontotemporale dementie | Ziekte van Pick. Begint vaak vroeger, eerst gedrags- of taalproblemen, geheugen blijft eerst gespaard |
+| Frontotemporale dementie | Ziekte van Pick, zo'n 2%. Kleiner worden en beschadiging van de frontale en/of temporale hersengebieden. Bij frontale schade vooral gedragsproblemen (impulsief, promiscue, ongepast gedrag, agressie, gebrek aan empathie), bij temporale schade vooral taalproblemen. Meestal geen ziekte-inzicht. Treedt vaak vroeger in, al vanaf 40 of 50 jaar. De oorzaak is niet bekend, maar erfelijke factoren spelen een rol. Bruce Willis (op 67 jaar gedwongen te stoppen met acteren) lijdt hieraan |
 | Overig | Huntington, Creutzfeldt-Jakob, aids, multiple sclerose, Parkinson |
 
 **Delier is geen dementie.** Een delier is acute, tijdelijke verwardheid (door infectie, medicatie, operatie) en kan behandeld worden. Concludeer dus niet te snel dat het dementie is.
@@ -230,8 +234,8 @@ K: Dementie is een verzamelnaam voor hersenziektes met geheugen-, taal- en gedra
 | 3 | Milde cognitieve achteruitgang, voorloper. Moeite met namen en taken |
 | 4 | Milde dementie. Problemen met plannen en financiën |
 | 5 | Vrij ernstige dementie. Hulp nodig bij kledij en dagelijkse zaken. Terugtellen (20, 18, 16...) lukt moeilijk |
-| 6 | Ernstige dementie. Hulp bij kleden en toilet, soms incontinent. Persoonlijkheids- en gedragsveranderingen. Herkent soms partner niet meer |
-| 7 | Zeer ernstige dementie. Taal valt weg, motoriek verdwijnt, de patiënt ligt in bed |
+| 6 | Ernstige dementie, met 5 deelfasen (Reisberg): 6a hulp bij aankleden, 6b niet meer zelf wassen of tanden poetsen, 6c toiletbezoek lukt niet meer zelfstandig, 6d incontinent voor plassen, 6e incontinent voor stoelgang. Taalvermogens vallen vaak weg |
+| 7 | Zeer ernstige dementie, met 6 deelfasen: de klok rond assistentie. 7a nog een handvol woorden, 7b taal bijna weg, 7c stappen onmogelijk, 7d rechtop zitten onmogelijk, 7e glimlachen verdwijnt, 7f hoofd niet meer kunnen optillen, foetale houding |
 
 **Bekend voorbeeld.** Acteur Bruce Willis kreeg frontotemporale dementie, waardoor eerst taalproblemen ontstonden en acteren onmogelijk werd.
 N: Een delier komt plots en gaat vaak over. Dementie is chronisch en neemt toe.
@@ -332,12 +336,20 @@ x Compensatie | Dat is een SOC-onderdeel.
 
 # 9 | sociaal | Pensionering, eenzaamheid en relaties | 9.3.3, p. 433-437
 K: Pensioen verandert rollen en contacten. Eenzaamheid is een gevoel en niet hetzelfde als alleen zijn.
-**Pensionering.** Je werkrol valt weg. Dat kan een opluchting zijn of een zwart gat. De wettelijke pensioenleeftijd in België gaat omhoog (66 vanaf 2025, 67 vanaf 2030). Tips: hobby's zoeken, lid worden van een vereniging (zoals **OKRA** of **Neos**), het sociale netwerk uitbouwen en best al voor het pensioen voorbereiden.
+**Sociale relaties houden je actief.** Mensen komen samen, ondernemen activiteiten (lichamelijk in beweging), nemen deel aan gesprekken (alert blijven, argumenteren, herinneringen ophalen).
 
-**Eenzaamheid** (De Jong Gierveld) is het negatief ervaren verschil tussen de relaties die je hebt en de relaties die je wenst.
+**Pensionering.** De wettelijke pensioenleeftijd ligt in België op 65 jaar, maar gaat omhoog: vanaf 2025 wellicht 66 jaar en vanaf 2030 67 jaar. Dat stuit op protest, vooral voor **zware beroepen** (luchtverkeersleiders, militairen, brandweerlieden, loodsen, vuilnisophalers, postbodes, chauffeurs, nacht- of ploegenarbeid, fysiek zwaar of veiligheidsrisico's, grote mentale of emotionele belasting). Maar veel werkenden hebben er geen zin in om de loopbaan stop te zetten.
+
+Pensionering kan een grote impact hebben als de senior geen vervangende activiteiten voorziet: minder fysieke en cognitieve uitdagingen en veel sociale relaties (collega's, klanten) vallen weg. Gevolg: **eenzaamheid, doelloosheid, 'het zwarte gat'**, neerslachtigheid of zelfs depressie. Daarom neem je als je de pensioenleeftijd nadert al preventief maatregelen: nieuwe hobby's, lid worden van verenigingen of werkgroepen, een sociaal netwerk uitbouwen in de buurt, best enkele jaren vóór de pensioendatum.
+
+**Seniorenverenigingen** zoals **OKRA** of **Neos** zorgen voor een sociaal netwerk, fysieke initiatieven (wandelingen, fietstochten) en inhoudelijke activiteiten (lezingen, bezoek aan een brouwerij of televisiestudio). Ze voorkomen dat de wereld van de senior verengt en vormen een buffer tegen eenzaamheid.
+
+**Eenzaamheid** (Jenny de Jong Gierveld): het negatief ervaren verschil tussen de kwaliteit van de relaties die men onderhoudt en de relaties zoals men die zou wensen.
 - Je kunt alleen wonen zonder eenzaam te zijn, en eenzaam zijn met veel mensen om je heen.
-- Eenzaamheid neemt toe vanaf zo'n 75 jaar, sterk eenzaam zijn komt vooral voor bij 85-plussers.
-- Covid maakte het erger, vooral in woonzorgcentra.
+- Uit Nederlands onderzoek: de helft van de volwassenen heeft ooit eenzame periodes gekend, maar denkt dat het nooit meer zal gebeuren. Ze verwachten wel dat anderen meer kans maken om eenzaam te worden: een positief toekomstbeeld en het wegdrukken van eerdere ervaringen.
+- Het LOVO-onderzoek (Leefsituatieonderzoek Vlaamse Ouderen, 2004) bij Vlamingen van 55 tot 90 jaar toonde dat de meeste mensen zich nooit eenzaam voelden. Recent Nederlands onderzoek (2022) toont stijgende eenzaamheidscijfers. Eenzaamheid stijgt naarmate de leeftijd toeneemt, vooral bij 85-plussers. Maar ook jongeren missen vaak aansluiting en verbondenheid.
+- De matige eenzaamheid daalt tussen 65 en 85 jaar maar de sterke eenzaamheid begint vooral te stijgen na 75 jaar, misschien niet toevallig het moment waarop mensen vaker geliefden verliezen.
+- Tussen 2016 en 2023 is er in Nederland een duidelijke stijging, vooral van sterke eenzaamheid. De **coronapandemie** versterkte dat: woonzorgcentra werden afgesloten, veel senioren waren bang voor besmetting. Wie thuis woonde zonder partner was het kwetsbaarst.
 
 **Vriendschappen.** Vrienden en collega's verdwijnen door ziekte of overlijden. Seniorenverenigingen vormen een buffer.
 
