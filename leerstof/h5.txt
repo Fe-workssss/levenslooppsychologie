@@ -210,7 +210,7 @@ Het geheugen van een kleuter werkt veel beter dan dat van een peuter, om vier re
 
 **Oefenen.** Vooral thuis en op school: liedjes ("In een klein stationnetje"), gedichtjes, cijfers, de namen van klasgenoten.
 
-**Onthouden.** Kleuters onthouden eenvoudige plaatsen beter dan complexe prenten met veel figuren. Ze presteren ook beter op **scripts** (vaste reeksen gebeurtenissen, zoals "naar school gaan") en gebeurtenissen die ze zelf meemaakten, zoals een bezoek aan de dierentuin. Een kleuter ziet het nut van een geheugentest niet in en onthoudt dan minder. Maar spontaan onthoudt hij wel het laatste uitstapje, zoals een bezoek aan de Efteling, omdat hij er motivatie voor heeft.
+**Onthouden.** Kleuters onthouden eenvoudige plaatjes beter dan complexe prenten met veel figuren. Ze presteren ook beter op **scripts** (vaste reeksen gebeurtenissen, zoals "naar school gaan") en gebeurtenissen die ze zelf meemaakten, zoals een bezoek aan de dierentuin. Een kleuter ziet het nut van een geheugentest niet in en onthoudt dan minder. Maar spontaan onthoudt hij wel het laatste uitstapje, zoals een bezoek aan de Efteling, omdat hij er motivatie voor heeft.
 
 **Sesamstraat en Head Start.** Het idee om kansarme kinderen te helpen leidde tot het Amerikaanse project Head Start en daarmee tot **Sesamstraat**. Het programma leerde cijfers, letters, kleuren en vormen op een speelse manier, met herhaling en een visueel aantrekkelijke vorm. Wie als kleuter Sesamstraat keek, had later betere resultaten op taal- en rekentests en las beter. Het effect is ook sterker als ouders mee kijken.
 N: Voorkennis is wat je al weet. Het helpt om nieuwe informatie op te slaan.
@@ -235,7 +235,7 @@ K: De kleuter speelt rollen om de wereld te begrijpen. Sprookjes helpen hem de w
 - Ze maken een **zwart-witbeeld** van de wereld: goed of slecht, sterk of zwak, braaf of stout.
 - Ze bevatten een **moraal**: het goede wordt beloond, het kwade bestraft. Dat helpt het kind te leren wat mag en niet mag.
 - Ze zijn **tijdloos** en komen uit een volkscultuur. Ze gaan over ingrijpende of beangstigende dingen die vaak al eeuwen leven.
-- De **situaties** zijn herkenbaar: verdwalen in een bos is een beetje als verdwalen in de supermarkt. Wolf is een waarschuwing van mama voor vreemden.
+- De **situaties** zijn herkenbaar: verdwalen in een bos is een beetje als verdwalen in de supermarkt. De wolf is een waarschuwing van mama voor vreemden.
 - De **personages** zijn herkenbaar: mama en papa, oma, broertjes en zusjes, een koning, een jager, een prins.
 - Het **hoofdpersonage** is een kind, zodat het kind zich er makkelijk in kan verplaatsen.
 - Ze zijn **veilig**: ze beginnen meestal met "er was eens, heel lang geleden, in een ver land", zodat de beangstigende situatie op afstand blijft.
@@ -308,9 +308,9 @@ x Reactievorming | Dat is een afweermechanisme.
 
 # 5 | gender2 | Waarom jongens en meisjes anders spelen | 5.3.3, p. 252-254
 K: Het geslachtsbesef ontstaat vroeg. Jongens en meisjes gaan daarna ook echt anders spelen, door meerdere oorzaken samen.
-**Geslachtsidentiteit.** Een kind weet meestal lang voor de kleutertijd of het een jongen of een meisje is. In de kleutertijd begrijpt het ook dat dit niet verandert: een kleuter denkt eerst dat een meisje een papa kan worden als ze groot is, en dat jongens een piemel hebben en meisjes niet. Freud legt de nadruk op de identificatie met de ouder van hetzelfde geslacht (castratieangst bij de jongen, penisnijd bij het meisje). Dat verloopt in de oedipale fase.
+**Geslachtsidentiteit.** Een kind weet meestal lang voor de kleutertijd of het een jongen of een meisje is. Dat het geslacht **blijvend** is, begrijpt het pas later in de kleutertijd. Een jonge kleuter kan nog denken dat een meisje later een papa kan worden. Freud legt de nadruk op de identificatie met de ouder van hetzelfde geslacht (castratieangst bij de jongen, penisnijd bij het meisje). Dat verloopt in de oedipale fase.
 
-**Geslachtsdifferentiatie.** Vanaf 2 jaar kiezen meisjes vaker met meisjes te spelen. Jongens kiezen pas rond 3 jaar voorkeur voor jongens. Dat zie je in veel culturen. Het gedrag wordt gevormd door:
+**Geslachtsdifferentiatie.** Vanaf 2 jaar kiezen meisjes vaker met meisjes te spelen. Jongens krijgen pas rond 3 jaar een voorkeur voor jongens. Dat zie je in veel culturen. Het gedrag wordt gevormd door:
 - **Biologie**: de prenatale hormonen (testosteron) hebben invloed op de voorkeur voor spel. Jongens spelen vaker competitief en actief, meisjes vaker rustig en samenwerkend.
 - **Rolmodellen op tv**: reclame en tekenfilms tonen stereotypen. Zo zie je 'Hot Wheels' en 'Action Man' voor jongens, en 'My Little Pony' en 'Dora' voor meisjes.
 - **Ouders**: ouders stimuleren (vaak ongemerkt) rollen: papa speelt vaker met de zoon voetbal, mama kijkt vaker naar de pop van de dochter. Een jongen die met een pop in een roze verpakking speelt, kan een reactie krijgen als "dat is voor meisjes".

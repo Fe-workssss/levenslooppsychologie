@@ -52,13 +52,13 @@ x Zijn waarneming is nog onrijp | Die is al volgroeid.
 x Zijn amygdala werkt nog niet | Die werkt al lang.
 ! De executieve functies zijn nog in opbouw.
 
-# 6 | lichaam2 | Risico's, tandwissel en lichaamsbeeld | 6.1.1 en 6.1.3, p. 261-263
+# 6 | lichaam2 | Risico's, tandenwissel en lichaamsbeeld | 6.1.1 en 6.1.3, p. 261-263
 K: Het schoolkind kan veel, maar overschat zichzelf soms. Het krijgt een steeds beter beeld van het eigen lichaam.
 **Motorisch kunnen en risico.** Het schoolkind kan fietsen, skaten, balanceren, springen, klimmen, zwemmen en gooien. Maar het schat soms risico's slecht in. Daarom zijn beschermende maatregelen zoals een **helm** belangrijk bij het fietsen, ook voor volwassenen. Ook met de step of skateboard moeten kinderen zichtbaar zijn in het verkeer. Het kind krijgt meer vrijheid (afspreken met vriendjes, alleen naar school) en moet zelf leren de tijd in het oog te houden.
 
 **Lichaamsverhoudingen.** Lengte en gewicht komen beter in balans. Het kind is vrij slank en groeit gelijkmatig. Het heeft veel energie en kan lang actief zijn.
 
-**Beweging en gezondheid.** Kinderen kunnen veel energie kwijt in spelen en sport. Kinderen hebben van nature veel **oxidatie-enzymen**: eiwitten die door de spieren worden aangemaakt en zuurstof, suikers en vetten omzetten in energie. Hoe meer je beweegt, hoe meer enzymen je aanmaakt. Kinderen herstellen daardoor snel, ongeveer zoals marathonlopers in topconditie. Toch loopt een groeiend aantal kinderen **obesitas** op (een body mass index boven de 30 bij volwassenen). Volgens kinderarts **Inge Gies** (obesitaskliniek UZ Brussel) speelt het risico al in de eerste 1.000 levensdagen, van de conceptie tot het tweede levensjaar. Ongezonde voeding en roken bij de zwangere moeder, te weinig borstvoeding en het kind te vaak in de buggy zetten spelen mee. Borstvoeding, gezonde voeding en voldoende beweging helpen. Ook ouders die vaker overgewicht hebben, verhogen de kans. Obese kinderen zijn vaker overgewicht als volwassene, wat een vicieuze cirkel kan worden.
+**Beweging en gezondheid.** Kinderen kunnen veel energie kwijt in spelen en sport. Kinderen hebben van nature veel **oxidatie-enzymen**: eiwitten die door de spieren worden aangemaakt en zuurstof, suikers en vetten omzetten in energie. Hoe meer je beweegt, hoe meer enzymen je aanmaakt. Kinderen herstellen daardoor snel, ongeveer zoals marathonlopers in topconditie. Toch loopt een groeiend aantal kinderen **obesitas** op (een body mass index boven de 30 bij volwassenen). Volgens kinderarts **Inge Gies** (obesitaskliniek UZ Brussel) speelt het risico al in de eerste 1.000 levensdagen, van de conceptie tot het tweede levensjaar. Ongezonde voeding en roken bij de zwangere moeder, te weinig borstvoeding en het kind te vaak in de buggy zetten spelen mee. Borstvoeding, gezonde voeding en voldoende beweging helpen. Ook ouders die vaker overgewicht hebben, verhogen de kans. Kinderen met obesitas hebben later als volwassene ook vaker overgewicht. Zo kan een vicieuze cirkel ontstaan.
 
 **Chronische aandoeningen** (zoals skeletafwijkingen, spierziekten, astma, mucoviscidose, schildklieraandoeningen of diabetes) beperken soms de sport en het spel. Dat kan sociale contacten verminderen.
 
@@ -369,13 +369,13 @@ K: Het kind vergelijkt zich met anderen en leert omgaan met gemengde gevoelens.
 **Freud**: latentiefase. Afweermechanismen groeien:
 | Mechanisme | In gewone taal | Voorbeeld |
 | Sublimatie | Omzetten in iets aanvaardbaars | Agressie kwijt in judo |
-| Reactieformatie | Het tegenovergestelde doen | Extra lief tegen wie je haat |
-| Verschuiving | Op iemand anders afreageren | Boos op papa, schoppen naar de hond |
+| Reactieformatie (reactievorming) | Het tegenovergestelde doen | Extra lief tegen wie je haat |
+| Verschuiving (verplaatsing) | Op iemand anders afreageren | Boos op papa, schoppen naar de hond |
 
-**Erikson**: bekwaamheid tegenover minderwaardigheid. Het **ik-ideaal** krijgt nieuwe voorbeelden: sporters, influencers.
+**Erikson**: bekwaamheid (of vlijt) tegenover minderwaardigheid. Het **ik-ideaal** krijgt nieuwe voorbeelden: sporters, influencers.
 
 **Gevoel.** Verschillende of zelfs tegenstrijdige gevoelens tegelijk kunnen nu. Er zijn twee soorten coping:
-- **Emotionele coping**: met het gevoel leren omgaan.
+- **Emotionele (of emotiegerichte) coping**: met het gevoel leren omgaan.
 - **Probleemgerichte coping**: de oorzaak aanpakken.
 
 **Zelfbeeld.** Het kind beschrijft nu ook zijn binnenkant, en het verschilt per domein: goed in rekenen, slecht in turnen.
@@ -399,11 +399,11 @@ x Verschuiving | Dan richt hij het op iemand anders.
 # 6 | latentie | Latentiefase, vlijt en omgaan met gevoelens | 6.3.1 en 6.3.2, p. 284-288
 K: In de latentiefase gaat de energie naar leren. Het schoolkind leert omgaan met gevoelens en bouwt een realistischer zelfbeeld.
 **Freud.** De stormachtige driften van de vroegere fasen liggen nu "op slot" (latent). Het kind kanaliseert zijn energie naar leren en sociale relaties. De **verdedigingsmechanismen** helpen hem met innerlijke conflicten omgaan:
-- **Reactievorming**: "meisjes zijn stom" of "jongens zijn stom" bij het kind dat zich onbewust aangetrokken voelt.
+- **Reactievorming** (reactieformatie): "meisjes zijn stom" of "jongens zijn stom" bij het kind dat zich onbewust aangetrokken voelt.
 - **Sublimatie**: een onaanvaardbaar verlangen op een aanvaardbare manier uiten, bijvoorbeeld in sport of tekeningen.
-- **Verplaatsing**: een bedreigende gedachte wordt verplaatst naar iets onschuldigs. Een angstaanjagende vader wordt een gewelddadige figuur in een tekening.
+- **Verplaatsing** (verschuiving): een bedreigende gedachte wordt verplaatst naar iets onschuldigs. Een angstaanjagende vader wordt een gewelddadige figuur in een tekening.
 
-**Erikson.** Het conflict van deze fase is **vlijt (bekwaamheid) versus minderwaardigheid**. Het kind wil nieuwe kennis en vaardigheden opdoen en ook vlijtig zijn: spelen, sport, ontdekken, dansen, lezen. Slaagt het, dan krijgt het werkattitude en een sterkere Ego. Falen bij leerprocessen of mislukkingen geven een gevoel van minderwaardigheid.
+**Erikson.** Het conflict van deze fase is **vlijt (bekwaamheid) versus minderwaardigheid**. Het kind wil nieuwe kennis en vaardigheden opdoen en ook vlijtig zijn: spelen, sport, ontdekken, dansen, lezen. Slaagt het, dan krijgt het werkattitude en een sterker ego. Mislukken bij het leren geeft een gevoel van minderwaardigheid.
 
 **Gevoelsleven.** Schoolkinderen hebben meer controle over hun emoties dan peuters en kleuters. Ze verbergen soms emoties (**emotieregulatie**) en kennen **copingstrategieën**:
 - **Emotiegerichte coping**: je gevoel verwerken, bijvoorbeeld door erover te praten, afleiding te zoeken of met humor te relativeren.
@@ -412,8 +412,6 @@ K: In de latentiefase gaat de energie naar leren. Het schoolkind leert omgaan me
 - Schoolkinderen begrijpen dat een uitdrukking niet altijd klopt met wat iemand voelt: iemand kan lachen en toch verdrietig zijn.
 
 **Zelfbeeld.** Kleuters omschrijven zichzelf aan de hand van bezittingen. Schoolkinderen kijken meer naar innerlijke eigenschappen, dromen en verwachtingen. Het zelfbeeld wordt realistischer en onderscheidt **domeinen**: fysiek, sportief, verstandelijk, sociaal en materieel. Door **vergelijking** met anderen daalt het zelfvertrouwen soms: "ik ben goed in rekenen maar niet in spelling". Via de ogen van anderen leren we onszelf kennen (het **sociale spiegel**-idee, "looking glass self"). In de **Doll studies** (Clark) kozen zwarte en witte kinderen vaker de witte pop als "mooi" en "lief". Het toont dat racistische stereotypen de ontwikkeling van het zelfbeeld beïnvloeden. Een groter zelfvertrouwen zorgt voor betere prestaties en omgekeerd: een vicieuze of juist positieve cirkel.
-
-**Schrijven en rekenen.** Schrijven vraagt veel van de motoriek en het taalbegrip. Wie met pen noteert, moet selecteren en verwerkt de leerstof dieper dan wie op een laptop typt. In het rekenen leert het kind eerst getallen en tafels, dan optellen, aftrekken, vermenigvuldigen en delen met aanschouwelijke problemen. Begrijpend lezen vraagt dat je de essentie van een tekst haalt. Kinderen die weinig lezen, begrijpen minder en hebben het moeilijker bij andere vakken.
 N: Emotiegerichte coping verwerkt het gevoel. Probleemgerichte coping pakt de oorzaak aan.
 ? Een kind praat met een vriendje over zijn verdriet om de scheiding. Welke coping?
 + Emotiegerichte coping
@@ -442,7 +440,7 @@ K: Vrienden worden belangrijk, en regels ook.
 **Spel.** **Regelspel** staat centraal: de afspraken volgen hoort erbij. Gewelddadige games zijn zelden de oorzaak van geweld. Die ligt vaker in de context van het kind. Games kunnen zelfs een uitlaatklep zijn.
 
 **Geweten.** De moraal wordt **autonoom**: de bedoeling telt mee.
-N: Aangeleerde hulpeloosheid gaat over opgeven. Aangeleerde rigiditeit is de kritiek op Piaget bij kleuters.
+N: Aangeleerde hulpeloosheid gaat over opgeven. Rigiditeit (star denken) is de kritiek op Piaget bij kleuters.
 ? Een gepest kind zegt: "Het maakt niet uit wat ik doe, het stopt toch nooit." Wat is dat?
 + Aangeleerde hulpeloosheid
 x Behoeftedeprivatie | Dat is een behoefte die ontbreekt.

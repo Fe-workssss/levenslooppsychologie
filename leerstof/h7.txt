@@ -106,7 +106,7 @@ x Bodyshaming | Dat is iemand vernederen om zijn lichaam.
 
 # 7 | eetstoornis | Eetstoornissen | 7.1.3, p. 307-308
 K: Eetstoornissen zijn ernstig, en er is zelden één oorzaak.
-| | Anorexia nervosa | Boulimia nervosa |
+| | Anorexia nervosa (anorexie) | Boulimia nervosa (boulimie) |
 | Kern | Drang om zo mager mogelijk te zijn, angst om bij te komen | Vreetbuien, met daarna compenseren om het gewicht te controleren |
 | Lichaamsbeeld | Verstoord: ziet zichzelf als te dik, ook bij ondergewicht | Sterke drang om slank te blijven |
 | Hoe vaak bij vrouwen? | 0,5 à 1% | 1 à 3% |

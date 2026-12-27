@@ -49,8 +49,9 @@ K: Risico's stijgen, dus vroeg controleren helpt. Hormonen dalen bij vrouwen plo
 | Cholesterol en bloeddruk | 50 jaar | Om de 5 jaar |
 | Prostaatkanker | 50 jaar | Laten testen |
 | Osteoporose | 50 (vrouw), 55 (man) | Regelmatig |
-| Dikkedarmkanker | 56 jaar | Om de 2 jaar |
-| Griep, covid, pneumokokken | 65 jaar | Vaccin, best jaarlijks |
+| Dikkedarmkanker | 56 tot 74 jaar | Om de 2 jaar |
+| Griep en covid | 65 jaar | Elk jaar een vaccin |
+| Pneumokokken | 65 jaar | Een vaccin |
 
 Een algemene controle zonder klachten is voor 65 jaar niet nodig: je riskeert **vals positieven**.
 
@@ -350,7 +351,7 @@ x Volmaakte liefde | Dan is er ook intimiteit.
 
 # 8 | opvoeden | Opvoeden | 8.3.3, p. 381-386
 K: Goed opvoeden is duidelijke eisen stellen én warm zijn.
-Een echt moeder- of vaderinstinct is niet bewezen. Wel smelten we van een baby, en praten we vanzelf in **motherese** (babytaal). Je mag fouten maken: **good enough**.
+We smelten van een baby en praten vanzelf in **motherese** (babytaal). Dat lijkt instinctief, maar het is bij moeders **niet sterker** dan bij vaders. Tijd en ervaring met het kind maken het verschil. Je mag fouten maken: **good enough**.
 
 **Opvoedstijlen.** Diana Baumrind beschreef in de tweede helft van de jaren 60 drie stijlen. Eleanor Maccoby en John Martin breidden ze twintig jaar later uit tot vier, aan de hand van twee factoren: de aandacht voor de noden van het kind en de verwachtingen die je aan het kind stelt.
 | | Veel aandacht voor het kind | Weinig aandacht voor het kind |
@@ -514,13 +515,13 @@ K: Controles vangen ziektes vroeg op maar geven ook vals alarm. Hormonen verschu
 - **Vanaf 65 jaar**: een jaarlijkse algemene controle (leefgewoonten, erfelijke vatbaarheid, gewicht, bloeddruk, hart, longen, bloed en urine), een inenting tegen pneumokokken en jaarlijks tegen griep of covid.
 - **Huidkanker**: een jaarlijkse controle is meestal niet nodig, tenzij je ooit een melanoom had, een eerstegraads familielid met melanomen hebt, veel (meer dan 100) of grote moedervlekken hebt of een verminderde immuniteit. Ga ook naar de dermatoloog bij een verandering: nieuwe moedervlekken, of moedervlekken die vergroten, jeuken, een grillige vorm of donkerdere kleur krijgen.
 
-**Vals-positieven.** Een test geeft aan dat er iets is terwijl dat niet zo is. Dat kan onnodige angst en onnodige behandeling veroorzaken. Daarom raadt men jaarlijkse check-ups zonder klachten af.
+**Vals-positieven.** Een test geeft aan dat er iets is terwijl dat niet zo is. Dat kan onnodige angst en onnodige behandeling veroorzaken. Daarom heeft een controle vóór de aangeraden leeftijd weinig zin, tenzij je klachten hebt of erfelijk kwetsbaar bent.
 
 Soms bieden organisaties bepaalde onderzoeken en vaccinaties aan hun medewerkers aan. Dat is win-win: de medewerker komt makkelijker over de streep en de werkgever vermijdt (langdurig) ziekteverzuim. Maar enkel wie vast werkt, geniet hiervan.
 
 **Premenstrueel syndroom (PMS).** De maandstonden brengen sterke schommelingen in progesteron en estradiol, met emotionele schommelingen en soms pijn, tot het normaal functioneren enkele dagen onmogelijk wordt. Zo'n 12% van de vrouwen ervaart PMS: klachten in de dagen voor de menstruatie, zoals stemmingswisselingen, irritatie, opvliegendheid, angst, verwarring, depressie, overgevoelige of gezwollen borsten, hoofdpijn, spierpijn en gewichtstoename. De omgeving, vooral mannen, reageert vaak weinig begripvol: emotionele, assertieve of zelfverzekerde reacties worden gekaderd als "ze zal wel haar regels hebben". **PMDD** (premenstruele dysfore stoornis) is de ernstige, soms pathologische vorm: ernstige emotionele labiliteit, hevige prikkelbaarheid of woedeaanvallen (vaak met persoonlijke conflicten), depressieve stemmingen en hopeloosheid, en hevige angst of spanning. PMDD wordt gemiddeld pas na 12 jaar gediagnosticeerd, na veel jaren waarin de klachten onverklaarbaar leken en vaak al verschillende artsen, psychologen en psychiaters zonder resultaat werden geraadpleegd.
 
-**Menopauze.** De laatste menstruatie, pas vast te stellen als die een jaar geleden is. De meeste vrouwen gaan tussen 42 en 58 jaar, gemiddeld rond 51, in menopauze. Voor vrouwen valt dus vaak meer dan een derde van hun leven na de menopauze. Het **climacterium** (perimenopauze, 'de overgang') is de overgangsperiode van 5 à 10 jaar met veel hormoonschommelingen. Ze begint vaak zo'n 5 jaar vóór de laatste menstruatie en eindigt rond 2 à 3 jaar erna. Een doorsneevrouw bereikt haar climacterium rond 45 à 46 jaar, en het duurt tot ongeveer 53 à 54 jaar.
+**Menopauze.** Het moment één jaar na de laatste menstruatie. Pas dan weet je zeker dat het de laatste was. De meeste vrouwen gaan tussen 42 en 58 jaar, gemiddeld rond 51, in menopauze. Voor vrouwen valt dus vaak meer dan een derde van hun leven na de menopauze. Het **climacterium** (perimenopauze, 'de overgang') is de overgangsperiode van 5 à 10 jaar met veel hormoonschommelingen. Ze begint vaak zo'n 5 jaar vóór de laatste menstruatie en eindigt rond 2 à 3 jaar erna. Een doorsneevrouw bereikt haar climacterium rond 45 à 46 jaar, en het duurt tot ongeveer 53 à 54 jaar.
 
 De menopauze wordt gekenmerkt door een plotse en drastische daling van vrouwelijke geslachtshormonen (vooral oestrogeen). Gevolgen:
 - slaapproblemen, vaginale droogte, blaasontstekingen en incontinentie, een veranderd libido
@@ -531,7 +532,7 @@ De menopauze wordt gekenmerkt door een plotse en drastische daling van vrouwelij
 
 Maar de overgang mag niet enkel negatief gezien worden: er breekt een nieuwe periode aan en de menopauze hoeft helemaal geen beangstigend vooruitzicht te zijn. Soms wordt ze zelfs als bevrijding ervaren, en in veel culturen krijgt een vrouw na de menopauze een status van wijsheid. Voor vrouwen of koppels met een onvervulde kinderwens kan het einde van de vruchtbare periode hard aankomen. Ook anderen kunnen het ervaren als een verlies, zich nutteloos voelen of het gevoel hebben minder 'vrouw' te zijn.
 
-**Mannen.** Ook bij mannen verandert het hormoonniveau, maar trager. Het mannelijke hormoon **testosteron** neemt toe in de adolescentie en begint vanaf zo'n 35 à 40 jaar langzaam te dalen. Die daling begint zelfs vroeger dan bij de vrouw, maar is veel minder plots en steil, en komt nooit zo laag. Mannen maken ook wat estradiol (een oestrogeen) aan en vrouwen wat testosteron, maar veel minder dan hun eigen geslachtshormoon (grafiek van Ober, Loisel en Gilad, 2008).
+**Mannen.** Ook bij mannen verandert het hormoonniveau, maar trager. Het mannelijke hormoon **testosteron** neemt toe in de adolescentie en begint vanaf zo'n 35 à 40 jaar langzaam te dalen (op de grafiek in de slides al vanaf ongeveer 30 jaar). Die daling begint zelfs vroeger dan bij de vrouw, maar is veel minder plots en steil, en komt nooit zo laag. Mannen maken ook wat estradiol (een oestrogeen) aan en vrouwen wat testosteron, maar veel minder dan hun eigen geslachtshormoon (grafiek van Ober, Loisel en Gilad, 2008).
 - Allerlei gebeurtenissen beïnvloeden de hormoonaanmaak: verliefdheid of seksuele opwinding, sport (ook het winnen of verliezen van je favoriete team) en zelfs de aanblik van een wapen. Mannen die vader zijn geworden maken minder testosteron aan dan kinderloze mannen.
 - Men spreekt als tegenhanger van de menopauze soms van **penopauze** (de penis gaat in pauze) of **andropauze** (de androgenen, de mannelijke hormonen, gaan in pauze). Veel artsen pleiten voor de accuratere, maar complexere benaming 'partiële androgene deficiëntie bij ouder wordende mannen'.
 - Anders dan bij de vrouw eindigt de vruchtbaarheid niet: in principe kan een man levenslang vader worden, al daalt de kans door de zaadkwaliteit en door libido- en potentieproblemen.
@@ -561,14 +562,13 @@ K: IQ-scores stegen decennialang per generatie. Bij volwassenen dalen vloeiend d
 - Betere gezondheid en voeding. Schadelijke stoffen zoals roken en loodhoudende verf, die de hersenontwikkeling schaden, worden meer en meer gebannen.
 - Meer toegang tot informatie (pers, media, internet).
 - Een complexere maatschappij die abstract denken oefent.
-- De stijging zit vooral in prestatietaken zoals redeneren en ruimtelijk inzicht, minder in kennis.
 
 **Reverse Flynn-effect.** In de laatste decennia vlakt de stijging in sommige landen af of keert ze om. In Noorwegen begon de daling al sinds 1975 en in Denemarken lag de piek op het einde van de jaren 90. Een intelligentere bevolking zorgt doorgaans voor meer wetenschappelijke vooruitgang en economische bloei, dus dit is geen goed nieuws. De oorzaak is niet duidelijk. Speculaties over migratie of over mensen uit lagere sociale klassen die meer kinderen krijgen, blijken niet op te gaan, want de daling doet zich ook binnen families voor.
 
 **Binnen een persoon**
 - **Vloeiende intelligentie** (fluid intelligence): het redeneervermogen, het verwerken van nieuwe informatie en het begrijpen van abstracte en complexe relaties. Begint al vroeg, ergens tussen 20 en 30 jaar, licht te dalen. Het onderscheid komt van de Brits-Amerikaanse psycholoog **Raymond Cattell**.
 - **Gekristalliseerde intelligentie** (crystallized intelligence): gebaseerd op leerervaringen en culturele invloeden, vooral woordenschat, kennis en vaardigheden. Blijft stijgen tot ongeveer 70 jaar, en zwakt daarna misschien enigszins af.
-- De **executieve functies** (plannen, redeneren, afwegen) hangen samen met de frontale cortex en gaan het eerst achteruit. Woordenschat en rekenen blijven langer goed.
+- De **executieve functies** (plannen, redeneren, afwegen) hangen samen met de frontale cortex en gaan het eerst achteruit. Woordenschat, aandacht en rekenen blijven langer goed.
 - Hart- en vaatziektes en bloeddoorstroming van de hersenen spelen een rol, evenals roken, slechte voeding, weinig beweging en geen mentale uitdaging.
 
 **Voorbeelden.** Wiskundigen presteren vaak vroeger op hun best (abstract denken). Historici en literatuurwetenschappers vaker later (kennis). Een ervaren bedrijfsleider mist misschien de nieuwste technologie, maar kent de organisatie en onderhandelt beter. Mensen compenseren verlies in verwerkingssnelheid met hun uitgebreide kennis en ervaring. Het denkvermogen in de volwassenheid is dus niet noodzakelijk een verhaal van achteruitgang, maar een mix van groei, verval en compensatie.
@@ -591,9 +591,9 @@ K: In de jongvolwassenheid piekt je waarneming. Daarna slijten ogen, oren, smaak
 **Zicht.** Rond 40 à 45 jaar begint de **ouderdomsverziendheid (presbyopie)**: de flexibiliteit van de ooglens neemt af, en de lens kan niet meer zo goed bol maken om dichtbij scherp te zien. Je houdt je smartphone verder weg of de arm wordt "te kort". Ook gevoeligheid voor fel licht neemt toe: de ogen hebben meer tijd nodig om te herstellen na felle lichtprikkels (bijvoorbeeld bij langdurig schitterend licht).
 
 **Gehoor.** Het gehoor gaat achteruit: eerst bij de hoge tonen, later ook de lagere. De oorzaak: de **trilhaartjes** in het slakkenhuis sterven af en groeien niet terug. Dat is onomkeerbaar. Jongeren horen hoge tonen beter dan volwassenen. Daarom gebruikt men op sommige plaatsen de **Mosquito**, een apparaat dat hoge tonen uitzendt die jongeren storen maar volwassenen niet horen, om hangjongeren te verjagen. In 2009 deed een spiektrucje de ronde: een meldingsgeluid met een frequentie van meer dan 16 kilohertz, hoorbaar voor leerlingen tot 20 à 25 jaar maar niet voor volwassenen. Zo wisten ze wanneer er een bericht met antwoorden binnenkwam. Riskant, want een jonge leerkracht kan het toch horen. De Mosquito's (sirenes met erg hoge, schrille tonen die voor kinderen en jongeren hinderlijk tot pijnlijk zijn) werden in België verboden op advies van Volksgezondheid, omdat de veiligheid voor de gezondheid twijfelachtig is. Ook een ophoping van oorsmeer kan het horen bemoeilijken, maar een arts kan dat makkelijk verwijderen.
-- **Tinnitus**: oorsuizingen (een fluitend of suizend geluid dat niemand anders hoort), vaak door gehoorschade door lawaai. Het geluid is niet van buiten, het wordt door de **hersenen** gemaakt. Het is te vergelijken met **fantoompijn** na een amputatie: de hersenen krijgen minder input en gaan zelf signalen creëren.
+- **Tinnitus**: oorsuizingen (een gebrom of een felle toon die niemand anders hoort), vaak door gehoorschade door lawaai. Het geluid is niet van buiten, het wordt door de **hersenen** gemaakt. Het is te vergelijken met **fantoompijn** na een amputatie: de hersenen krijgen minder input en gaan zelf signalen creëren.
 
-**Smaak en geur.** Smaak: het aantal smaakpapillen vermindert en de overblijvende krimpen. Speeksel vermindert. Zo wordt eten minder smaakvol, en senioren eten vaker te zout of te veel kruiden. Geur: vanaf ongeveer 70 jaar slijten zenuwuiteinden en vermindert de slijm in de neus, waardoor geuren minder lang blijven hangen. Daardoor merken senioren gaslekken of rook minder snel.
+**Smaak en geur.** Smaak: vanaf ongeveer 60 jaar vermindert het aantal smaakpapillen en de overblijvende krimpen. Speeksel vermindert. Zo smaakt eten flauwer, en het mag voor senioren dus wat sterker gekruid of zouter zijn. Geur: vanaf ongeveer 70 jaar slijten zenuwuiteinden en vermindert de slijm in de neus, waardoor geuren minder lang blijven hangen. Daardoor merken senioren gaslekken of rook minder snel.
 
 **Esthetische gevoeligheid.** De waarneming piekt in de jongvolwassenheid, maar esthetische gevoeligheid kan later nog groeien: waardering voor kunst, klassieke muziek of jazz, en het herkennen van verschillende smaken (zoals bij wijn) komt vaak pas later.
 N: Tinnitus wordt door de hersenen gemaakt, niet door een geluid van buiten.
@@ -626,25 +626,25 @@ Combinaties:
 | Geen enkele | Geen liefde |
 Volmaakte liefde heeft alle drie de componenten.
 
-**Spanningen en territorium.** In elke relatie zijn er spanningen, ook in een volmaakte relatie. Veel spanningen gaan over **territorium**: wie bepaalt wat? Territoriumbetreding kan fysiek zijn (iemand gebruikt je plek) of sociaal, zoals je partner die een ander gesprek in jouw domein voert. Je kan reageren met een **zelfverzekerde** afspraak over wie welk territorium claimt, of met een agressieve of passieve reactie. Communicatie en relatietherapie helpen om patronen en misverstanden te herkennen.
+**Spanningen en territorium.** In elke relatie zijn er spanningen, ook in een volmaakte relatie. Veel spanningen gaan over **territorium**: wie bepaalt wat? Dat kan een plek zijn, maar ook een taak of een beslissing, zoals de opvoeding.
 
 **Territorium en relatie.** De Nederlandse psychiater Cornelis Bakker en zijn echtgenote en verpleegkundige Marianne Bakker-Rabdau beschreven in de jaren 70 hoe spanningen ontstaan bij territoriumbetreding. Als iemand zijn territorium uitbreidt in jouw richting, kan dat als agressie worden beschouwd: dat wekt irritatie op en die kan tot vijandigheid leiden. De andere optie is een **zelfverzekerde reactie**: je geeft tijdig, duidelijk en rustig je territorium aan. Ook 'territorium afnemen' gebeurt wanneer we de ander definiëren ('Dat is nu eens typisch jij!') of met goedbedoelde uitspraken ('neem beter geen dessertje, voor je eigen bestwil'). Jaloezie kan ook een territoriumbetreding zijn. Naast zelfverzekerdheid helpen duidelijke afspraken over wie welk territorium claimt, soms met ruilen, of territorium afstaan zonder iets terug te verlangen.
 
-De Belgische seksuoloog en relatietherapeut **Alfons Vansteenwegen** zei: 'Aan een relatie kun je niet breien.' Je kan aan je partner geen eigenschappen aanbreien en het mag dus geen ambitie zijn om je partner te veranderen, zeker niet op het vlak van persoonlijkheid, die behoorlijk stabiel is. Een **relatietherapeut** is niet neutraal rechter, maar toont patronen en maakt beide partners duidelijk wat hun eigen woorden teweegbrengen. Dat kan misverstanden en spanningen temperen.
+De Belgische seksuoloog en relatietherapeut **Alfons Vansteenwegen** zei: 'Aan een relatie kun je niet breien.' Je kan aan je partner geen eigenschappen aanbreien en het mag dus geen ambitie zijn om je partner te veranderen, zeker niet op het vlak van persoonlijkheid, die behoorlijk stabiel is. Een **relatietherapeut** is geen rechter die zegt wie gelijk heeft. Hij toont patronen en maakt beide partners duidelijk wat hun eigen woorden teweegbrengen. Dat kan misverstanden en spanningen temperen.
 
 **Seksualiteit en generaties.** De stille generatie kreeg vaak mee dat seksualiteit enkel voor de voortplanting was en immoreel daarbuiten. De babyboomers maakten de seksuele revolutie mee. Gen X en millennials zijn grotendeels liberaal en realistisch: seksualiteit kan, zolang je voorzichtig bent en je voorzorgen neemt, en is ook bespreekbaar geworden. Bij Gen Z lijkt de kijk op seksualiteit voor een stuk haar realiteitszin te verliezen: via internetporno zien ze beelden van extreme seksuele handelingen (zoals trio's, sm of anale seks) en krijgen ze het idee dat het zo hoort, ook al is het niet altijd prettig voor een of beide partners.
 
-**Ouderschap.** De beslissing om kinderen te krijgen is groot: vaak spelen kinderwens en druk van de omgeving mee. De sociale druk is er zowel op wie geen kinderen heeft als op wie ze wel heeft. Het ouderschap is een sprong: je bent nooit meer zorgeloos.
-- **Moeder- en vaderinstinct**: een zorgende behoefte of "kinderschema" (groot voorhoofd, grote ogen, kleine neus) trekt aan, ook bij dieren. Elissa Newport gebruikt de term **motherese** (ouderspraak) voor de eenvoudige babytaal. In de jaren 80 vond men dat mama's het gevoel van hun kind beter herkennen, maar dat bleek niet zo: bij koppels waar de vaders veel tijd doorbrachten met hun kind, herkenden zij het gevoel even goed.
+**Ouderschap.** De beslissing om kinderen te krijgen is groot: vaak spelen kinderwens en druk van de omgeving mee. Het ouderschap is een sprong: je bent nooit meer zorgeloos.
+- **Moeder- en vaderinstinct**: een zorgende behoefte of "kinderschema" (groot voorhoofd, grote ogen, kleine neus) trekt aan, ook bij dieren. Elissa Newport gebruikt de term **motherese** (ouderspraak) voor de eenvoudige babytaal. Onze reactie op een baby lijkt dus instinctief, maar is niet sterker bij moeders dan bij vaders. Onderzoek uit de jaren 80 leek te tonen dat moeders het **gehuil** van hun eigen kind beter herkennen. Later bleek dat vaders het even goed kunnen als ze evenveel tijd met hun kind doorbrengen.
 - **Good enough mother** (Winnicott): een ouder hoeft niet perfect te zijn. Fouten maken mag, zo leert het kind frustratietolerantie.
 - Het spreekwoord "It takes a village to raise a child" past: ouders hebben een sociaal netwerk nodig.
 
 **Opvoedstijlen** (Maccoby en Martin bouwden voort op Baumrind): twee dimensies, eisen en aandacht.
-- **Autoritair**: hoge verwachtingen, weinig aandacht voor de noden, onduidelijke communicatie. Fouten worden bestraft.
+- **Autoritair**: hoge verwachtingen, weinig aandacht voor de noden. De ouders beslissen alleen, zonder overleg. Fouten worden bestraft.
 - **Gezaghebbend**: hoge verwachtingen en veel aandacht. Ouders leggen uit waarom en luisteren. Dit is de meest gezonde stijl, met de beste resultaten voor zelfvertrouwen, zelfcontrole en sociale vorming.
-- **Permissief**: weinig eisen, veel aandacht en warmte. De ouder is eerder vriend. Discipline wordt als onrechtvaardig gezien.
+- **Permissief**: weinig eisen, veel aandacht en warmte. De ouder is eerder vriend. Discipline ziet men als ongewenst en als een rem op de vrijheid. De ouder probeert het kind te sturen met overreding en soms manipulatie.
 - **Onverschillig (verwaarlozend)**: weinig eisen en weinig aandacht. De ouders zijn niet betrokken.
-Ouders wisselen soms van stijl, bijvoorbeeld tussen mama en papa.
+Ouders wisselen van stijl naargelang de omstandigheden.
 
 **Haim Omer: nieuwe autoriteit.** Opvoeding is geen strijd om macht. De sleutel is **aanwezigheid, verbinding en een netwerk**. De ouder is een anker. Geweldloos verzet is geïnspireerd op Gandhi, Martin Luther King en Nelson Mandela: grenzen stellen zonder te dreigen, te slaan of te vernederen. Beide partijen worden erkend.
 N: Gezaghebbend is niet hetzelfde als autoritair.
