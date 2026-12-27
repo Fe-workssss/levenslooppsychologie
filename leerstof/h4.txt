@@ -1,45 +1,137 @@
-# 4 | lichaam | Lichaam, slaap en zindelijkheid | 4.1, p. 183-191
-K: De peuter gaat stappen, wil alles zelf doen en wordt zindelijk.
+# 4 | lichaam | De peutertijd, slaap en fijne motoriek | 4.1, p. 183-189
+K: De peuter gaat stappen, eet zelf en wil alles zelf doen, ook als het nog niet lukt.
 De peutertijd begint rond 12 à 18 maanden en loopt tot 3 jaar. Ze heet ook de **fase van volle menswording**. In Engelstalige boeken horen peuter en kleuter samen.
-
-**Lichaam.** Minder babyvet, meer spieren en sterkere botten. Groei druk je uit in **percentielen**: op P10 is 10% van de kinderen kleiner.
-
-**Hersenen.** Meer verbindingen en meer myeline. De hersenhelften beginnen zich te specialiseren.
 
 **Slaap.** Een peuter heeft nog dutjes nodig. Soms is er **pavor nocturnus** (nachtangst): het kind gilt en lijkt wakker, maar is niet aanspreekbaar en weet er 's ochtends niets meer van.
 
-**Motoriek.**
-- Grof: stappen, achteruit stappen, trappen doen, een bal shotten.
-- Fijn: bladzijden omslaan, met een lepel eten, een doosje openen.
+**Fijne motoriek**: blaadjes omslaan, doosjes openen en sluiten, met lepel of vork eten.
+| Leeftijd (indicatief) | Fijne motoriek |
+| Rond 1 jaar | Rozijntje oppakken tussen duim en vingers |
+| Rond 1,5 jaar | Toren van twee blokjes, na voordoen |
+| 1 jaar 8 maanden | **Pincetgreep**: met de toppen van duim en wijsvinger |
+| 2 jaar | Uit een beker drinken zonder morsen, lijnen nadoen |
+| 2 jaar 9 maanden | Een cirkel kopiëren |
+| Iets na 3 jaar | Toren van acht blokken, een brug nabouwen |
 
-"Ikke doen" hoort hierbij: de peuter wil onafhankelijk zijn.
+**Waarom is zelf eten zo moeilijk?** De peuter ziet zijn eigen mond niet. **Intersensoriële coördinatie** helpt: hij voelt dat de lepel ernaast zit en stuurt bij. Tandenpoetsen gaat ook op gevoel, dus ouders poetsen best nog na.
 
-**Zindelijkheid** is een motorische, emotionele én sociale mijlpaal. Overdag rond 2 à 3 jaar, 's nachts rond 3 à 5 jaar. Meestal leert het kind dat via beloning (operant). Een plaswekker werkt klassiek.
-| | Betekenis |
-| Enuresis | Urine verliezen |
-| Encopresis | Stoelgang verliezen |
-| Primair | Nog nooit zindelijk geweest |
-| Secundair | Was zindelijk, maar herviel |
-
+**"Ikke doen"**: de peuter duwt soms boos de hand van mama weg als zij hem wil voeden. Dat hoort bij zijn drang naar zelfstandigheid.
 N: Bij een nachtmerrie wordt het kind wakker en kan het erover vertellen. Bij pavor nocturnus niet.
-? Een meisje was een jaar droog en plast nu weer in bed. Hoe noem je dat?
+? Een jongen zit gillend rechtop, herkent niemand en weet 's ochtends van niets. Wat is dat?
++ Pavor nocturnus
+x Een nachtmerrie | Dan wordt hij wakker en herinnert hij zich de droom.
+x Een temper tantrum | Dat is een woede-uitbarsting als hij wakker is.
+! Nachtangst gebeurt zonder echt wakker te worden.
+? Een peuter mist met zijn lepel zijn mond, voelt dat en stuurt bij. Wat helpt hem?
++ Intersensoriële coördinatie
+x Grootteconstantie | Dat gaat over hoe groot je iets ziet.
+x Objectpermanentie | Dat is weten dat iets blijft bestaan.
+! Hij combineert wat hij voelt met zijn beweging.
+
+# 4 | groei | Groei, hersenen en grove motoriek van de peuter | 4.1.1 tot 4.1.3, p. 183-188
+K: Het lichaam krijgt een nieuwe vorm, de hersenen worden efficiënter en de peuter wil alles zelf kunnen.
+**Lichaam.** De baby wordt een peuter met een andere lichaamsvorm. Het dikke buikje, de dikke armpjes en de babyvet verdwijnen. Er komen spiermassa en sterkere botten in de plaats. De peuter beweegt veel zelf, een baby werd vaak gedragen of sliep veel.
+
+**Percentielscores.** Groeitabellen tonen waar een kind staat ten opzichte van leeftijdsgenoten. Percentiel 50 is gemiddeld. Een lage score is niet altijd een probleem: het gaat vooral om de groeilijn van het kind zelf en ook om de lengte van de ouders.
+
+**Hersenen.** Rond twee jaar is het hersenvolume al vrij groot. Er zijn twee redenen voor de groei:
+- Er komen nieuwe verbindingen tussen neuronen bij (synapsen). Verbindingen die vaak gebruikt worden, worden sterker. De overbodige verdwijnen, zodat het netwerk efficiënter wordt.
+- **Myelinisatie**: de axonen krijgen een isolerende laag. Daardoor gaat informatie sneller.
+Daarnaast neemt de hersenactiviteit toe. De hersenhelften beginnen zich te specialiseren (**lateralisatie**), maar ze blijven samenwerken. De hersenen zijn nog heel plastisch: als een deel beschadigd is, kunnen andere delen taken overnemen.
+
+**Grove motoriek.** Het lopen staat centraal. In het begin houdt de peuter zich vast aan een stoel of tafelpoot. Later gaat het zelfstandig. Stappen worden uitgeprobeerd: op een stoel klauteren, achteruit stappen, een bal wegschoppen, trappen op. Rennen en springen lukken nog niet goed. Dansen doen peuters graag en spontaan, maar het blijft schommelen op de muziek.
+Met armen en handen: slaan, duwen, trekken, een emmertje vullen, blokken stapelen. Gericht gooien lukt in het begin zelden, een bal vangen nog minder.
+
+| Leeftijd (indicatief) | Grove motoriek |
+| 1 jaar | Staan met steun, zelf gaan zitten |
+| 1 jaar 3 maanden | Stappen |
+| 1 jaar 10 maanden | Achteruit stappen |
+| 2 jaar | Trap opgaan, kort daarna een bal schoppen |
+| Bijna 3 jaar | Met beide voeten springen |
+| 3 jaar | Trap oplopen met voet om voet, iets later driewieler rijden |
+
+**Jas aandoen:** leg de jas op de grond met de kraag naar het kind. Het steekt zijn handen in de mouwen en zwiert de jas over zijn hoofd.
+N: Percentiel 50 is het gemiddelde. Een kind op percentiel 16 is niet ziek, het is alleen kleiner dan de meeste.
+? Wat zorgt ervoor dat informatie sneller door de hersenen van de peuter gaat?
++ Myelinisatie van de axonen
+x Het verdwijnen van de lateralisatie | De specialisatie van de hersenhelften neemt juist toe.
+x Meer babyvet rond de hersenen | Het babyvet verdwijnt net in de peutertijd.
+! Myeline isoleert de axonen en versnelt de overdracht.
+? Wat betekent het als een peuter op percentiel 50 van lengte zit?
++ Hij is gemiddeld lang voor zijn leeftijd
+x Hij is groter dan alle andere kinderen | Dat zou percentiel 100 zijn.
+x Hij groeit te traag | Percentiel 50 is gewoon het midden.
+! Een percentiel vergelijkt een kind met leeftijdsgenoten.
+
+# 4 | zindelijk | Zindelijk worden | 4.1.3, p. 189-190
+K: Zindelijkheid is een motorische, emotionele én sociale mijlpaal, en vraagt oefening.
+| | Meestal rond |
+| Stoelgang | Iets vroeger dan urine, met minder ongelukjes |
+| Urine overdag | 2,5 tot 3 jaar |
+| Urine 's nachts | 3 tot 4 jaar, want dan valt de bewuste spiercontrole weg |
+
+**Hoe leert een kind het?** Vooral door **operante conditionering**: beloning en straf. De eigen trots (zelfbekrachtiging) of schaamte (zelfbestraffing) werkt wellicht nog sterker dan wat de ouders zeggen.
+
+**Wanneer naar de arts?**
+- op het einde van de peutertijd nog ongewenste stoelgang
+- rond 4 à 5 jaar overdag nog niet droog
+- rond 6 à 7 jaar nog bedplassen. Dat is niet meteen erg: sommige kinderen slapen gewoon heel vast
+
+**Plaswekker**: een sensor in het broekje laat een alarm afgaan bij nattigheid. Dat is **klassieke conditionering van de hogere orde**:
+1. Het kind koppelt het gevoel van plassen aan het alarm, en wordt al wakker van dat gevoel.
+2. Daarna koppelt het een volle blaas aan het plassen, en wordt het op tijd wakker.
+
+| Begrip | Betekenis |
+| Enuresis | Onzindelijk voor urine |
+| Encopresis | Onzindelijk voor stoelgang |
+| Primair | Nog nooit zindelijk geweest |
+| Secundair | Was zindelijk, maar is hervallen |
+
+**Oorzaken**: motorisch, neurologisch, een moeilijk leerproces of protest. Bij herval spelen vaak sociaal-emotionele problemen: een nieuw broertje of zusje, pesten, een scheiding of misbruik. Dan is psychosociale steun nodig, soms psychotherapie. Psychoanalytici zien herval als **regressie** naar de anale fase.
+
+**Let op de leeftijden:** in de oefenvragen staat het ruimer, overdag 2 à 3 jaar en 's nachts 3 à 5 jaar. Het boek geeft op p. 189 de cijfers uit de tabel hierboven.
+N: Belonen op het potje is operant. De plaswekker werkt klassiek.
+? Een meisje was een jaar droog en plast na de geboorte van haar broertje weer in bed. Hoe noem je dat?
 + Secundaire enuresis
 x Primaire enuresis | Dan was ze nooit droog geweest.
 x Secundaire encopresis | Dat gaat over stoelgang.
 ! Hervallen is secundair, urine is enuresis.
-? Een jongen zit gillend rechtop, herkent niemand en weet 's ochtends van niets. Wat is dat?
-+ Pavor nocturnus
-x Een nachtmerrie | Dan wordt hij wakker en herinnert hij zich de droom.
-x Signaalangst | Dat is angst met een duidelijke oorzaak.
-! Nachtangst gebeurt zonder echt wakker te worden.
+? Op welk leerproces is de plaswekker gebaseerd?
++ Klassieke conditionering
+x Operante conditionering | Dat is leren door beloning en straf, zoals op het potje.
+x Habituatie | Dan zou het kind net aan het alarm wennen.
+! Het kind leert een verband tussen prikkels.
 
-# 4 | waarnemen | Waarnemen en symbolen | 4.2.1 en 4.2.2, p. 191-196
-K: De peuter ziet preciezer en ontdekt dat iets voor iets anders kan staan.
-**Waarnemen** wordt gerichter. Nieuw is onder meer:
-- **Vormconstantie**: een bord blijft rond, ook als je het schuin ziet.
-- **Grootteconstantie**: papa wordt niet kleiner als hij verder weg staat.
-- **Vormdiscriminatie**: vormen uit elkaar houden.
-- **Crossmodale transfer** (intersensoriële integratie): iets herkennen met een ander zintuig.
+# 4 | waarnemen | Waarnemen | 4.2.1, p. 191-192
+K: De peuter ziet preciezer en begrijpt dat dingen hetzelfde blijven, ook als hun beeld verandert.
+Hij beheerst zijn oogspieren beter en beweegt zelf door de wereld. Daardoor ziet hij scherper en meer.
+| Vaardigheid | In gewone taal |
+| **Orthoscopisch waarnemen** | De wereld blijft rechtop, ook als hij ligt of zijn hoofd kantelt |
+| **Vormconstantie** | Een cilinder blijft een cilinder, ook al zie je van opzij een balk en van boven een cirkel |
+| **Grootteconstantie** | Iets ver weg lijkt klein, maar is even groot. Iets dat dichterbij komt, groeit niet |
+| **Intersensoriële integratie** of crossmodale transfer | Zintuigen koppelen: op de tast een autootje uit een zak halen |
+| **Vormdiscriminatie** | Vormen uit elkaar houden: de juiste vorm in de vormendoos |
+
+**Waarom nu orthoscopisch?** De peuter gaat zelf liggen en legt het verband: de wereld lijkt te kantelen omdat ík ga liggen. Een baby wordt neergelegd en legt dat verband minder makkelijk.
+
+De **prefrontale cortex** helpt mee: die staat in voor plannen, emotieregulatie en beslissen. Hij is pas rijp rond 25 jaar.
+N: Constantie is iets als hetzelfde blijven zien. Discriminatie is het verschil zien.
+? Een peuter voelt in een zak en haalt er blind zijn auto uit. Wat is dat?
++ Crossmodale transfer
+x Vormconstantie | Dat gaat over kijken vanuit een andere hoek.
+x Orthoscopisch waarnemen | Dat is de wereld rechtop blijven zien.
+! Hij koppelt wat hij voelt aan wat hij kent van zien.
+? Een peuter ziet papa in de verte en denkt niet dat papa gekrompen is. Wat heeft hij verworven?
++ Grootteconstantie
+x Vormconstantie | Dat gaat over de vorm, niet over de grootte.
+x Vormdiscriminatie | Dat is vormen van elkaar onderscheiden.
+! Enkel het beeld op het netvlies is kleiner.
+
+# 4 | bewegen | Bewegen helpt het denken | 4.2.2, p. 193-196
+K: Door zelf rond te lopen begrijpt de peuter ruimte, tijd en zichzelf beter. Daarna ontdekt hij symbolen.
+**Bewegen en denken.** Wie zelf door het huis loopt, krijgt een idee van ruimte, van afstand en van hoe tijd en afstand samenhangen. Ook het zelfbewustzijn en de sociale contacten groeien erdoor.
+
+**Voorbeeld: Go Baby Go.** Kinderen die moeilijk bewegen, krijgen een aangepast elektrisch autootje. Zo winnen ze vrijheid, en ook cognitieve en sociale vaardigheden, want ze kunnen zelf naar anderen toe.
 
 **Einde van het sensomotorisch stadium.** Door te experimenteren, ook in het hoofd, ontstaat een **logica van het handelen**.
 
@@ -48,165 +140,17 @@ K: De peuter ziet preciezer en ontdekt dat iets voor iets anders kan staan.
 - tekenen, al is het eerst krabbelen
 - doen-alsof
 - een **transitioneel object** (**Winnicott**): de knuffel die mama even vervangt
-
-N: Vormconstantie en vormdiscriminatie zijn niet hetzelfde. Constantie is iets als hetzelfde blijven zien. Discriminatie is verschil zien.
-? Een peuter voelt in een zak en haalt er blind zijn auto uit, die hij enkel van zien kent. Wat is dat?
-+ Crossmodale transfer
-x Grootteconstantie | Dat gaat over afstand en grootte.
-x Vormconstantie | Dat gaat over kijken vanuit een andere hoek.
-! Kennis van het ene zintuig werkt bij het andere.
+N: Het symbool verwijst naar het ding, het is het ding niet.
 ? Een kind belt met een banaan. Welke vaardigheid heeft het daarvoor nodig?
 + De semiotische functie
-x Ordinaliteit | Dat is inzicht in rangorde.
+x Ordinaliteit | Dat is inzicht in meer en minder bij getallen.
 x Objectpermanentie | Dat is weten dat iets blijft bestaan.
 ! De banaan staat voor een telefoon.
-
-# 4 | denken | Het magische denken van de peuter | 4.2.2, p. 196-201
-K: Preoperationeel: wel fantasie, nog geen logica. Daardoor maakt de peuter typische denkfouten.
-Er is een **relatief desequilibrium**: de peuter stopt alles in de schema's die hij heeft (assimilatie), maar past ze niet aan (geen accommodatie). Hij is **egocentrisch**: hij kan zich moeilijk voorstellen dat mama iets anders denkt. Fantasie en werkelijkheid lopen door elkaar.
-| Denkfout | In gewone taal | Voorbeeld |
-| Animisme | Dingen leven | De stoel is stout |
-| Realisme | Gedachten zijn echte dingen | De droom zit in de kamer |
-| Artificialisme | Alles is gemaakt | Iemand heeft de zee gegoten |
-| Finalisme | Alles heeft een doel | Waarom is er sneeuw? Om te spelen |
-| Magisch denken | Ik veroorzaak het zelf | Het regent omdat ik boos was |
-| Juxtapositie | Ik zie een verband niet | Hij valt en huilt, maar ziet de link niet |
-| Fenomenistische causaliteit | Ik zie een verband dat er niet is | De hond blaft, dus gaat het licht aan |
-| Fysiognomisch waarnemen | Ik zie gezichten | De auto kijkt kwaad |
-
-**Preconcepten (globs)** zijn nog geen scherpe begrippen. **Overgeneraliseren**: elk dier is een hond. **Overdiscrimineren**: enkel Rex is een hond.
-N: Animisme is "het leeft". Artificialisme is "het is gemaakt". Bij magisch denken speelt het kind zelf de hoofdrol.
-? "De maan is daar opgehangen door een meneer met een ladder." Wat is dit?
-+ Artificialisme
-x Animisme | Dan zou de maan zelf leven of voelen.
-x Finalisme | Dan zou de maan ergens voor dienen.
-! Het kind denkt dat de natuur gemaakt is.
-? Een peuter zegt "auto" tegen elk voertuig, ook tegen een trein. Wat doet hij?
-+ Overgeneraliseren
-x Overdiscrimineren | Dan gebruikt hij het woord te eng.
-x Accommoderen | Dan zou hij zijn begrip net bijstellen.
-! Hij gebruikt het woord te ruim.
-
-# 4 | leren | Tijd, getallen, geheugen en taal | 4.2.3, p. 201-208
-K: De peuter krijgt een eerste idee van ruimte, tijd en getal, en zijn taal ontploft.
-**Eerste noties**
-- Ruimte: groot en klein, binnen en buiten.
-- Tijd: straks en morgen, maar nog geen uren of weken.
-- Hoeveelheid: veel en weinig. Op het einde begint **ordinaliteit**: eerste, tweede, derde.
-- Oorzaak: als ik duw, dan valt het.
-- Categoriseren gebeurt nu **actief**, bij de baby was dat passief.
-
-**Kinderamnesie**: waarom weet je niets meer van toen je 2 was?
-- je sloeg het op zonder taal, en nu denk je in taal
-- de **hippocampus** was niet rijp
-- je had weinig oefening, weinig voorkennis en weinig tijdsbesef
-- je kon nog niet goed symboliseren
-
-**Taal (vroeglinguale fase).** De woordenschat groeit door **fast mapping**: een woord na één of enkele keren horen al koppelen aan een betekenis. Rond 18 à 20 maanden kent een peuter zo'n 50 woorden, op 3 jaar zo'n 1000.
-
-De zinnen groeien ook: **holofrase** ("Melk!"), tweewoordzin ("papa weg"), driewoordzin, meerwoordzin.
-N: Semantiek gaat over betekenis. Syntaxis gaat over zinsbouw.
-? Welke uitleg hoort niet bij kinderamnesie?
-+ Het kind verdringt de herinneringen bewust
-x De hippocampus is nog onrijp | Dat is wel een verklaring.
-x Het kind slaat dingen niet-talig op | Dat is wel een verklaring.
-! Verdringing is een idee van Freud, geen verklaring in dit hoofdstuk.
-? Een kind roept "Jas!" en bedoelt "Ik wil naar buiten". Hoe heet zo'n zin?
-+ Een holofrase
-x Een tweewoordzin | Er is maar één woord.
-x Een preconcept | Dat is een onscherp begrip.
-! Eén woord staat voor een hele zin.
-
-# 4 | gevoel | Koppigheid, emoties en angst | 4.3.1 en 4.3.2, p. 208-211
-K: De peuter wil zijn eigen zin en heeft rustige ouders nodig die grenzen geven.
-**Freud**: anale fase, met de koppigheidsfase en **temper tantrums** (driftbuien). "Ik ben twee en ik zeg nee."
-
-**Erikson**: autonomie tegenover schaamte. Lukt het kind iets zelf, dan groeit zijn Ego. Lachen mensen het uit, dan komt schaamte.
-
-**Containment** is de rol van de ouder: de bui opvangen, niet te streng en niet te toegeeflijk. Zo leert het kind zelf zijn emoties beheersen.
-
-**Sociale emoties** ontstaan: trots, schaamte, verlegenheid, jaloezie, sympathie.
-
-**Angsten** zijn vaak buiten proportie.
-- **Primitieve angst**: zonder duidelijke oorzaak.
-- **Signaalangst**: met een duidelijke oorzaak erachter.
-
-**Ambivalente gevoelens** zijn normaal: mama lief en stom vinden op hetzelfde moment.
-N: Containment is niet toegeven en niet straffen, maar het gevoel mee dragen.
-? Een peuter krijst op de grond in de winkel. Papa blijft rustig, benoemt de boosheid en geeft niet toe. Wat is dat?
-+ Containment
-x Permissief opvoeden | Dan zou papa toegeven.
-x Conditionering met straf | Papa straft niet.
-! Hij vangt de emotie op en houdt de grens.
-? Een kind is bang voor honden sinds het gebeten werd. Welke angst is dat?
-+ Signaalangst
-x Primitieve angst | Die heeft geen duidelijke oorzaak.
-x Verlatingsangst | Die gaat over een ouder die weggaat.
-! Er zit een duidelijke oorzaak achter.
-
-# 4 | zelf | Zelfbewustzijn, gender en spel | 4.3.3, p. 211-219
-K: De peuter ontdekt dat hij iemand is, en speelt vooral alleen of naast een ander.
-**Zelfbewustzijn**
-- **Spiegelstadium**, 12 à 15 maanden: het kind herkent zichzelf. Je test dat met een rode stip op de neus (**spiegel-en-rouge**).
-- Hij snapt dat anderen over hem praten en noemt zichzelf bij zijn naam.
-- **Mein und dein**: dit is van mij, dat is van jou.
-- Een eerste **Theory of Mind** maakt beginnende empathie mogelijk.
-
-**Gender**
-| Begrip | Betekenis |
-| Geslacht | Het lichaam: anatomie, hormonen, chromosomen |
-| Gender | Eigenschappen en verwachtingen rond man en vrouw |
-| Genderidentiteit | Hoe je je zelf voelt |
-
-De peuter weet dat er jongens en meisjes zijn.
-
-**Spel**
-- **Functiespel**: bewegen voor de lol.
-- **Solitair spel**: alleen, dit komt het meest voor.
-- **Toekijkend spel**: kijken is al leuk.
-- **Parallelspel**: naast elkaar met hetzelfde, en elkaar beïnvloeden.
-- **Companionship**: iemand graag hebben, maar weinig samen doen.
-- **Constructiespel**: iets bouwen.
-- **Symbolisch spel**: doen alsof, ook om iets te verwerken.
-
-Kiekeboe geeft spanning die weer verdwijnt. **Heckhausen** noemt dat de **activeringscyclus**.
-N: Parallelspel is naast elkaar. Echt samenspel komt pas bij de kleuter.
-? Twee peuters graven elk hun eigen put en kijken van elkaar af. Welk spel is dat?
-+ Parallelspel
-x Samenspel | Er is geen gezamenlijk verhaal.
-x Toekijkend spel | Ze spelen zelf ook.
-! Ze spelen naast elkaar en beïnvloeden elkaar.
-? Waarvoor dient de rode stip op de neus?
-+ Nagaan of het kind zichzelf herkent
-x Nagaan of het kind kleuren kent | De kleur is niet belangrijk.
-x Nagaan of het kind gehecht is | Daarvoor dient de vreemde situatie.
-! Raakt het zijn eigen neus aan, dan weet het: dat ben ik.
-
-# 4 | mahler | Loskomen van mama: Mahler | 4.3.3, p. 219-222
-K: Het kind groeit van één geheel met mama naar een eigen persoon, met twee voorfasen en vier echte fasen.
-**Separatie** is loskomen, **individuatie** is een eigen iemand worden.
-| Fase | Maanden | In gewone taal |
-| Autistische fase (voorfase) | Eerste weken | Vooral slapen en drinken |
-| Symbiotische fase (voorfase) | 2-5 | Mama en ik zijn één |
-| Differentiatiefase | 5-10 | Mama is iemand anders dan ik |
-| Oefenfase | 10-16 | Ik ga op stap en kom bijtanken |
-| Toenaderingsfase | 16-25 | Ik kan veel niet, ik heb je toch nodig |
-| Consolidatiefase | 25-36 | Je bent er nog, ook als ik je niet zie |
-
-In de laatste fase ontstaat **objectbestendigheid**: het kind weet dat mama terugkomt, dat ze hem graag blijft zien en dat boosheid overgaat.
-
-Bij **Bowlby** zit de peuter in het doelgecorrigeerd partnerschap. In de adolescentie komt het loskomen terug.
-N: Objectpermanentie (Piaget) gaat over dingen die blijven bestaan. Objectbestendigheid (Mahler) gaat over de band met mama die blijft.
-? Een kind van 13 maanden loopt weg, kijkt om, raakt mama even aan en vertrekt weer. Welke fase?
-+ Oefenfase
-x Toenaderingsfase | Dan klampt het zich weer vaker vast.
-x Differentiatiefase | Dan is er vooral vreemdenangst en besef van het verschil.
-! Verkennen en bijtanken horen samen.
-? Welke fase komt na de oefenfase?
-+ Toenaderingsfase
-x Consolidatiefase | Die is de laatste.
-x Symbiotische fase | Dat is een voorfase.
-! Het kind ontdekt ook wat het niet kan.
+? Waarom helpt een aangepast autootje een peuter met een motorische beperking ook cognitief?
++ Zelf bewegen leert hem de wereld kennen
+x Het autootje traint vooral de spieren in zijn benen | Het gaat om zich kunnen verplaatsen, niet om spierkracht.
+x Het neemt de zorg van zijn ouders over | Het doel is autonomie en contact, geen vervanging.
+! Verplaatsen geeft inzicht in ruimte en meer contact met anderen.
 
 # 4 | einde | Einde van het sensomotorische stadium: denken in plaats van doen | 4.2.2, p. 194-195
 K: Tegen 18 maanden kan de peuter zich iets voorstellen en dus eerst denken, dan doen.
@@ -230,60 +174,118 @@ x De objectpermanentie | Die ontstaat net.
 x De symbolische functie | Die komt dan net.
 ! Hij onderscheidt "ik" van "niet-ik".
 
-# 4 | mahler2 | Mahler: alle fasen op een rij | 4.3.3, p. 219-221
-K: Het kind groeit van één zijn met mama naar een eigen zelf, in fasen.
-**Voorfasen**
-- **Autistische fase** (0 tot 2 maanden): baby slaapt veel en beleeft zichzelf niet los van de wereld.
-- **Symbiotische fase** (tot ongeveer 5 maanden): baby en moeder vormen een tweeëenheid, de moeder is een soort verlengstuk van het eigen lichaam. Het kind kan zijn behoeften niet zelf bevredigen.
+# 4 | denken | Het magische denken van de peuter | 4.2.2, p. 197-200
+K: Wel fantasie, nog geen logica. Daardoor maakt de peuter typische denkfouten.
+De peuter kan zich mama of een boom voorstellen, maar nog niet logisch redeneren of rekenen. Er is een **relatief desequilibrium**: hij gebruikt nieuwe denkinhouden (assimilatie), maar begrijpt ze nog niet helemaal (geen accommodatie).
 
-**Het eigenlijke separatie-individuatieproces** heeft vier deelfasen:
-1. **Differentiatiefase** (5 tot 10 maanden): de baby gaat zich afscheiden van de moeder. Hij is nieuwsgierig en tegelijk bang voor vreemden: de **achtmaandenangst**. Hij beweegt zich heen en weer tussen mama en het vreemde.
-2. **Oefenfase** (10 tot 16 maanden): door te kruipen en te lopen verkent hij de wereld. Hij is euforisch en ontdekt zijn eigen kunnen. Hij keert regelmatig naar mama terug voor "bijtanken", om dan weer vol moed op expeditie te gaan.
-3. **Toenaderingsfase** (16 tot 25 maanden): de peuter ontdekt dat hij niet alles kan. Hij voelt zich hulpeloos en gefrustreerd. Hij trekt zich weer meer naar de ouders toe. De verzorgingsfiguur is nu voor hem een eigen persoon. Via taal kan hij beter zeggen wat hij wil.
-4. **Consolidatie en objectbestendigheid** (tot ongeveer 36 maanden): individualiteit stabiliseert. Het kind heeft een stabiel innerlijk beeld van mama, ook als ze er niet is. Hij weet dat mama nog steeds van hem houdt, ook als hij boos is. Hij kan met een realistische visie wachten tot mama terugkomt.
-- Het proces wordt in de **puberteit** opnieuw doorgemaakt: de adolescent zet zich af van de ouders, maar heeft ze ook nog nodig.
-N: Objectbestendigheid is een innerlijk beeld van mama dat blijft, ook als zij weg is.
-? Een peuter van 20 maanden pendelt tussen verzet en klampen aan mama. Welke fase?
-+ Toenaderingsfase
-x Oefenfase | Dan is hij net euforisch en onderneemt hij avonturen.
-x Symbiotische fase | Dan is hij nog één met mama.
-! Hij merkt dat hij niet alles kan en zoekt weer nabijheid.
-? Een baby van 7 maanden huilt bij een vreemd gezicht. Welke angst?
-+ Achtmaandenangst
-x Scheidingsangst na de oefenfase | Dat is een andere periode.
-x Castratieangst | Dat is een term van Freud.
-! Het hoort bij de differentiatiefase.
+**Fantasie en werkelijkheid lopen door elkaar.** Droomt hij over mama, dan weet mama dat ook, want ze was erbij. Een schaduw wordt een monster. Zo kan ook een **imaginair vriendje** ontstaan.
 
-# 4 | spiegel | Fort-da, spiegelstadium en gemengde gevoelens | 4.3.2 en 4.3.3, p. 210-219
-K: Peuters verwerken ervaringen in spel, herkennen zichzelf in de spiegel en voelen tegenstrijdige dingen voor dezelfde persoon.
-**Het fort-da-spel (Freud).** Een kindje van 18 maanden gooit een klosje garen over de rand van zijn bedje en zegt "o-o-o-oh" (het klosje is "fort": weg). Dan haalt hij het terug en zegt "da" (hier). Zo verwerkt hij dat mama weggaat en terugkomt. Hij oefent op symbolische wijze controle over een situatie waarin hij machteloos is. Spel is dus ook een manier om te **verwerken**. Volgens **Lacan** is de taal hier belangrijk: de woorden "fort" en "da" betekenen dat het kind via taal het verlies van mama en haar terugkeer aanduidt. Het klosje is het symbool.
+**Vernieuwd egocentrisme**: zijn standpunt is het enige juiste. Hij kan zich niet voorstellen dat een ander iets anders denkt.
+| Denkfout | In gewone taal | Voorbeeld |
+| Animisme | Dingen leven of voelen | "Stoute tafel!" |
+| Realisme | Gedachten zijn echte dingen | "Mijn droompjes zijn nu in mijn kamer" |
+| Juxtapositie | Ik zie een verband niet | Hij zag een kindje tegen de deur lopen en vraagt waarom het huilt |
+| Fenomenistische causaliteit | Ik zie een verband dat er niet is | "Seppe was ziek want hij was zijn gele laarsjes verloren" |
+| Magisch denken | Ik beïnvloed het door te wensen of iets te doen | "Als ik poes mooi teken, komt ze terug" |
+| Artificialisme | Iemand heeft alles gemaakt | Bij de zonsondergang: "Doe dat nog eens, papa" |
+| Finalisme | Alles heeft een doel | "De zee is er om op vakantie te gaan" |
+| Fysiognomisch waarnemen | Ik zie gezichten in dingen | Een gezichtje in een wolk of auto |
 
-**Symbolisch spel (fantasiespel)** ontstaat in het tweede jaar: het kind "doet alsof". Het poppetje dat papa naar zijn werk ziet vertrekken, kan hij zelf laten vertrekken en weer laten terugkomen. Zo krijgt hij controle.
+**Ook volwassenen doen het.** Bijgeloof is magisch denken. Gezichten zien in voorwerpen heet bij ons **pareidolie**. Daarbij werkt de **gyrus fusiformis**, het hersengebied voor gezichtsherkenning.
 
-**Het spiegelstadium van Lacan.** Rond 12 à 15 maanden herkent de peuter zichzelf in de spiegel. Hij ontdekt dat hij losstaat van mama en papa, en dat hij een eigen persoon is. Zijn eigen lichaam lijkt in de spiegel een **geheel**, terwijl hij zichzelf vaak nog als losse delen ervaart. Test: een stipje rouge op de neus. Wijst het kind naar de eigen neus, dan herkent het zichzelf. Dat gebeurt meestal vanaf ongeveer 15 maanden, al is er individuele variatie. Daarna herkent hij zich ook op foto en video, en leert hij zijn naam: hij weet dat hij een kind is en bij de grote mensen hoort.
+**Preconcepten (globs)** zijn begrippen die nog niet af zijn. Vandaar de naam **preconceptueel stadium**.
+- **Overgeneraliseren**: te ruim. Ook een koe of giraf is een "paard".
+- **Overdiscrimineren**: te eng. Enkel zijn eigen vader kan "papa" heten.
+N: Juxtapositie is een verband missen. Fenomenistische causaliteit is een verband verzinnen.
+? "De maan is daar opgehangen door een meneer met een ladder." Wat is dit?
++ Artificialisme
+x Animisme | Dan zou de maan zelf leven of voelen.
+x Finalisme | Dan zou de maan ergens voor dienen.
+! Het kind denkt dat iemand de natuur gemaakt heeft.
+? Een peuter is boos als een ander kindje zijn vader "papa" noemt. Wat doet hij?
++ Overdiscrimineren
+x Overgeneraliseren | Dan gebruikt hij het woord te ruim.
+x Accommoderen | Dan zou hij zijn begrip net bijstellen.
+! Hij gebruikt "papa" te eng, enkel voor zijn eigen vader.
 
-**Nieuwe emoties.** Naast blijdschap, angst en woede ontstaan **sociale emoties** zoals trots, schaamte, verlegenheid, **sympathie** en nijd. Ook **nieuwe angsten** ontstaan: angst voor het toilet, voor de kapper, voor een poes of een vlieg. Sommige zijn restanten van evolutionaire overlevingsdrang. Een **signaalangst** wijst op een onderliggend probleem, zoals een angst die voortkomt uit een vroegere ervaring.
+# 4 | leren | Eerste noties: soorten, ruimte, tijd, getal en oorzaak | 4.2.3, p. 201-202
+K: De peuter heeft noties, nog geen echt begrip.
+| Notie | Lukt al | Lukt nog niet |
+| Categorie | Zelf sorteren: dieren apart, auto's apart. Later ook binnen een groep: wild en boerderij | |
+| Ruimte | De weg vinden bij oma, groot en klein, binnen en buiten | Centimeter, kilometer, liter |
+| Tijd | Straks en morgen, daarnet en gisteren | Uren, kloklezen, "volgende maand" |
+| Hoeveelheid | Veel is meer dan weinig, "ééntje", leeftijd tonen met de vingers | Vlot tot vijf tellen |
+| Oorzaak | Als ik op de knop duw, dan gebeurt er iets | Verbanden die minder concreet zijn |
 
-**Ambivalente gevoelens.** Een peuter kan heel boos zijn op mama of papa en toch van hen houden. Die tegenstrijdige gevoelens zijn bangmakend, maar horen erbij. Wie ze niet kan combineren en dezelfde persoon afwisselend verheerlijkt en verguist, kan later last krijgen van een **borderlinepersoonlijkheidsstoornis**.
+**Categoriseren** deden baby's al **passief**: ze kijken langer als er tussen dieren plots een hamer opduikt. De peuter doet het **actief**.
 
-**Spel en bouwen.** Het **constructiespel** (blokken) kan voor het leren stappen staan: een toren valt en wordt weer gebouwd. Bij het **kiekeboe-spel** hebben baby's en peuters plezier doordat de spanning stijgt als mama verdwijnt en daalt als ze opnieuw verschijnt. Dit is de **activeringscyclus** van Heckhausen: de spanning moet hoog genoeg zijn maar niet te hoog.
-N: Fort betekent weg, da betekent hier.
-? Een peuter gooit steeds een klosje weg en haalt het terug terwijl hij "weg" en "hier" zegt. Wat doet hij?
-+ Hij verwerkt dat mama weggaat en terugkomt
-x Hij oefent zijn grove motoriek | Het gaat om betekenis, niet om motoriek.
-x Hij herkent zichzelf in de spiegel | Dat is een ander voorbeeld.
-! Hij maakt het weggaan van mama symbolisch hanteerbaar.
-? Welk teken toont dat een kind zich in de spiegel herkent?
-+ Het wijst naar zijn eigen neus als er een stip op staat
-x Het lacht naar het spiegelbeeld | Dat doen baby's ook.
-x Het zegt "mama" | Dat is geen herkenning van zichzelf.
-! Het ziet dat de stip bij hemzelf zit.
+**Ordinaliteit** begint op het einde van de peutertijd: begrijpen dat 2 meer is dan 1 en 4 meer dan 3.
 
-# 4 | taal2 | Lacan, het knuffelbeest en de eerste woorden | 4.2.3, p. 196-207
+**Oorzaak en gevolg** fascineren hem: knopjes, afstandsbedieningen, speelgoed dat geluid maakt, krabbelen. Het gaat ook om **controle**, net zoals in de anale fase van Freud.
+N: Passief categoriseren is verschil opmerken. Actief categoriseren is zelf sorteren.
+? Een peuter zet uit zichzelf de leeuw en de tijger apart van de koe en het schaap. Wat doet hij?
++ Actief categoriseren
+x Passief categoriseren | Dat doet een baby door langer te kijken.
+x Ordinaliteit tonen | Dat gaat over de verhouding tussen getallen.
+! Hij maakt zelfs groepen binnen een groep.
+? Een kind steekt drie vingers op voor zijn leeftijd. Wat weet je dan zeker?
++ Het heeft een notie van getal, nog geen begrip
+x Het begrijpt hoe lang drie jaar duurt | Dat besef heeft het nog niet.
+x Het kan vlot tot tien tellen | Zelfs tot vijf tellen lukt vaak nog niet.
+! Een gebaar kennen is iets anders dan de betekenis vatten.
+
+# 4 | geheugen | Geheugen en kinderamnesie | 4.2.3, p. 203-204
+K: De peuter leert razendsnel, maar later weet hij van die jaren bijna niets meer.
+Zijn geheugen werkt: hij vindt de weg, leert woorden en kan **uitgesteld imiteren**. Leren gebeurt **niet-intentioneel**: het overkomt hem, zonder dat hij iets wil onthouden.
+
+**Kinderamnesie (infantiele amnesie)**: we herinneren ons nauwelijks gebeurtenissen (**episodische herinneringen**) van vóór 3 à 4 jaar. Zes mogelijke oorzaken:
+1. **Weinig taal**: hij slaat het niet-talig op, terwijl wij in taal zoeken.
+2. **Symbolen**: hij leert nog dat een gedachte aan papa papa niet is.
+3. **Weinig oefening**: hij weet nog niet hoe je efficiënt opslaat.
+4. **Weinig voorkennis**: er is weinig om nieuwe info aan op te hangen.
+5. **Hippocampus**: dat hersengebied is mogelijk nog niet rijp.
+6. **Weinig tijdsbesef of zelfbeeld**: dat heb je nodig voor een autobiografisch geheugen.
+N: Kinderamnesie gaat over gebeurtenissen. Woorden, mensen en dingen onthoudt de peuter wel.
+? Lotte (20) weet niets meer van haar tweede verjaardag. Welke verklaring past bij het boek?
++ Ze sloeg het zonder taal op
+x Ze heeft de herinnering onbewust verdrongen | Dat is een idee van Freud, het staat niet bij deze oorzaken.
+x Peuters kunnen nog niets in hun geheugen opslaan | Ze leren net heel snel.
+! Als volwassene zoek je via taal, en zo vind je het niet terug.
+? Een peuter kent na een week de namen van alle dieren in zijn boek, zonder te oefenen. Welk leren is dat?
++ Niet-intentioneel leren
+x Leren met een geheugenstrategie | Die gebruikt hij nog niet bewust.
+x Episodisch leren | Dat gaat over eigen belevenissen.
+! Het leren overkomt hem.
+
+# 4 | taal | Van eerste woord tot zinnen | 4.2.3, p. 204-205
+K: In twee jaar tijd gaat de peuter van enkele woorden naar echte zinnen.
+**Woordenschat.** Dankzij **fast mapping** koppelt hij een woord razendsnel aan een betekenis. Rond 15 maanden kent hij enkele woorden, een half jaar later ongeveer 50, op 3 jaar zo'n 900 à 1000.
+
+**Fasen volgens Schaerlaekens**
+| Leeftijd | Fase | Wat komt erbij? |
+| 1ste (en 2de) levensjaar | Prelinguaal | Klanken oefenen (fonologie) |
+| Eerste helft 2de levensjaar | **Eenwoordzin** of holofrase: "Koek!" | Betekenis (semantiek) |
+| Tweede helft 2de levensjaar | Tweewoordzin en meerwoordzin: "voetje pijn" | Begin van zinsbouw (syntaxis) |
+| 2,5 tot 5 jaar | **Differentiatiefase** | Woordvormen (morfologie): meervoud, verkleinwoord, vervoeging |
+
+De eenwoordzin en meerwoordzin horen bij de **vroeglinguale fase** (1 tot ongeveer 2,5 jaar). Driewoordzinnen komen rond 2 à 2,5 jaar: "Niet oma gaan!" Het klinkt nog als telegramstijl.
+
+**Taalinzicht.** De peuter maakt nieuwe zinnen die hij nooit gehoord heeft. Hij praat dus niet enkel na. Daarvoor is ook de **semiotische functie** nodig: een woord verwijst naar iets.
+N: Semantiek is betekenis, syntaxis is zinsbouw, morfologie is woordvorm.
+? Een kind zegt voor het eerst "hondjes" en "ik liep". Welk aspect van taal groeit?
++ Morfologie
+x Fonologie | Dat gaat over klanken.
+x Semantiek | Dat gaat over betekenis.
+! Meervoud, verkleinwoord en vervoeging zijn woordvormen.
+? Waarom bewijst "Niet oma gaan!" dat een peuter meer doet dan nabootsen?
++ Zo'n zin heeft hij nooit gehoord
+x Hij spreekt de woorden al correct uit | Uitspraak zegt niets over zelf zinnen maken.
+x Hij gebruikt al de juiste zinsbouw | De zinsbouw is nog telegramstijl.
+! Hij combineert zelf woorden, en dat vraagt taalinzicht.
+
+# 4 | taal2 | Het knuffelbeest, Lacan en taalmijlpalen | 4.2.3, p. 196-207
 K: Een troostobject helpt de peuter los van mama, en de taal groeit in vaste stappen.
 **Transitioneel object (Winnicott).** Veel kinderen hebben een knuffel of lapje (de "dekentje") dat ze overal meenemen, vooral bij het slapengaan. Dat is geen toeval. Het is een overgang (transitie) tussen mama en de buitenwereld. Het kind voelt zich getroost als mama er niet is, doordat het knuffelobject mama symboliseert. Het geeft een gevoel van veiligheid. Ook de geur van het dekentje is belangrijk. Als de ouders op reis gaan, zorgt dit object ervoor dat de peuter zich minder alleen voelt.
-
-**Begin van het preoperationeel stadium.** De peuter kan nu verkennen op mentaal niveau. Hij kan zich al voorstellingen maken van een boom, maar kan nog niet logisch redeneren of mentale bewerkingen uitvoeren. Hij verwart soms fantasie met realiteit. Zo denkt hij dat mama weet wat hij droomt. De droom is voor hem echt. Dat verklaart angsten, zoals de **pavor nocturnus**. Ook angstaanjagende dingen die ouders opmerken, zoals een peuter die iets ziet dat er niet is, horen bij de ongelimiteerde fantasie. Voorbeeld: een peuter zegt "Mama, de mevrouw daar in de hoek zwaait naar mij". Het kind ziet een schaduw en maakt er een figuur van, of een monster onder het bed.
 
 **Lacan: de betekenaar en het betekende.** Lacan maakt een onderscheid tussen de **betekenaar** (het woord of symbool) en het **betekende** (waar het naar verwijst). Het woord "bal" is de betekenaar en verwijst naar het object, de ronde bal. Voorbeeld: iemand heeft een bepaalde buurman nooit gemogen en ontwikkelt een angst voor die buurman. De angst is een symptoom dat verwijst naar het onderliggende, verdrongen trauma. Volgens Lacan helpt het niet om de angst weg te werken: zodra het ene symptoom verdwijnt, duikt er een nieuw op. Je kan een woord opzoeken in het woordenboek, maar het verwijst altijd naar andere woorden: het betekende zelf bereik je nooit helemaal.
 
@@ -308,27 +310,153 @@ x Een tweewoordzin | Hij gebruikt maar één woord.
 x Een naamvraag | Dat is "Wat is dat?".
 ! Eén woord dat een hele zin vervangt.
 
-# 4 | groei | Groei, hersenen en grove motoriek van de peuter | 4.1.1 tot 4.1.3, p. 183-188
-K: Het lichaam krijgt een nieuwe vorm, de hersenen worden efficiënter en de peuter wil alles zelf kunnen.
-**Lichaam.** De baby wordt een peuter met een andere lichaamsvorm. Het dikke buikje, de dikke armpjes en de babyvet verdwijnen. Er komen spiermassa en sterkere botten in de plaats. De peuter beweegt veel zelf, een baby werd vaak gedragen of sliep veel.
+# 4 | gevoel | Koppigheid, containment en nieuwe emoties | 4.3.1 en 4.3.2, p. 208-211
+K: De peuter botst op grenzen. Ouders laten hem even razen, maar geven niet toe.
+**Freud**: anale fase. **Erikson**: anaal-urethraal-musculaire fase. Thema's zijn spiercontrole, macht, koppigheid, trots en schaamte. "Ik ben twee en ik zeg nee."
 
-**Percentielscores.** Groeitabellen tonen waar een kind staat ten opzichte van leeftijdsgenoten. Percentiel 50 is gemiddeld. Een lage score is niet altijd een probleem: het gaat vooral om de groeilijn van het kind zelf en ook om de lengte van de ouders.
+**Temper tantrums** zijn plotse woede-uitbarstingen, die ook snel weer voorbij zijn. Krijst een peuter in de winkel om speelgoed, dan is toegeven riskant: hij leert dat een driftbui loont. Beter rustig verder winkelen, dan herpakt hij zich.
 
-**Hersenen.** Rond twee jaar is het hersenvolume al vrij groot. Er zijn twee redenen voor de groei:
-- Er komen nieuwe verbindingen tussen neuronen bij (synapsen). Verbindingen die vaak gebruikt worden, worden sterker. De overbodige verdwijnen, zodat het netwerk efficiënter wordt.
-- **Myelinisatie**: de axonen krijgen een isolerende laag. Daardoor gaat informatie sneller.
-Daarnaast neemt de hersenactiviteit toe. De hersenhelften beginnen zich te specialiseren (**lateralisatie**), maar ze blijven samenwerken. De hersenen zijn nog heel plastisch: als een deel beschadigd is, kunnen andere delen taken overnemen.
+**Erikson: autonomie tegenover schaamte**
+| | Wat doen de ouders? | Gevolg |
+| Gulden middenweg | Boos zijn mag, agressie niet. Ze bevestigen hem als hij zich herpakt | Zelfcontrole, trots, een sterker Ego |
+| Meteen toegeven of streng verbieden | Hij leert zijn gevoel niet zelf regelen | Schaamte, twijfel, een zwak Ego |
 
-**Grove motoriek.** Het lopen staat centraal. In het begin houdt de peuter zich vast aan een stoel of tafelpoot. Later gaat het zelfstandig. Stappen worden uitgeprobeerd: op een stoel klauteren, achteruit stappen, een bal wegschoppen, trappen op. Rennen en springen lukken nog niet goed. Dansen doen peuters graag en spontaan, maar het blijft schommelen op de muziek.
-Met de armen en handen komen eenvoudige handelingen: slaan, duwen, trekken, een emmertje vullen, blokken stapelen. Gooien lukt later richting. Zelfstandig kleren aantrekken komt ook: bij een jas leg je hem op de grond, het kind steekt zijn armen in de mouwen en zwiept de jas over het hoofd.
-N: Percentiel 50 is het gemiddelde. Een kind op percentiel 16 is niet ziek, het is alleen kleiner dan de meeste.
-? Wat zorgt ervoor dat informatie sneller door de hersenen van de peuter gaat?
-+ Myelinisatie van de axonen
-x Het verdwijnen van de lateralisatie | De specialisatie van de hersenhelften neemt juist toe.
-x Meer babyvet rond de hersenen | Het babyvet verdwijnt net in de peutertijd.
-! Myeline isoleert de axonen en versnelt de overdracht.
-? Wat betekent het als een peuter op percentiel 50 van lengte zit?
-+ Hij is gemiddeld lang voor zijn leeftijd
-x Hij is groter dan alle andere kinderen | Dat zou percentiel 100 zijn.
-x Hij groeit te traag | Percentiel 50 is gewoon het midden.
-! Een percentiel vergelijkt een kind met leeftijdsgenoten.
+**Containment**: ouders vangen de heftigste emoties op en geven ze "gefilterd" terug.
+
+Volgens de psychodynamische visie geeft een slechte afloop later meer kans op problemen met grenzen, gierigheid of dwangmatig gedrag.
+
+**Sociale emoties** gaan over een ander: trots, schaamte, verlegenheid, sympathie, argwaan en nijd. De peuter beseft hoe hij overkomt.
+
+**Angsten** zijn vaak buiten proportie: het toilet, de kapper, een vliegje.
+- **Primitieve angst**: een rest uit de evolutie, zoals angst voor onweer of dieren.
+- **Signaalangst**: wijst op iets wat erachter zit.
+
+**Ambivalente gevoelens** zijn normaal: mama lief en stom vinden op hetzelfde moment.
+N: Containment is niet toegeven en niet verbieden, maar het gevoel mee dragen.
+? Een peuter krijst op de grond in de winkel. Papa blijft rustig, benoemt de boosheid en geeft niet toe. Wat is dat?
++ Containment
+x Permissief opvoeden | Dan zou papa toegeven.
+x Conditionering met straf | Papa straft niet.
+! Hij vangt de emotie op en houdt de grens.
+? Een peuter wordt telkens streng gestraft als hij boos is. Wat dreigt er volgens Erikson?
++ Schaamte en twijfel
+x Schuldgevoel over eigen initiatief | Dat hoort bij de kleuter.
+x Basiswantrouwen | Dat hoort bij de baby.
+! Hij krijgt de kans niet om zijn emoties zelf te leren regelen.
+
+# 4 | zelf | Mijn en dijn, gender en spel | 4.3.3, p. 211-218
+K: De peuter ontdekt dat hij iemand is, met een eigen naam, eigen spullen en een eigen plek in het gezin.
+**Zelfbewustzijn.** Rond 12 à 15 maanden herkent hij zichzelf in de spiegel. Hij leert dat hij een kindje is en geen grote mens, dat zijn ouders de baas zijn, en dat men hem bedoelt als zijn naam valt. Een eerste **Theory of Mind** maakt beginnende empathie mogelijk.
+
+**Mein und dein-denken.** "Van mij!" Hij is territoriaal over zijn spullen, pakt ook die van anderen af, maar geeft soms spontaan iets weg. Hij experimenteert met de grens tussen mijn en jouw.
+
+**Beginnend genderbesef**
+| Begrip | Betekenis |
+| Geslacht (sekse) | Anatomische, hormonale en chromosomale verschillen |
+| Gender | Eigenschappen en verwachtingen rond man en vrouw: sociaal, cultureel, psychologisch |
+| Genderidentiteit | Hoe je je zelf voelt: man, vrouw, ertussenin of geen van beide |
+
+Het genderbesef van een peuter komt vooral van anderen: "jij bent een jongen". Jongens en meisjes spelen al wat anders, deels door de omgeving: jongens worden meer aangemoedigd om te verkennen, meisjes meer beschermd, en ouders kopen "geslachtstypisch" speelgoed.
+
+**Soorten spel**
+- **Functiespel**: bewegen of brabbelen uit **functielust**, puur voor het plezier. Het is ook **oefenspel**, want het traint vaardigheden. Net daarom is spelen evolutionair nuttig: een kat met een bolletje wol oefent het jagen. Het blijft bestaan, ook bij volwassenen die joggen.
+- **Solitair spel**: alleen, dit komt het meest voor.
+- **Toekijkend spel**: kijken is al leuk.
+- **Parallelspel**: naast elkaar met hetzelfde, en elkaar beïnvloeden.
+- **Companionship**: iemand graag hebben, maar weinig samen doen.
+- **Constructiespel**: iets bouwen.
+- **Symbolisch spel**: doen alsof. Eerst zonder verhaal, later met rollen en een klein scenario.
+
+Kiekeboe geeft spanning die weer verdwijnt. **Heckhausen** noemt dat de **activeringscyclus**.
+N: Parallelspel is naast elkaar. Echt samenspel komt pas bij de kleuter.
+? Twee peuters graven elk hun eigen put en kijken van elkaar af. Welk spel is dat?
++ Parallelspel
+x Samenspel | Er is geen gezamenlijk verhaal.
+x Toekijkend spel | Ze spelen zelf ook.
+! Ze spelen naast elkaar en beïnvloeden elkaar.
+? Een peuter rijdt eindeloos heen en weer met zijn tractor, gewoon omdat het leuk is. Wat drijft hem?
++ Functielust
+x Symboliek | Hij doet niet alsof het iets anders is.
+x Containment | Dat is emoties opvangen door de ouder.
+! Het plezier zit in de handeling zelf, en intussen oefent hij.
+
+# 4 | spiegel | Fort-da, spiegelstadium en gemengde gevoelens | 4.3.2 en 4.3.3, p. 210-219
+K: Peuters verwerken ervaringen in spel, herkennen zichzelf in de spiegel en voelen tegenstrijdige dingen voor dezelfde persoon.
+**Het fort-da-spel (Freud).** Een kindje van 18 maanden gooit een klosje garen over de rand van zijn bedje en zegt "o-o-o-oh" (het klosje is "fort": weg). Dan haalt hij het terug en zegt "da" (hier). Zo verwerkt hij dat mama weggaat en terugkomt. Hij oefent op symbolische wijze controle over een situatie waarin hij machteloos is. Spel is dus ook een manier om te **verwerken**. Volgens **Lacan** volstonden zelfs de woorden "fort" en "da": met taal wijs je aan wat er niet is. Mama en papa zijn dan het betekende, het klosje en de woorden zijn de betekenaars.
+
+**Symbolisch spel (fantasiespel)** ontstaat in het tweede jaar: het kind "doet alsof". Het poppetje dat papa naar zijn werk ziet vertrekken, kan hij zelf laten vertrekken en weer laten terugkomen. Zo krijgt hij controle.
+
+**Het spiegelstadium van Lacan.** Rond 12 à 15 maanden herkent de peuter zichzelf in de spiegel. Zijn **verbrokkelde lichaamsbeeld** wordt een geheel: hij ziet hoe alle delen samenhangen.
+- **De fout van de ouders** volgens Lacan: "Kijk, dat ben jij!" Ze wijzen naar de spiegel, niet naar het kind. Het spiegelbeeld is de **betekenaar**, de peuter zelf is het **betekende**. Het beeld verwijst naar hem, maar ís hem niet.
+- Lacan zocht hier ook de oorsprong van **schizofrenie**, omdat mensen met die stoornis vaak moeite hebben met symboliek en hun lichaam als onsamenhangend ervaren. Dat is zijn theorie.
+
+**Spiegel-en-rougetest.** Zet ongemerkt een stip op zijn neus of voorhoofd. Wijst hij naar het kindje in de spiegel, dan herkent hij zichzelf niet. Grijpt hij naar zijn eigen neus, dan wel. Dat lukt vanaf ongeveer 15 maanden, met veel individuele variatie. Rond dezelfde tijd of iets later herkent hij zich ook op foto en video.
+
+**Nieuwe emoties.** Naast blijdschap, angst en woede ontstaan **sociale emoties** zoals trots, schaamte, verlegenheid, **sympathie** en nijd. Ook **nieuwe angsten** ontstaan: angst voor het toilet, voor de kapper, voor een poes of een vlieg. Sommige zijn restanten van evolutionaire overlevingsdrang. Een **signaalangst** wijst op een onderliggend probleem, zoals een angst die voortkomt uit een vroegere ervaring.
+
+**Ambivalente gevoelens.** Een peuter kan heel boos zijn op mama of papa en toch van hen houden. Die tegenstrijdige gevoelens zijn bangmakend, maar horen erbij. Wie ze niet kan combineren en dezelfde persoon afwisselend verheerlijkt en verguist, kan later last krijgen van een **borderlinepersoonlijkheidsstoornis**.
+
+**Spel en bouwen.** Het **constructiespel** (blokken) kan voor het leren stappen staan: een toren valt en wordt weer gebouwd. Bij het **kiekeboe-spel** hebben baby's en peuters plezier doordat de spanning stijgt als mama verdwijnt en daalt als ze opnieuw verschijnt. Dit is de **activeringscyclus** van Heckhausen: de spanning moet hoog genoeg zijn maar niet te hoog.
+N: Fort betekent weg, da betekent hier.
+? Een peuter gooit steeds een klosje weg en haalt het terug terwijl hij "weg" en "hier" zegt. Wat doet hij?
++ Hij verwerkt dat mama weggaat en terugkomt
+x Hij oefent zijn grove motoriek | Het gaat om betekenis, niet om motoriek.
+x Hij herkent zichzelf in de spiegel | Dat is een ander voorbeeld.
+! Hij maakt het weggaan van mama symbolisch hanteerbaar.
+? Welk teken toont dat een kind zich in de spiegel herkent?
++ Het wijst naar zijn eigen neus als er een stip op staat
+x Het lacht naar het spiegelbeeld | Dat doen baby's ook.
+x Het zegt "mama" | Dat is geen herkenning van zichzelf.
+! Het ziet dat de stip bij hemzelf zit.
+
+# 4 | mahler | Loskomen van mama: Mahler | 4.3.3, p. 219-222
+K: Het kind groeit van één geheel met mama naar een eigen persoon, met twee voorfasen en vier echte fasen.
+**Hechting blijft tellen.** De peuter heeft veiligheid en steun nodig om te verkennen, met vallen en opstaan. Zijn sterkste band is met wie het meest sensitief-responsief is.
+
+**Margaret Mahler: separatie-individuatieproces**, tot en met het derde levensjaar. **Separatie** is loskomen van mama, **individuatie** is een eigen iemand worden.
+| Fase | Maanden | In gewone taal |
+| Autistische fase (voorfase) | Eerste weken | Enkel eigen behoeften, nog geen besef van anderen of zichzelf |
+| Symbiotische fase (voorfase) | 2-5 | Mama en ik zijn één |
+| Differentiatiefase | 5-10 | Mama is iemand anders dan ik |
+| Oefenfase | 10-16 | Ik ga op stap en kom bijtanken |
+| Toenaderingsfase | 16-25 | Ik kan veel niet, ik heb je toch nodig |
+| Consolidatiefase | 25-36 | Je bent er nog, ook als ik je niet zie |
+
+In de laatste fase ontstaat **objectbestendigheid**: het kind weet dat mama terugkomt, dat ze hem graag blijft zien en dat boosheid overgaat.
+
+Bij **Bowlby** begint in de peutertijd ook het doelgecorrigeerd partnerschap: hij verdraagt scheiding beter en houdt rekening met anderen. In de adolescentie komt het loskomen terug.
+N: Objectpermanentie (Piaget) gaat over dingen die blijven bestaan. Objectbestendigheid (Mahler) gaat over de band met mama die blijft.
+? Een kind van 13 maanden loopt weg, kijkt om, raakt mama even aan en vertrekt weer. Welke fase?
++ Oefenfase
+x Toenaderingsfase | Dan klampt het zich weer vaker vast.
+x Differentiatiefase | Dan is er vooral vreemdenangst en besef van het verschil.
+! Verkennen en bijtanken horen samen.
+? Welke fase komt na de oefenfase?
++ Toenaderingsfase
+x Consolidatiefase | Die is de laatste.
+x Symbiotische fase | Dat is een voorfase.
+! Het kind ontdekt ook wat het niet kan.
+
+# 4 | mahler2 | Mahler: alle fasen op een rij | 4.3.3, p. 219-221
+K: Het kind groeit van één zijn met mama naar een eigen zelf, in fasen.
+**Voorfasen**
+- **Autistische fase** (0 tot 2 maanden): baby slaapt veel en beleeft zichzelf niet los van de wereld.
+- **Symbiotische fase** (tot ongeveer 5 maanden): baby en moeder vormen een tweeëenheid, de moeder is een soort verlengstuk van het eigen lichaam. Het kind kan zijn behoeften niet zelf bevredigen.
+
+**Het eigenlijke separatie-individuatieproces** heeft vier deelfasen:
+1. **Differentiatiefase** (5 tot 10 maanden): de baby gaat zich afscheiden van de moeder. Hij is nieuwsgierig en tegelijk bang voor vreemden: de **achtmaandenangst**. Hij beweegt zich heen en weer tussen mama en het vreemde.
+2. **Oefenfase** (10 tot 16 maanden): door te kruipen en te lopen verkent hij de wereld. Hij is euforisch en ontdekt zijn eigen kunnen. Hij keert regelmatig naar mama terug voor "bijtanken", om dan weer vol moed op expeditie te gaan.
+3. **Toenaderingsfase** (16 tot 25 maanden): de peuter ontdekt dat hij niet alles kan. Hij voelt zich hulpeloos en gefrustreerd. Hij trekt zich weer meer naar de ouders toe. De verzorgingsfiguur is nu voor hem een eigen persoon. Via taal kan hij beter zeggen wat hij wil.
+4. **Consolidatie en objectbestendigheid** (tot ongeveer 36 maanden): individualiteit stabiliseert. Het kind heeft een stabiel innerlijk beeld van mama, ook als ze er niet is. Hij weet dat mama nog steeds van hem houdt, ook als hij boos is. Hij kan met een realistische visie wachten tot mama terugkomt.
+- Het proces wordt in de **puberteit** opnieuw doorgemaakt: de adolescent zet zich af van de ouders, maar heeft ze ook nog nodig.
+N: Objectbestendigheid is een innerlijk beeld van mama dat blijft, ook als zij weg is.
+? Een peuter van 20 maanden pendelt tussen verzet en klampen aan mama. Welke fase?
++ Toenaderingsfase
+x Oefenfase | Dan is hij net euforisch en onderneemt hij avonturen.
+x Symbiotische fase | Dan is hij nog één met mama.
+! Hij merkt dat hij niet alles kan en zoekt weer nabijheid.
+? Een baby van 7 maanden huilt bij een vreemd gezicht. Welke angst?
++ Achtmaandenangst
+x Scheidingsangst na de oefenfase | Dat is een andere periode.
+x Castratieangst | Dat is een term van Freud.
+! Het hoort bij de differentiatiefase.

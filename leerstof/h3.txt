@@ -51,8 +51,6 @@ K: Een baby heeft al zijn hersencellen, maar nog weinig verbindingen. Ervaring b
 **Stimulatie is cruciaal.** Verbindingen die niet geprikkeld worden, kunnen verdwijnen. Elke functie heeft dus een gevoelige periode.
 
 **Verkeerde stimulatie bestaat ook.** Snelle, felle programma's zoals Cocomelon overprikkelen het brein. Het gevolg is een oppervlakkige aandacht, en verveling of een soort ontwenning zonder scherm. Als rustmiddel werkt het op lange termijn averechts.
-
-Een baby door elkaar schudden kan zware hersenschade geven: het **shaken baby syndrome**.
 N: Dendrieten ontvangen, axonen versturen. Myelinisatie versnelt, pruning ruimt op.
 ? Wat gebeurt er bij pruning?
 + Weinig gebruikte verbindingen verdwijnen
@@ -369,11 +367,11 @@ x Respondent huilen | Dat is een antwoord op een onaangename prikkel.
 x Reflexmatig huilen | Huilen is volgens het boek meer dan een reflex.
 ! Hij leerde dat huilen iets oplevert.
 
-# 3 | hechting | Hechting | 3.4, p. 168-176
+# 3 | hechting | Hechting en de fasen van Bowlby | 3.4 en 3.4.1, p. 168-171
 K: Een kind hecht zich aan wie warm en juist reageert op zijn signalen.
 Hechting (**attachment**) begint meteen na de geboorte, en misschien al ervoor. Voeding, verzorging, koestering en vooral een goede responsiviteit bouwen ze op.
 
-**Sensitieve responsiviteit** is signalen zien, goed begrijpen en er gepast op reageren. **Mind-mindedness** is je kind zien als iemand met een eigen binnenwereld.
+**Sensitieve responsiviteit** is signalen zien, goed begrijpen en er gepast op reageren. Vandaag spreekt men steeds vaker van **mind-mindedness**: je ziet je kind als iemand met een eigen binnenwereld, los van je eigen gevoel of noden, en niet enkel als iemand die verzorgd moet worden.
 
 **Oxytocine**, het knuffelhormoon, komt vrij bij aanraking. Het verlaagt stress en angst, versterkt vertrouwen en regelt ook de moedermelk. Een tekort wordt gelinkt aan depressie, ook na de bevalling.
 
@@ -395,29 +393,91 @@ Een ouder die de hele tijd op zijn smartphone zit, heeft wellicht een gelijkaard
 | Feitelijke gehechtheid | 6 à 8 tot 18 à 24 | Sterke band met één of enkelen, vaak wie het meest sensitief-responsief is, niet per se wie er het meest is |
 | Doelgecorrigeerd partnerschap | vanaf 18 à 24 | Rekening houden met wat de ander wil |
 
-**Ainsworth: de vreemde situatie.** Kijk vooral naar de hereniging:
-| Type | % | Bij de hereniging |
-| Veilig | 58 | Zoekt troost en kalmeert snel |
-| Vermijdend | 23 | Negeert de ouder |
-| Afwerend | 19 | Zoekt de ouder maar duwt hem ook weg |
-| Gedesorganiseerd | minder dan 1 | Verward, tegenstrijdig, bevriest |
+**Waarom soms liever oma?** Zij heeft vaak meer ervaring en voelt beter aan wat het kind nodig heeft. Het gaat om sensitieve responsiviteit, niet om wie er het meest is.
 
-**Intergenerationele overdracht**: hoe je opgevoed bent, geef je vaak door. Dat is een kans, geen vaststaand lot.
-N: Enkel het vermijdende kind zoekt de ouder niet op. Opzoeken alleen bewijst dus nog geen veilige hechting.
-? Een kind loopt bij de hereniging naar mama, maar slaat haar en blijft ontroostbaar. Welk type?
-+ Afwerend gehecht
-x Vermijdend gehecht | Dat kind negeert mama.
-x Veilig gehecht | Dat kind kalmeert snel.
-! Tegelijk zoeken en wegduwen.
+**Doelgecorrigeerd partnerschap**: de band wordt minder fysiek en meer psychisch. Het kind begrijpt dat mama en papa uit eten gaan en weer terugkomen.
+N: Sensitieve responsiviteit gaat over noden beantwoorden. Mind-mindedness gaat over de binnenwereld van het kind zien.
 ? Een peuter wacht even met spelen omdat papa eerst wil bellen. Welke fase van Bowlby?
 + Doelgecorrigeerd partnerschap
 x Feitelijke gehechtheid | Daar draait het om nabijheid bij enkele personen.
 x Beginnende gehechtheid | Daar is er enkel voorkeur voor bekenden.
-! Hij houdt rekening met het plan van de ander.
+! Hij houdt rekening met wat de ander wil.
+? Wat gebeurt er in de tweede fase van het Still Face Experiment?
++ De baby raakt van streek
+x De baby speelt rustig alleen verder met zijn speelgoed | Hij zoekt net haar aandacht en wordt onrustig.
+x De baby merkt het verschil in haar gezicht niet op | Hij reageert er al snel op.
+! Zonder reactie van mama verliest hij snel zijn gevoel van veiligheid.
 
-# 3 | veiligheid | Hechting als leerproces | 3.4, p. 176-178
+# 3 | ainsworth | Ainsworth: soorten hechting | 3.4.2, p. 172-175
+K: Hoe een kind reageert als mama terugkomt, toont hoe het gehecht is.
+**Mary Ainsworth**, een studente van Bowlby, deed het **vreemdesituatie-experiment** met kinderen van 1 tot 2 jaar. Zeven stappen:
+1. Mama en kind in de speelkamer.
+2. Een vreemde komt erbij.
+3. Mama gaat weg, het kind blijft bij de vreemde.
+4. Mama komt terug, de vreemde gaat weg.
+5. Mama gaat weg, het kind is alleen.
+6. De vreemde komt terug.
+7. Mama komt terug, de vreemde gaat weg.
+
+Ainsworth lette vooral op de **reünie**: het moment waarop mama terugkomt.
+| Type | Hoe vaak? | Gedrag |
+| **Veilig** | 58% | Mama is een veilige haven om van daaruit te verkennen. Gaat bij de reünie meteen naar haar toe |
+| **Vermijdend** | 23% | Gaat niet meteen naar mama, vermijdt haar soms. Heeft meer last van alleen zijn dan van haar afwezigheid |
+| **Afwerend** | 19% | Ambivalent: klampt zich vast en verkent amper, maar slaat en schopt ook |
+| **Gedesorganiseerd-gedesoriënteerd** | minder dan 1% | Verwarrend: gaat naar mama maar kijkt haar niet aan, is vlak of verstijft |
+
+De cijfers komen uit recenter onderzoek. Ainsworth zelf vond 66% veilig, 20% vermijdend en 12% afwerend. Het vierde type voegde ze later toe. Het wijst op een heel problematische relatie, mogelijk door verwaarlozing, mishandeling of misbruik.
+
+**Waarom is een afwerend kind boos?** Het vertrouwt mama weinig en vindt bij haar geen veilige haven. Het tekort aan warmte uit zich in vastklampen of woede.
+
+**De omgeving speelt mee.** In gezinnen met een lage sociaal-economische status is maar de helft veilig gehecht. Heeft een ouder een chronische depressie, dan kan het kind zich moeilijk geborgen voelen. Het probleem ligt dan niet bij het kind: de ouder heeft hulp nodig.
+N: Afwerend en gedesorganiseerd zijn allebei ambivalent. Afwerend is vaak agressief, gedesorganiseerd is eerder verward of verstijfd.
+? Een kind loopt bij de reünie naar mama, maar slaat en schopt haar. Welk type?
++ Afwerend gehecht
+x Vermijdend gehecht | Dat kind gaat net niet meteen naar mama.
+x Veilig gehecht | Dat kind zoekt mama op zonder haar weg te duwen.
+! Tegelijk zoeken en wegduwen.
+? Een peuter gaat naar mama toe, kijkt haar niet aan en verstijft. Waaraan denk je?
++ Gedesorganiseerd gehecht
+x Vermijdend gehecht | Dat kind blijft eerder weg, zonder zo'n verward gedrag.
+x Veilig gehecht | Dan zoekt het kind gewoon contact.
+! Het gedrag is tegenstrijdig en verwarrend.
+
+# 3 | overdracht | Wat ouders doorgeven en shakenbabysyndroom | 3.4.2, p. 175-176
+K: Opvoeding wordt vaak doorgegeven, maar dat is een kans en geen vast lot.
+**Intergenerationele overdracht** (**Van IJzendoorn**): een generatie beïnvloedt, bewust of onbewust, hoe de volgende opvoedt. Dat gebeurt in ongeveer driekwart van de gezinnen. Bij een goede opvoeding is dat positief.
+
+**Cycle of abuse**: ook misbruik, mishandeling en verwaarlozing kunnen doorgegeven worden. Mogelijke redenen:
+- Het kind ziet het als de norm: zo gaat opvoeden nu eenmaal.
+- Een traumatische jeugd geeft frustratie en woede, die doorwerken in het eigen ouderschap.
+
+**Geen wetmatigheid, in twee richtingen:**
+- Wie als kind mishandeld werd, wordt niet zeker een mishandelende ouder.
+- Wie zijn kind mishandelt, was niet zeker zelf slachtoffer.
+
+**Ook hechting wordt doorgegeven.** Wie zelf weinig affectie kreeg, heeft vaak moeite om een veilige band op te bouwen. De cirkel doorbreken is moeilijk. Vooral **kortdurende interventies** hebben enig effect.
+
+**Shakenbabysyndroom** (Shaken Impact Syndrome): een volwassene schudt een baby hard door elkaar, vaak uit woede of machteloosheid omdat het huilen niet stopt.
+- **Waarom zo gevaarlijk?** Het hoofd is zwaar en de nekspieren zijn zwak. De hersenen botsen tegen de schedel en er ontstaan bloedingen. Vaak is het dodelijk.
+- **Wie?** Meestal kinderen jonger dan 1 jaar.
+- **Risico's bij de volwassene**: stress, geldzorgen, relatieproblemen, middelenmisbruik, geweld in het gezin.
+N: Overdracht verhoogt de kans. Het bepaalt niet wat iemand wordt.
+? "Hij werd als kind geslagen, dus hij zal zijn kinderen ook slaan." Wat klopt er niet?
++ Er is geen een-op-eenrelatie
+x Mishandeling heeft geen invloed op later ouderschap | Die invloed is er wel, maar is niet bepalend.
+x Enkel een goede opvoeding wordt doorgegeven | Ook problemen kunnen doorgegeven worden.
+! De cycle of abuse is geen absolute wetmatigheid.
+? Waarom is schudden zo gevaarlijk voor een baby?
++ Zijn nek kan het zware hoofd niet steunen
+x Zijn schedel is bij de geboorte al volledig hard | Dat is niet de uitleg die het boek geeft.
+x Zijn hersenen hebben nog te weinig hersencellen | Hij heeft er net meer dan genoeg.
+! De hersenen slaan tegen de schedel en kunnen bloeden.
+
+# 3 | veiligheid | Hechting als leerproces | 3.4.3, p. 176-178
 K: Een kind leert door ervaring of zijn ouder veiligheid voorspelt.
-Dit is de leertheorie over gehechtheid van **Guy Bosmans**. Het **gehechtheidssysteem** is aangeboren: elk kind zoekt veiligheid bij verzorgers. Hoeveel vertrouwen het heeft, hangt af van zijn ervaringen. Dat heet **veiligheidsleren** (safety conditioning).
+De **leertheorie over gehechtheid** van de Belg **Guy Bosmans** vindt "veilige hechting" een vaag begrip. Hij kijkt liever naar hoe zeker een kind is dat er zorg beschikbaar is.
+
+Het **gehechtheidssysteem** is aangeboren: elk kind zoekt veiligheid bij verzorgers. Hoeveel vertrouwen het heeft, hangt af van zijn ervaringen. Dat heet **veiligheidsleren** (safety conditioning).
 
 **Klassieke conditionering: mama voorspelt veiligheid**
 | Stap | Voorbeeld |
@@ -435,7 +495,7 @@ Dit is de leertheorie over gehechtheid van **Guy Bosmans**. Het **gehechtheidssy
 
 **Als het misloopt.** Krijgt een kind geen steun of wordt het afgewezen, dan groeit de stress en niet het vertrouwen. Het leert dat troost zoeken geen zin heeft of bestraft wordt, en doet het steeds minder.
 
-**Later in de adolescentie.** Een jongere die het moeilijk heeft, durft er thuis misschien niet over te praten. Therapie zoekt dan niet wat er mis is met het kind, maar hoe ouders en kind elkaar zijn kwijtgeraakt en elkaar kunnen terugvinden. Dat is het idee achter **ABFT**, een gezinstherapie op basis van gehechtheid.
+**Later in de adolescentie.** Een jongere die het moeilijk heeft, durft er thuis misschien niet over te praten. Therapie zoekt dan niet wat er mis is met het kind, maar hoe ouders en kind elkaar zijn kwijtgeraakt en elkaar kunnen terugvinden. Dat is het idee achter **ABFT** (Attachment Based Family Therapy), die breuken tussen ouders en jongere herstelt.
 N: Toestandsvertrouwen hoort bij één moment. Trekvertrouwen is een stabiele eigenschap.
 ? Een baby kalmeert al als hij mama ziet, nog voor ze iets doet. Wat is mama hier geworden?
 + Een voorwaardelijke prikkel
