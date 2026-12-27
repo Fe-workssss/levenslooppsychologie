@@ -259,3 +259,28 @@ x Lichaamsbeeld als uiterlijk | Het gaat om geautomatiseerd gedrag.
 x Omdat het kind te zwaar is | Dat is geen reden.
 x Omdat het kind nog niet kan fietsen | Het kan wel fietsen.
 ! Het kan veel, maar overschat zich soms.
+
+# 6 | vrienden2 | Vrienden, populariteit, pesten en games | 6.3.3, p. 290-293
+K: Het schoolkind kiest vrienden bewuster. Wie sociaal vaardig is, wordt populair. Pesten en gewelddadige games vragen aandacht.
+**Gezin.** Het schoolkind is minder afhankelijk van de ouders, maar nog niet zo losgemaakt als de adolescent. Het brengt meer tijd door met leeftijdsgenoten maar heeft nog veel nood aan de ouders. Nieuwe gezinsvormen (nieuw samengesteld gezin, stief- of halfbroers en -zussen) vragen aanpassing. Een onveilige gezinssituatie, mishandeling of misbruik schaadt de ontwikkeling.
+
+**Vrienden.** In de kleutertijd waren vrienden vooral toevallig: wie naast je zat of dezelfde activiteiten deed. Het schoolkind kiest vrienden op eigenschappen zoals persoonlijkheid en vertrouwen. Het vriendenclubje beslist wie erbij hoort (soms met een eigen kamp of boomhut). Vanaf ongeveer 11 jaar wordt psychische nabijheid belangrijk: openheid, loyaliteit en exclusiviteit.
+
+**Populariteit.** Kinderen die **sociaal vaardig** zijn, zijn populair. Ze beschikken over **sociale probleemoplossing**, empathie en volgen goede sociale normen. Ze lossen conflicten op een manier op waar iedereen zich goed bij voelt. Soms krijgen kinderen met negatief gedrag, zoals stoer doen of risicovol gedrag, ook een bepaalde status.
+
+**Pesten en cyberpesten.** Pesten begint in de lagere school. Kinderen die niet aan bepaalde normen voldoen (kleur, afkomst, sociale status, sociale vaardigheden) worden gepest. Het slachtoffer voelt zich hulpeloos: **aangeleerde hulpeloosheid**, een psychologische toestand waarin het kind denkt dat niets helpt. Het kind kan zich schuldig, gefrustreerd of zwak voelen. Cyberpesten is erger: chatgroepen en apps maken het mogelijk om pestgedrag publiek te verspreiden, 24 uur per dag, zelfs anoniem. Het kan zeer ernstige gevolgen hebben. Pesters beseffen vaak niet hoeveel schade ze aanrichten.
+
+**Spel en geweten.** Spel krijgt meer **regels** (**regelspel**): puzzels, samenwerken, competitie, behendigheid. Het schoolkind kan morele regels toepassen en rekening houden met intenties: de **autonome moraal**. De normen worden minder klakkeloos van ouders overgenomen.
+
+**Games.** Gewelddadige games, zoals first person shooters, kunnen bezorgdheid wekken. Er is geen duidelijk bewijs dat gamen op zichzelf leidt tot geweld. Maar kinderen die al agressief zijn, kunnen zich erin laten meeslepen. Games kunnen ook een uitlaatklep zijn. Ouders moeten het onderscheid tussen spel en realiteit blijven bespreken.
+N: Aangeleerde hulpeloosheid: het gevoel dat niets helpt, ontstaat door herhaalde negatieve ervaringen.
+? Een gepest kind denkt dat niets uithaalt en doet geen poging meer. Welk begrip?
++ Aangeleerde hulpeloosheid
+x Reactievorming | Dat is een afweermechanisme van Freud.
+x Parallelspel | Dat is een spelvorm.
+! Door herhaalde ervaringen verwacht het kind geen verandering meer.
+? Wat kenmerkt populaire schoolkinderen volgens het boek?
++ Sociale vaardigheden en empathie
+x Stoer gedrag | Dat geeft soms status, maar is geen kenmerk van populariteit.
+x Mooie kleren | Dat staat er niet.
+! Ze lossen conflicten goed op en voelen aan wat een ander nodig heeft.
