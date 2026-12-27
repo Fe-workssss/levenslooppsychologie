@@ -215,3 +215,30 @@ x Hij verwart fantasie en realiteit | Hij weet wel dat het spel is.
 x Zodat het kind de datum leert | Dat is geen doel.
 x Zodat het kind niet gaat fantaseren | Het is net bedoeld voor fantasie.
 ! Het veilige kader maakt het verhaal minder bedreigend.
+
+# 5 | gender2 | Waarom jongens en meisjes anders spelen | 5.3.3, p. 252-254
+K: Het geslachtsbesef ontstaat vroeg. Jongens en meisjes gaan daarna ook echt anders spelen, door meerdere oorzaken samen.
+**Geslachtsidentiteit.** Een kind weet meestal lang voor de kleutertijd of het een jongen of een meisje is. In de kleutertijd begrijpt het ook dat dit niet verandert: een kleuter denkt eerst dat een meisje een papa kan worden als ze groot is, en dat jongens een piemel hebben en meisjes niet. Freud legt de nadruk op de identificatie met de ouder van hetzelfde geslacht (castratieangst bij de jongen, penisnijd bij het meisje). Dat verloopt in de oedipale fase.
+
+**Geslachtsdifferentiatie.** Vanaf 2 jaar kiezen meisjes vaker met meisjes te spelen. Jongens kiezen pas rond 3 jaar voorkeur voor jongens. Dat zie je in veel culturen. Het gedrag wordt gevormd door:
+- **Biologie**: de prenatale hormonen (testosteron) hebben invloed op de voorkeur voor spel. Jongens spelen vaker competitief en actief, meisjes vaker rustig en samenwerkend.
+- **Rolmodellen op tv**: reclame en tekenfilms tonen stereotypen. Zo zie je 'Hot Wheels' en 'Action Man' voor jongens, en 'My Little Pony' en 'Dora' voor meisjes.
+- **Ouders**: ouders stimuleren (vaak ongemerkt) rollen: papa speelt vaker met de zoon voetbal, mama kijkt vaker naar de pop van de dochter. Een jongen die met een pop in een roze verpakking speelt, kan een reactie krijgen als "dat is voor meisjes".
+- **Vrienden**: gedrag dat niet past bij het geslacht wordt in de groep bestraft. Spelen met speelgoed van het andere geslacht wordt "gestraft", spelen met het eigen geslacht "bekrachtigd".
+- Dit kan een **gecentreerdheid in het denken** worden: de kleuter ziet de uiterlijke kenmerken (zoals een baard) als bepalend voor of iemand een man is. Een Schotse doedelzakspeler met een rok is dan "een vrouw".
+- Er is ook een trend naar meer ruimdenkende opvoeding.
+
+**Emoties en mind-mindedness.** Kleuters hebben nog agressieve uitbarstingen maar beter onder controle dan peuters. De omgeving (ouders) speelt een rol bij **emotionele zelfregulatie**: **mind-mindedness** is hoe goed ouders de gevoelens en gedachten van hun kind kunnen aanvoelen en benoemen. Dat helpt het kind zijn eigen emoties te begrijpen.
+
+**Zelfconcept en zelfwaardegevoel.** Een kleuter beschrijft zichzelf concreet, aan de hand van wat hij heeft of kan, zoals "ik kan voetballen" of "ik heb veel poppen". De uiterlijke kenmerken zijn belangrijk. Het zelfwaardegevoel is nog hoog en vaak overdreven positief (zelfoverschatting). Kleuters willen niet graag hun speelgoed delen.
+N: Zelfconcept is het geheel van kenmerken en vaardigheden waarmee een kind zichzelf beschrijft.
+? Welke bron van geslachtsverschillen in spel is biologisch?
++ Prenatale hormonen
+x Rolmodellen op tv | Dat is een omgevingsfactor.
+x Ouders | Dat is een omgevingsfactor.
+! De prenatale hormoonhuishouding bepaalt mee de voorkeur.
+? Een kleuter zegt: "Ik ben goed in voetballen en ik heb veel autootjes." Wat toont dat?
++ Een concreet zelfconcept
+x Een abstract zelfconcept | Dat komt pas later.
+x Een postconventionele moraal | Dat is een andere theorie.
+! Kleuters beschrijven zichzelf aan de hand van wat ze kunnen en hebben.

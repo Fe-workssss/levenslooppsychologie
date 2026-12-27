@@ -230,3 +230,32 @@ x De hersenstam | Die regelt basisfuncties.
 x Het slaapt te weinig | Dat is niet de kern.
 x De hersenen zijn nog te klein | Ze zijn al grotendeels volgroeid.
 ! Stress en onveiligheid schaden de hersenontwikkeling.
+
+# 6 | lichaam2 | Risico's, tandwissel en lichaamsbeeld | 6.1.1 en 6.1.3, p. 261-263
+K: Het schoolkind kan veel, maar overschat zichzelf soms. Het krijgt een steeds beter beeld van het eigen lichaam.
+**Motorisch kunnen en risico.** Het schoolkind kan fietsen, skaten, balanceren, springen, klimmen, zwemmen en gooien. Maar het schat soms risico's slecht in. Daarom zijn beschermende maatregelen zoals een **helm** belangrijk bij het fietsen, ook voor volwassenen. Ook met de step of skateboard moeten kinderen zichtbaar zijn in het verkeer. Het kind krijgt meer vrijheid (afspreken met vriendjes, alleen naar school) en moet zelf leren de tijd in het oog te houden.
+
+**Lichaamsverhoudingen.** Lengte en gewicht komen beter in balans. Het kind is vrij slank en groeit gelijkmatig. Het heeft veel energie en kan lang actief zijn.
+
+**Beweging en gezondheid.** Kinderen kunnen veel energie kwijt in spelen en sport. Kinderen hebben van nature veel oxidatie-enzymen, die door beweging worden aangemaakt: hoe meer ze bewegen, hoe meer energie ze krijgen. Toch loopt een groeiend aantal kinderen **obesitas** op (een body mass index boven de 30 bij volwassenen). Het risico ontstaat vaak al vroeger, in de eerste levensperiode. Ongezonde voeding, roken bij de zwangere moeder en weinig beweging spelen een rol. Borstvoeding, gezonde voeding en voldoende beweging helpen. Obese kinderen zijn vaker overgewicht als volwassene, wat een vicieuze cirkel kan worden.
+
+**Chronische aandoeningen** (zoals astma, mucoviscidose, diabetes of een beperking) beperken soms de sport en het spel. Dat kan sociale contacten verminderen.
+
+**Tandwissel.** Melktanden vallen uit en worden door definitieve tanden vervangen, ongeveer van 6 tot 12 jaar. De mondverzorging is belangrijk, want de melktanden bewaren de plaats voor het volwassen gebit.
+
+**Lichaamsschema, lichaamsbeeld en lichaamsidee** (Jaap Kugel):
+- **Lichaamsschema**: het geautomatiseerde gedrag dat je lichaam bestuurt. Je weet zonder erbij na te denken waar je armen en benen zijn, bijvoorbeeld bij lopen, schoppen of ademen.
+- **Lichaamsbeeld**: wat je weet over je lichaam, hoe je lichaam in de ruimte staat en hoe je lichaamsdelen zich tot elkaar verhouden. Je weet waar je hand zit zonder te kijken.
+- **Lichaamsidee**: het idee dat je hebt over je lichaam, hoe je het ziet. Dit is de kennis over hoe je eruitziet en waar je motorisch toe in staat bent: groot, klein, dun, sterk, handig.
+In de schoolperiode ontstaan deze drie. Ze worden vooral belangrijk in de adolescentie en hebben invloed op zelfvertrouwen.
+N: Lichaamsschema gaat automatisch. Lichaamsidee is het beeld dat je van jezelf hebt.
+? Je loopt de trap op zonder naar je voeten te kijken. Welk begrip?
++ Lichaamsschema
+x Lichaamsidee | Dat gaat over het beeld dat je van je lichaam hebt.
+x Lichaamsbeeld als uiterlijk | Het gaat om geautomatiseerd gedrag.
+! Het lichaamsschema stuurt automatisch de bewegingen.
+? Waarom is een helm belangrijk bij het kind dat fietst?
++ Het kind schat risico's nog niet altijd goed in
+x Omdat het kind te zwaar is | Dat is geen reden.
+x Omdat het kind nog niet kan fietsen | Het kan wel fietsen.
+! Het kan veel, maar overschat zich soms.
