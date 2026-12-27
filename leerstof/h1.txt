@@ -252,3 +252,39 @@ x Historische determinant | Dat treft een hele generatie in een bepaalde tijd.
 x Biologisch, cultureel, economisch | Cultuur en economie zijn geen onderdeel van dit model.
 x Psychisch, motorisch, cognitief | Dat zijn ontwikkelingsdomeinen, geen terreinen van het model.
 ! Die drie beïnvloeden elkaar voortdurend.
+
+# 1 | fasen | De levensfasen op een rij en de proef van Terman | 1.2.6, 1.2.7 en 1.3.1, p. 36-43
+K: Het boek verdeelt het leven in negen fasen. De grenzen zijn vaag, schuiven op en hangen af van onze maatschappij.
+**De fasen**
+| Fase | Leeftijd |
+| Prenataal | Van conceptie tot geboorte |
+| Baby | 0 tot 1,5 jaar |
+| Peuter | 1,5 tot 3 jaar |
+| Kleuter | 3 tot 6 jaar |
+| Schoolkind | 6 tot 11 à 12 jaar |
+| Adolescent | 11 à 12 tot 22 jaar (vroege, midden en late adolescentie) |
+| Volwassene | 22 tot 65 jaar (jongvolwassen, middenvolwassen, late volwassenheid) |
+| Senior | Vanaf 65 jaar: vroege ouderdom (derde leeftijd) tot 80, hoge ouderdom (vierde leeftijd) daarna |
+
+**Vier opmerkingen over die fasen**
+- De grenzen zijn vaag. Meisjes komen vroeger in de puberteit dan jongens. Wanneer je volwassen bent, hangt van de context af.
+- De grenzen schuiven op: door betere gezondheidszorg beginnen jongeren later aan werk en gezin en blijven ouderen langer actief.
+- Het onderscheid peuter en kleuter is typisch Nederlands en Belgisch. In het Engels is er één woord (**toddler**).
+- De fasen volgen vooral het westerse schoolsysteem, zoals de overgang naar het lager en secundair onderwijs.
+
+**Een discontinue kijk.** Ontwikkeling gebeurt in werkelijkheid geleidelijk, maar we beschrijven ze in fasen omdat dat overzichtelijk is. Tempo en volgorde verschillen per kind. Je kunt ook niet zeggen dat "het vijfjarige kind" alles kan: een kind kan cognitief op één niveau en motorisch op een ander niveau zitten.
+
+**Plasticiteit.** Als een hersenhelft beschadigd raakt, kan bij een jong kind de andere helft de taak soms overnemen. Hoe jonger het kind, hoe groter die kans.
+
+**Longitudinaal onderzoek: de Termites.** Lewis Terman volgde vanaf 1921 meer dan 1500 hoogbegaafde kinderen levenslang. Voordeel: je ziet echte veranderingen binnen personen. Nadelen: het duurt zo lang dat de onderzoeker het niet zelf kan afwerken, de vragen van toen zijn later minder actueel, en mensen haken af.
+N: De fasen zijn een hulpmiddel van de maatschappij, geen natuurwet.
+? Waarom is "peuter" en "kleuter" apart een Nederlandstalig onderscheid?
++ Het Engels kent maar één woord, toddler
+x Peuters en kleuters verschillen niet echt | Er zijn wel duidelijke verschillen.
+x Dat onderscheid komt van Freud | Het volgt onze cultuur en school, niet Freud.
+! De fasen volgen mee ons taal- en schoolsysteem.
+? Waarom schuiven de grenzen tussen levensfasen op?
++ Door betere gezondheidszorg en leefomstandigheden
+x Door het weer | Dat heeft er niets mee te maken.
+x Door nieuwe tests | Dat is een onderzoeksprobleem, geen reden.
+! Mensen blijven langer gezond en actief, en beginnen later aan werk en gezin.
