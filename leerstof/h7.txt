@@ -1,209 +1,399 @@
-# 7 | fase | Wat is adolescentie? | Inleiding H7, p. 295-300
-K: Een overgang van ongeveer 11 tot 22 jaar, waarin je geen kind meer bent en nog geen volwassene.
+# 7 | fase | Wat is adolescentie? | Inleiding H7, p. 297-299
+K: Een overgang van ongeveer 11 à 12 tot 22 jaar, waarin je geen kind meer bent en nog geen volwassene.
+In korte tijd verandert er veel: groeispurt, seksuele rijping, eerste verliefdheden, een hoger denkniveau en de zoektocht naar een identiteit. De eerste jaren zijn het woeligst.
 | Deelfase | Leeftijd |
 | Puberteit (vroege adolescentie) | 11 à 12 tot 14 à 15 jaar |
 | Middenadolescentie | 14 à 15 tot 18 jaar |
 | Late adolescentie | 18 tot 22 jaar |
 
-Meisjes zijn meestal één à twee jaar vroeger. Het begin schuift naar voren, het einde naar achteren: jongeren studeren langer, wonen langer thuis en krijgen later kinderen.
+Meisjes beginnen ongeveer twee jaar vroeger aan de puberteit en ronden ze ook vroeger af.
 
-**Een westers en jong idee.** Pas na de Tweede Wereldoorlog kregen jongeren tijd om te studeren. In andere culturen maken **overgangsriten** je in enkele dagen volwassen. Sommige zijn gevaarlijk of traumatisch, zoals vrouwenbesnijdenis. Ook bij ons zijn er mildere varianten: plechtige communie, lentefeest, bar mitswa en bat mitswa.
+**De periode wordt langer.** Ze begint vroeger en eindigt later: jongeren studeren langer, wonen langer thuis en stichten later een gezin. Ook de hersenen zijn op 22 jaar nog niet volgroeid.
 
-**Status** (**Ausubel**):
-- **Afgeleide status**: die krijg je van je ouders.
-- **Primaire status**: die verdien je zelf.
-- **Interimstatus**: de adolescent zit ertussenin.
+**Overgangsriten.** In sommige culturen word je in enkele dagen of weken volwassen.
+- Bij de Sateré-Mawé (Brazilië) dragen jongeren een handschoen vol kogelmieren zonder emotie te tonen.
+- Sommige riten zijn gevaarlijk en traumatisch. **Vrouwenbesnijdenis** is een genitale verminking met kans op infecties, bloedingen, chronische pijn en problemen bij een latere bevalling.
+- Bij ons zijn ze milder: vormsel (plechtige communie), lentefeest, bat mitswa (meisje, 12 jaar) en bar mitswa (jongen, 13 jaar).
 
+**Een westers en jong idee.** Het begrip ontstond pas na de Tweede Wereldoorlog, toen meer jongeren tijd kregen om te studeren. Voordien was dat vooral voor de gegoede klasse.
+
+**Status volgens David Ausubel**
+| Status | Wie? | Hoe krijg je ze? |
+| Afgeleide status | Kind | Via de ouders |
+| **Interimstatus** | Adolescent | Deels via de ouders, deels door eigen keuzes |
+| Primaire status | Volwassene | Door eigen werk en inspanning |
 N: Puberteit is enkel het eerste stuk van de adolescentie.
 ? Een jongere van 16 heeft een studentenjob, maar leunt nog op zijn ouders. Welke status heeft hij?
 + Interimstatus
-x Primaire status | Dan staat hij volledig op eigen benen.
+x Primaire status | Dan stippelt hij zijn leven volledig zelf uit.
 x Afgeleide status | Die hoort bij het kind.
 ! Hij zit tussen de twee in.
 ? Wat klopt over het begrip adolescentie?
 + Het is vooral westers en vrij jong
-x Het bestaat in elke cultuur | Sommige culturen kennen enkel overgangsriten.
-x Het stopt altijd op 18 jaar | Het loopt tot ongeveer 22 jaar.
+x Het bestaat in elke cultuur en in elke tijd | Sommige culturen kennen enkel korte overgangsriten.
+x Het is een ander woord voor de puberteit | De puberteit is enkel de eerste deelfase.
 ! Het begrip ontstond na de Tweede Wereldoorlog.
 
-# 7 | lichaam | Groeispurt en seksuele rijping | 7.1.1, 7.1.2 en 7.1.4, p. 300-309
-K: De hypofyse zet alles in gang: eerst de lengte in, dan de breedte.
-De **hypofyse** zorgt voor groeihormoon en zet de geslachtsklieren aan: testikels maken meer testosteron, eierstokken meer oestrogeen en progesteron.
+# 7 | lichaam | Groeispurt en seksuele rijping | 7.1.1 en 7.1.2, p. 300-303
+K: De hypofyse zet alles in gang: eerst groei je in de lengte, dan in de breedte.
+De **hypofyse**, een klier midden in de hersenen, wordt actiever. Ze maakt groeihormoon en stuurt andere klieren aan, zoals de **geslachtsklieren**: testikels maken testosteron, eierstokken maken oestrogeen en progesteron.
 
 **Groeispurt**
-1. **Strekkingsfase**: in de lengte groeien, vooral handen, voeten, armen en benen. Pubers zien er dan slungelachtig uit.
-2. **Vullingsfase**: breder worden. Meisjes aan de heupen, jongens aan de schouders.
+1. **Strekkingsfase**: handen, voeten, armen en benen worden langer. Pubers zien er even slungelachtig uit.
+2. **Vullingsfase**: het lichaam wordt breder.
 
-Meisjes beginnen ongeveer twee jaar vroeger. Daardoor zijn ze op het einde van de lagere school vaak even groter.
-
-**Rijping**
 | | Meisjes | Jongens |
-| Start | Borsten en beharing, 9 à 14 jaar | Testikels en beharing, rond 11 à 12 jaar |
-| Mijlpaal | **Menarche**: eerste menstruatie, 10 à 15 jaar | **Spermarche**: eerste zaadlozing |
+| Piek van de groei | Rond 11 à 12 jaar | Rond 13 à 14 jaar |
+| Vullingsfase | Heupen, vooral vetweefsel | Schouders, vooral spierweefsel |
+| Rijping begint met | Groei van de borsten, rond 9 à 14 jaar | Groei van testikels en balzak, ten vroegste rond 11 à 12 jaar |
+| Mijlpaal | **Menarche**: eerste menstruatie, tussen 10 en 15 jaar | **Spermarche** (semenarche): eerste zaadlozing |
 
-**Primaire** geslachtskenmerken dienen voor de voortplanting: penis, teelballen, eierstokken, baarmoeder. **Secundaire** niet: borsten, beharing, bredere schouders of heupen.
+Doordat meisjes eerder beginnen, zijn ze rond 11 jaar vaak even groter dan jongens.
 
-**Twee trends over eeuwen heen**
-- **Acceleratieverschijnsel**: de puberteit begint vroeger. De menarche ging van gemiddeld 17 naar 13 jaar.
-- **Seculaire groeiverschuiving**: elke generatie wordt groter.
+**Geslachtskenmerken**
+- **Primaire** zijn nodig voor de voortplanting: eierstokken, baarmoeder, penis, teelballen, zaadleider.
+- **Secundaire** niet: borsten, schaam- en okselhaar, bredere schouders of heupen.
 
-De oorzaken zijn dezelfde: betere voeding, zorg, hygiëne en voorlichting.
-N: Acceleratie is vroeger. Seculaire groei is groter.
+**Grote verschillen.** Wanneer iemand rijpt, hangt samen met regio, welvaart, voeding, gezondheidszorg, psychisch welbevinden en lichaamsbouw.
+
+**Beleving.** De jongere ervaart voor het eerst seksuele gevoelens en ontdekt vaak zijn seksuele voorkeur.
+N: Secundair betekent niet minder belangrijk, wel: niet nodig voor de voortplanting.
 ? Een jongen is op korte tijd lang en slungelig geworden. In welke fase zit hij?
 + Strekkingsfase
 x Vullingsfase | Dan wordt hij breder en gespierder.
 x Latentiefase | Dat is een fase van Freud.
-! Eerst groeien armen en benen in de lengte.
+! Eerst groeien handen, voeten, armen en benen in de lengte.
+? Waarom is een bredere schouderpartij een secundair geslachtskenmerk?
++ Ze is niet nodig voor de voortplanting
+x Ze verschijnt pas na de primaire kenmerken | Het gaat niet over de volgorde.
+x Ze komt enkel voor bij een deel van de jongens | Het gaat over de functie, niet over hoe vaak het voorkomt.
+! Primaire kenmerken dienen rechtstreeks voor de voortplanting.
+
+# 7 | uiterlijk | Onzeker over je lijf | 7.1.3, p. 303-306
+K: Een nieuw lichaam geeft soms superkracht, maar vaak ook twijfel.
+**Positief**: meer kracht, uithouding en zelfvertrouwen, verliefdheid.
+
+**Moeilijk**: overspoelende gevoelens, plots begeerd worden en er niet klaar voor zijn, schaamte over menstruatie, borsten, beharing, puistjes of een beugel. Vergelijken met anderen maakt het erger.
+
+**Vroeg rijp** is voor jongens vaker een voordeel (bewondering). Meisjes voelen zich er vaker ongemakkelijk bij. Er zijn wel veel individuele verschillen.
+
+**Media en influencers geven een vertekend beeld.** Ze zijn een selecte groep, tonen enkel hun beste foto's, worden gestyled en gebruiken filters.
+| Begrip | Betekenis |
+| **Aanbiedingseffect** | Wat je vaker ziet, beoordeel je positiever. Je bent je spiegelbeeld gewoon, dus op foto vind je jezelf minder mooi |
+| **Snapchat dysmorphia** | Eruit willen zien als je gefilterde selfie, soms via plastische chirurgie |
+| **Dermorexia** | Overdreven fixatie op huidverzorging, die de huid net kan aantasten |
+| **Bodyshaming** | Iemand vernederen om zijn lichaam |
+
+**Online grensoverschrijding**
+| Begrip | Betekenis |
+| Ongewenste **sexting** | Ongevraagd naaktfoto's krijgen, vaak dickpics. Geeft walging, schaamte of angst, en is in bepaalde gevallen strafbaar |
+| **Grooming** | Een jongere online lokken om hem tot seksuele handelingen te brengen, vaak door een volwassene |
+| **Sextortion** | Afpersen met beelden: betalen of ze worden openbaar |
+| Loverboy | Iemand verliefd maken om haar of hem uit te buiten |
+
+De impact op een slachtoffer kan enorm zijn. Neem zulke signalen altijd ernstig. Praten kan bij Awel (102) of de Zelfmoordlijn (1813).
+N: Grooming is lokken. Sextortion is chanteren. Een loverboy gebruikt verliefdheid.
+? Een meisje vindt dat ze op foto's lelijker is dan in de spiegel. Wat verklaart dat?
++ Het aanbiedingseffect
+x Snapchat dysmorphia | Dan wil ze lijken op een gefilterde versie van zichzelf.
+x Het imaginair publiek | Dan denkt ze dat iedereen naar haar kijkt.
+! Ze is haar spiegelbeeld het meest gewoon.
+? Iemand dreigt een naaktfoto te delen als een jongen niet betaalt. Wat is dit?
++ Sextortion
+x Grooming | Dat is een jongere online lokken met een seksueel doel.
+x Bodyshaming | Dat is iemand vernederen om zijn lichaam.
+! Hij wordt afgeperst met beeldmateriaal.
+
+# 7 | eetstoornis | Eetstoornissen | 7.1.3, p. 307-308
+K: Eetstoornissen zijn ernstig, en er is zelden één oorzaak.
+| | Anorexia nervosa | Boulimia nervosa |
+| Kern | Drang om zo mager mogelijk te zijn, angst om bij te komen | Vreetbuien, met daarna compenseren om het gewicht te controleren |
+| Lichaamsbeeld | Verstoord: ziet zichzelf als te dik, ook bij ondergewicht | Sterke drang om slank te blijven |
+| Hoe vaak bij vrouwen? | 0,5 à 1% | 1 à 3% |
+
+Anorexia komt veel minder voor bij mannen en begint meestal tussen 14 en 20 jaar.
+
+**Gevolgen.** Uitputting, uitdroging, orgaanschade, een verstoorde hormoonbalans, een menstruatie die uitblijft, groeivertraging of onvruchtbaarheid. Beide kunnen levensbedreigend zijn.
+
+**Oorzaken: een combinatie**
+- onrealistisch schoonheidsideaal, of een vriend of familielid met een eetstoornis
+- laag zelfbeeld en perfectionisme
+- gevoeligheid voor angst, stress of depressie
+- soms angst om volwassen of begeerlijk te worden
+
+**Wie zich herkent in dit stuk**, of zich zorgen maakt om iemand, kan het best met de huisarts praten. Vlaanderen heeft ook een eigen organisatie, Eetexpert, met betrouwbare informatie.
+N: Bij boulimie staan vreetbuien centraal. Bij anorexie het verstoorde lichaamsbeeld en de drang om mager te zijn.
+? "Ze heeft een eetstoornis gekregen door modellen op Instagram." Wat zou het boek daarop zeggen?
++ Meestal spelen meerdere factoren samen
+x Het schoonheidsideaal heeft er niets mee te maken | Het kan wel een van de factoren zijn.
+x Een eetstoornis komt altijd door de opvoeding thuis | Ook dat is te eenzijdig.
+! Zelden is er één hoofdschuldige.
+? Wat onderscheidt boulimie van anorexie?
++ De vreetbuien
+x De drang om slank te zijn | Die komt bij beide voor.
+x Het risico voor de gezondheid | Beide kunnen levensbedreigend zijn.
+! Bij boulimie wisselen vreetbuien af met compenseren.
+
+# 7 | acceleratie | Vroeger rijp en steeds groter | 7.1.4, p. 308-309
+K: De puberteit begint vroeger dan eeuwen geleden, en elke generatie wordt gemiddeld groter.
+| | Acceleratieverschijnsel | Seculaire groeiverschuiving |
+| Wat? | De puberteit begint vroeger | Elke generatie wordt gemiddeld groter |
+| Voorbeeld | Menarche: rond 1800 op 17 jaar, een kleine eeuw geleden al op 13 jaar | Lage deuren en korte bedden in oude huizen |
+| Vandaag | De leeftijd lijkt gestabiliseerd | Vooral zichtbaar in westerse of rijkere landen |
+
+"Seculair" komt van het woord voor eeuw, zoals het Franse siècle.
+
+**Oorzaken van beide**
+1. **Voeding**: meer en gevarieerder.
+2. **Gezondheidszorg**: vaccins, antibiotica en betere zorg, al van voor de geboorte. Het lichaam steekt minder energie in ziek zijn en meer in groeien.
+3. **Levensomstandigheden**: zuiver water, sanitair, geen kinderarbeid.
+
+Ook voorlichting en het doorbreken van taboes helpen jongeren in hun ontwikkeling.
+N: Acceleratie is vroeger. Seculaire groei is groter.
 ? Soldaten van 100 jaar geleden pasten in veel kleinere uniformen. Hoe heet dat?
 + Seculaire groeiverschuiving
 x Acceleratieverschijnsel | Dat gaat over vroeger beginnen.
 x Cohort-sequentieel effect | Dat is een onderzoeksmethode.
 ! Elke generatie wordt gemiddeld groter.
+? Hoe kan een betere gezondheidszorg kinderen groter maken?
++ Er blijft meer energie over om te groeien
+x De hypofyse maakt door vaccins meer groeihormoon | Dat verband legt het boek niet.
+x De strekkingsfase duurt door antibiotica langer | Ook dat staat er niet.
+! Het lichaam moet minder vechten tegen ziektes.
 
-# 7 | uiterlijk | Onzeker over je lijf | 7.1.3, p. 303-308
-K: Een nieuw lichaam geeft soms superkracht, maar vaak ook twijfel.
-**Positief**: meer kracht, meer zelfvertrouwen, verliefdheid.
-
-**Moeilijk**: schaamte, zich vreemd voelen in het eigen lijf, vergelijken, te vroeg of te laat rijpen. Voor jongens is vroeg rijpen vaak een voordeel, voor meisjes is het vaker ongemakkelijk.
-
-**Sociale media** tonen enkel de beste, bewerkte beelden.
-- **Aanbiedingseffect**: wat je vaak ziet, vind je mooier. Je bent je spiegelbeeld gewoon, dus je foto valt tegen.
-- **Snapchat dysmorphia**: eruit willen zien als je gefilterde selfie.
-- **Dermorexia**: overdreven bezig zijn met huidverzorging.
-- **Bodyshaming**: iemand uitlachen om zijn lichaam.
-
-**Online gevaren**
-| Begrip | Wat? |
-| Ongewilde sexting | Ongevraagde naaktbeelden krijgen, vaak dickpics |
-| Grooming | Vertrouwen winnen om iemand seksueel te misbruiken |
-| Sextortion | Afpersen met naaktbeelden |
-| Loverboy | Iemand verliefd maken om haar of hem uit te buiten |
-
-**Eetstoornissen** zijn ernstig en kunnen levensbedreigend zijn.
-- **Anorexie**: angst om dik te worden en een verstoord lichaamsbeeld (0,5 à 1%).
-- **Boulimie**: vreetbuien met daarna compenseren (1 à 3%).
-
-Er is nooit één oorzaak. Een laag zelfbeeld, perfectionisme, angst, depressie en de omgeving werken samen.
-N: Grooming is lokken. Sextortion is chanteren. Een loverboy gebruikt verliefdheid.
-? Een meisje vindt dat ze op foto's lelijker is dan in de spiegel. Wat verklaart dat?
-+ Het aanbiedingseffect
-x Snapchat dysmorphia | Dan wil ze lijken op een filter.
-x Het imaginair publiek | Dan denkt ze dat iedereen naar haar kijkt.
-! Ze is haar spiegelbeeld het meest gewoon.
-? Iemand dreigt een naaktfoto te delen als een jongen niet betaalt. Wat is dit?
-+ Sextortion
-x Grooming | Dat is vertrouwen winnen met een seksueel doel.
-x Bodyshaming | Dat is iemand uitlachen om zijn lichaam.
-! Hij wordt afgeperst met beeldmateriaal.
-
-# 7 | brein | Puberbrein en slaap | 7.1.5 en 7.1.6, p. 309-313
+# 7 | brein | Het puberbrein | 7.1.5, p. 309-311 en 313-314
 K: Het gevoel staat op volle kracht, terwijl de rem nog in opbouw is.
-**Prefrontale cortex**: plannen, beslissen en impulsen remmen. Die is pas klaar rond 24 à 25 jaar, soms pas op 32. Er moet nog **grijze stof** weg.
+**Prefrontale cortex**: het gebied voor de executieve functies, zoals plannen, oordelen en impulsen remmen. Het rijpt als laatste.
+- Er moet nog **grijze stof** verdwijnen: enkel wat nuttig is, blijft over.
+- Dat is pas klaar rond 24 à 25 jaar, volgens recent onderzoek uit Cambridge zelfs rond 32 jaar.
+- Het verklaart deels impulsief gedrag, verkeersongevallen bij jonge bestuurders, en waarom 18 jaar vroeg is om een studie of beroep te kiezen.
+- Bij intelligentere jongeren rijpt de frontale cortex later: ze gebruiken langer een grotere hoeveelheid grijze stof.
 
-**Phineas Gage** (1848) toont wat dit deel doet. Een staaf doorboorde zijn schedel. Hij kon nog praten, lopen en onthouden, maar zijn persoonlijkheid was veranderd.
+**Phineas Gage** (1848) toont wat dit deel doet. Een staaf doorboorde zijn schedel. Hij kon nog praten en lopen, maar zijn persoonlijkheid was veranderd.
 
-**Amygdala**: het gevoelscentrum is erg actief. Daarom komt een blik of een afwijzing zo hard binnen.
+**Amygdala**: een kern voor emoties, nu extra actief. Bij meisjes vooral in de puberteit, bij jongens de hele adolescentie. De jongere reageert dus sterk op stress, afwijzing en gezichtsuitdrukkingen. Dat verklaart mee waarom vrienden hem zo makkelijk beïnvloeden.
 
-**Synaptic pruning** maakt het denken sneller, maar iets helemaal nieuws leren wordt na de adolescentie moeilijker.
-
-**Slaap.** Een adolescent heeft 8 à 10 uur nodig, maar maakt pas later op de avond **melatonine** aan. Piekeren maakt het erger. Te weinig slaap geeft slechtere punten, meer ongevallen en heviger stemmingen.
+**Synaptic pruning heeft drie gevolgen**
+1. Iets helemaal nieuws leren, zoals een taal, wordt moeilijker.
+2. De hersenen worden minder plastisch.
+3. Het denken wordt sneller, efficiënter en foutlozer.
 N: Amygdala is gas geven. Prefrontale cortex is remmen.
-? Waarom raakt een puber 's avonds moeilijk in slaap?
-+ Melatonine komt later
-x Er is te weinig groeihormoon | Dat is er net meer.
-x De amygdala valt stil | Die is net erg actief.
-! Zijn biologische klok schuift op.
-? Wat veranderde er vooral bij Phineas Gage?
-+ Zijn persoonlijkheid
-x Zijn geheugen | Dat bleef goed.
-x Zijn spraak | Hij kon nog praten.
-! De voorkant van de hersenen stuurt gedrag en emotie.
+? Een jongen van 15 ontploft omdat hij denkt dat een klasgenoot hem uitlacht. Welk hersendeel is hier extra actief?
++ De amygdala
+x De prefrontale cortex | Die zou net moeten afremmen, maar is nog niet rijp.
+x Het gebied van Broca | Dat zorgt voor de productie van taal.
+! Ze maakt hem gevoelig voor blikken en reacties van anderen.
+? Wat is een voordeel van synaptic pruning in de adolescentie?
++ Het denken verloopt sneller
+x Een nieuwe taal leren gaat vlotter | Dat wordt net moeilijker.
+x De hersenen herstellen makkelijker van schade | Ze worden net minder plastisch.
+! De verbindingen die blijven, werken beter.
 
-# 7 | denken | Abstract denken | 7.2, p. 313-321
-K: De adolescent kan redeneren over wat er niet is, maar wel zou kunnen zijn.
-**Formeel-operationeel**: logisch denken met abstracte dingen. Niet iedereen bereikt dit. Opleiding helpt, en op je eigen terrein lukt het beter.
+# 7 | slaap | Slaap | 7.1.6, p. 311-312
+K: Pubers hebben veel slaap nodig, maar krijgen die zelden.
+**Hoeveel?** Tot 18 jaar 8 à 10 uur per nacht. Meer dan de helft haalt de 8 uur niet.
+
+**Waarom lukt het niet?**
+- **Melatonine**, het slaaphormoon: het slaapsysteem komt traag op gang, dus de puber valt pas later in slaap. Eveline Crone vergelijkt het met een voortdurende jetlag.
+- **Piekeren** of overthinking: over vrienden, uiterlijk, verliefdheid en wereldproblemen, vooral 's nachts.
+- Groeien en rijpen vragen net extra recuperatie.
+
+**Gevolgen.** Vooral de **remslaap** wordt verstoord, en die is nodig om emoties te regelen en psychisch te herstellen. Dat geeft:
+- heviger stemmingswisselingen, soms een depressie
+- zwakkere studieresultaten
+- meer kans op ongevallen
+
+Daarom pleiten wetenschappers en kinderartsen om de school later te laten beginnen.
+N: Een puber die laat inslaapt is niet lui: zijn slaapsysteem komt later op gang.
+? Een school laat de lessen een uur later beginnen. Welk argument uit het boek past daarbij?
++ Pubers vallen van nature later in slaap
+x Pubers hebben minder slaap nodig dan volwassenen | Ze hebben net veel slaap nodig, 8 à 10 uur.
+x Pubers leren 's avonds beter dan overdag | Dat zegt het boek niet.
+! Hun slaapsysteem komt traag op gang.
+? Waarom zorgt slaaptekort voor heviger emoties?
++ De remslaap wordt verstoord
+x De prefrontale cortex groeit dan te snel | Dat verband legt het boek niet.
+x De groeispurt stopt dan te vroeg | Ook dat staat er niet.
+! In de remslaap worden emoties gereguleerd.
+
+# 7 | denken | Formeel-operationeel denken | 7.2.1 en 7.2.2, p. 313-319
+K: De adolescent kan logisch redeneren over wat er niet is, maar wel zou kunnen zijn.
+**Piaget**: in dit stadium "krijgt het denken vleugels". Een schoolkind redeneert enkel over wat het zich kan voorstellen. De adolescent werkt ook met abstract materiaal. De vorm van de redenering wordt even belangrijk als het antwoord.
+
+**Kritiek.** Niet iedereen bereikt dit stadium. Hoger onderwijs vergroot de kans, en op het eigen vakgebied lukt het makkelijker (**contextafhankelijk**).
 | Denkvorm | In gewone taal | Voorbeeld |
-| Experimenteel | Eén ding tegelijk veranderen | De slingerproef |
-| Abstract | Begrippen en beeldspraak | Vrijheid, x in de wiskunde |
-| Hypothetisch-deductief | Van een idee naar een test | Als dit klopt, dan moet... |
-| Propositioneel | Uitspraken logisch koppelen | Alle mensen sterven, Socrates is een mens, dus... |
-| Combinatorisch | Tussenstappen onthouden en combineren | De toren van Hanoi |
+| **Experimenteel** | Eén element tegelijk veranderen | Slingerproef: lengte, gewicht of duwkracht. Of stap voor stap zoeken waarom je gsm niet oplaadt |
+| **Abstracte begrippen en metaforen** | Begrijpen wat je niet kan zien | Vrijheid, spreekwoorden, vergelijkingen met x en y |
+| **Hypothetisch-deductief** | Van een hypothese naar een toets, en bijsturen | "Misschien voetbalt hij niet graag" |
+| **Propositioneel** | Uitspraken logisch koppelen | Alle mensen zijn sterfelijk, Socrates is een mens, dus Socrates is sterfelijk |
+| **Combinatorisch** | Tussenresultaten onthouden en combineren | De Toren van Hanoi |
 
-Een schoolkind denkt nog **empirisch-inductief**: het ziet één Engels jongetje goed voetballen en besluit dat alle Engelse kinderen dat kunnen.
+**Schoolkind: empirisch-inductief.** Het trekt uit één geval een algemene regel. Engels voetbal is sterk, dus dit Engelse jongetje zal wel goed voetballen.
 
-**Gevolgen**
-- Meer en beter denken: minder fouten, sneller het belangrijke zien.
-- **Metacognitie**: nadenken over je eigen denken.
-- **Contingentiebeginsel**: het had ook anders kunnen zijn. Zekerheden vallen weg.
-- Veel discussiëren, ook met leerkrachten. Het is een intellectuele speeltuin.
-- Dubbele houding: zich afzetten tegen ouders en hen toch nadoen.
+**Fouten vinden.** De adolescent ziet ook waarom een redenering niet klopt. "Socrates is sterfelijk, honden zijn sterfelijk, dus Socrates is een hond" is fout: hetzelfde kenmerk hebben betekent niet hetzelfde zijn.
 
+**Combineren** dient ook om informatie samen te leggen, een mening te vormen of een debat te voeren.
 N: Inductief gaat van voorbeeld naar regel. Deductief gaat van regel naar voorbeeld.
-? "Als mijn ouders elkaar nooit ontmoet hadden, was ik er niet." Welk begrip past hier?
-+ Contingentiebeginsel
-x Metacognitie | Dat is nadenken over je denken.
-x Persoonlijke legende | Dat is je uniek en onkwetsbaar voelen.
-! Hij beseft dat alles ook anders kon zijn.
 ? Een meisje test een plantje eerst met meer licht en daarna, apart, met meer water. Welk denken?
 + Experimenteel denken
-x Propositioneel denken | Dat gaat over uitspraken aan elkaar koppelen.
+x Propositioneel denken | Dat gaat over uitspraken logisch koppelen.
 x Empirisch-inductief denken | Dat is uit één voorbeeld een regel maken.
 ! Ze verandert telkens één element.
+? "Als x groter is dan y en y groter dan z, dan is x de grootste." Welk denken is dit?
++ Propositioneel denken
+x Combinatorisch denken | Daar onthoud en combineer je tussenresultaten van meerdere stappen.
+x Experimenteel denken | Daar verander je iets en kijk je naar het effect.
+! Hij redeneert met uitspraken, zonder concreet voorbeeld.
 
-# 7 | identiteit | Wie ben ik? | 7.3.1, p. 322-326
+# 7 | gevolgen | Gevolgen van het nieuwe denken | 7.2.3, p. 319-321
+K: Beter denken maakt kritisch, en dat merken ook ouders en leerkrachten.
+**Intellectuele vooruitgang**
+- Sneller het belangrijke van het onbelangrijke scheiden, meer info in het werkgeheugen, meer kennis.
+- Absurde humor en surrealisme begrijpen, zoals Magritte of Dalí.
+- **Metacognitie**: nadenken over je eigen denken. Je weet wat je moeilijk vindt en hoeveel tijd je nodig hebt om iets te leren.
+
+**Kritische houding**
+- **Contingentiebeginsel**: "het had ook anders kunnen zijn". Als je ouders elkaar nooit ontmoet hadden, was jij er niet. Zekerheden vallen weg.
+- **Discussies met ouders** over uitgaan, kledij of zakgeld. De houding is **ambivalent**: hij zet zich af, maar heeft hen nodig en doet hen ongemerkt na.
+- **Discussies met leerkrachten**: een intellectuele speeltuin, waarin hij soms op zijn bek gaat maar bijleert.
+- **Maatschappelijke thema's**: klimaat, racisme, armoede. Vaak idealistisch, zonder te zien hoe haalbaar het is of zelf luxe te willen opgeven.
+N: Metacognitie is denken over je denken. Contingentie is beseffen dat alles anders had kunnen lopen.
+? "Als mijn ouders in een andere stad woonden, had ik een heel ander leven." Welk begrip past hier?
++ Contingentiebeginsel
+x Metacognitie | Dat is nadenken over je eigen denken.
+x Persoonlijke legende | Dat is je uniek en onkwetsbaar voelen.
+! Hij beseft dat alles ook anders kon zijn.
+? Een leerlinge weet dat ze voor Frans twee avonden nodig heeft en begint op tijd. Wat gebruikt ze?
++ Metacognitie
+x Combinatorisch denken | Dat is tussenresultaten combineren.
+x Hypothetisch-deductief denken | Dat is een hypothese opstellen en toetsen.
+! Ze kan haar eigen leren goed inschatten.
+
+# 7 | identiteit | Freud, Erikson en wie ben ik? | 7.3.1, p. 322-325
 K: Volgens Erikson zoek je in deze fase een identiteit, en experimenteren hoort daarbij.
-**Freud**: genitale fase. De driften richten zich nu op een passende ander, buiten het gezin.
+**Freud: genitale fase.** Hormonen wakkeren oude conflicten uit de vroegere fasen weer aan. De jongere heeft twee opdrachten:
+1. zijn seksuele impulsen genitaal richten
+2. ze richten op een "adequate" ander, buiten het gezin. Dat noemt Freud een altruïstisch streven, want het is niet meer op zichzelf gericht
 
-**Erikson**: identiteit tegenover identiteitsverwarring. Wat verwarring is normaal. Drie vragen moeten samenvallen:
+Volgens Freud vallen we vaak op iemand die op een ouder lijkt, of net het omgekeerde is.
+
+**Erikson: identiteit tegenover identiteitsverwarring.** Wat verwarring is normaal. Een crisis goed doormaken geeft een sterker Ego. Blijft het conflict onopgelost, dan kan iemand levenslang op zoek blijven.
 | Identiteit | Vraag |
-| Subjectieve | Wie ben ik? |
-| Optatieve | Wie wil ik zijn? |
-| Toegekende | Hoe zien anderen mij? |
+| **Subjectieve** | Wie ben ik? |
+| **Optatieve** | Wie wil ik zijn? |
+| **Toegekende** | Hoe zien anderen mij? |
 
-Een sterke identiteit heeft **continuïteit** (ik blijf dezelfde in elke situatie) en **erkenning** (belangrijke anderen aanvaarden mij zo).
+Idealiter is het antwoord op de drie hetzelfde. Vaak botsen ze, wat spanning geeft. Voorbeeld uit het boek: een jongen die op jongens valt, zelf hetero wil zijn en door iedereen als hetero gezien wordt.
 
-**Psychosociaal moratorium**: een wachtruimte én een laboratorium. Je mag bijna alles proberen en moet nog bijna niets beslissen.
+**Een sterke Ego-identiteit heeft twee kenmerken**
+- **Continuïteit**: je voelt je dezelfde persoon in verschillende situaties.
+- **Erkenning**: belangrijke anderen (**significant others**) bevestigen en aanvaarden je zoals je bent.
+N: Optatief komt van wensen: wie je wil zijn. Toegekend is wat anderen je toekennen.
+? "Ik ben op jongens verliefd, maar iedereen denkt dat ik op meisjes val." Welke twee identiteiten botsen?
++ Subjectieve en toegekende
+x Subjectieve en optatieve | Dan botst het met wie hij wil zijn.
+x Optatieve en toegekende | Zijn wens komt hier niet aan bod.
+! Wie hij is, klopt niet met hoe anderen hem zien.
+? Een meisje voelt zich op school, thuis en in de scouts telkens dezelfde persoon. Welk kenmerk van Erikson is dat?
++ Continuïteit
+x Erkenning | Dan gaat het om bevestiging door anderen.
+x Moratorium | Dat is de wachtperiode om te experimenteren.
+! Het is een gevoel van innerlijke consistentie.
 
-**Als het misloopt** (Erikson en **Marcia**):
+# 7 | moratorium | Moratorium en vier identiteitsproblemen | 7.3.1, p. 325-326
+K: De adolescent mag bijna alles proberen en moet nog bijna niets beslissen. Soms loopt dat zoeken mis.
+**Psychosociaal moratorium** (Erikson): een wachtperiode waarin je nog niet hoeft te kiezen wie je wordt. Het is ook een **laboratorium**: je test stijlen, vrienden, relaties en identiteiten uit. Niet elke jongere doet dat even sterk.
+
+**Vier problemen (Erikson en James Marcia)**
 | Probleem | In gewone taal | Voorbeeld |
-| Identity foreclosure | Te vroeg moeten stoppen met zoeken | Tienerzwangerschap |
-| Synthetic identity | Leven zoals anderen verwachten | Het familiebedrijf overnemen |
-| Negative identity | Kiezen om ertegenin te gaan | Stoppen met school uit verzet |
-| Identity confusion | Blijven zoeken | De eeuwige student |
+| **Identity foreclosure** | Moeten stoppen met zoeken door omstandigheden | Tienerzwangerschap, of voor het gezin zorgen als een ouder wegvalt |
+| **Synthetic identity** | Worden wat de omgeving verwacht | Het familiebedrijf overnemen, zich helemaal aanpassen aan een lief |
+| **Negative identity** | Net kiezen wat níet verwacht wordt, uit verzet | Stoppen met studeren, delinquent gedrag |
+| **Identity confusion** | Veel te lang blijven zoeken | De eeuwige student, jobhoppen, van relatie naar relatie |
 
+Bij de eerste drie stopt het zoeken te vroeg. Bij de vierde stopt het niet.
 N: Foreclosure komt door omstandigheden. Synthetic komt door verwachtingen. Negative komt door verzet.
 ? Sam studeert rechten omdat iedereen in de familie dat doet, en vraagt zich nooit af of hij dat wil. Welk probleem?
 + Synthetic identity
 x Identity foreclosure | Dan dwingen omstandigheden hem te stoppen met zoeken.
 x Negative identity | Dan zou hij net het omgekeerde kiezen.
 ! Hij neemt een identiteit over die van hem verwacht wordt.
-? "Ik ben op jongens verliefd, maar iedereen denkt dat ik op meisjes val." Welke twee identiteiten botsen?
-+ Subjectieve en toegekende
-x Subjectieve en optatieve | Dan botst het met wie hij wil zijn.
-x Optatieve en toegekende | Zijn wens komt hier niet aan bod.
-! Wie hij is, klopt niet met hoe anderen hem zien.
+? Een meisje van 17 verliest haar mama en zorgt voortaan voor haar broers. Studeren zit er niet meer in. Welk probleem dreigt?
++ Identity foreclosure
+x Identity confusion | Dan blijft ze net te lang zoeken.
+x Synthetic identity | Dan past ze zich aan verwachtingen aan, niet aan omstandigheden.
+! Haar zoektocht stopt door iets van buitenaf.
 
-# 7 | zelfbeeld | Zelfbeeld, egocentrisme en gender | 7.3.2, p. 327-333
+# 7 | zelfbeeld | Zelfbeeld en egocentrisme | 7.3.2, p. 327-328
 K: De adolescent kent zichzelf beter, maar denkt dat niemand hem begrijpt.
-**Zelfbeeld.** Genuanceerder dan bij een schoolkind: zelfzeker bij vrienden, verlegen in de klas. Hij gebruikt abstracte woorden zoals "kritisch". Hij kent ook zijn zwakke kanten, en dat maakt onzeker. Meisjes voelen vaker druk rond uiterlijk, jongens vaker rond status en geld.
+| | Schoolkind | Adolescent |
+| Gebaseerd op | Wat anderen zeggen: "de juf vindt me flink" | Eigen oordeel |
+| Beschrijving | Eigenschappen | Per situatie verschillend: zelfzeker bij vrienden, onzeker in de klas |
+| Woorden | Concreet | Abstract: "maatschappijkritisch" |
 
-**Metafysisch egocentrisme**: mijn manier van denken is de juiste, en niemand begrijpt mij. Twee gevolgen:
-- **Imaginair publiek**: iedereen kijkt naar mij en oordeelt.
-- **Persoonlijke legende**: ik ben speciaal, mij overkomt niets. Dat leidt tot risico's in het verkeer of bij gokken.
+**Wie is mijn echte ik?** Hij merkt dat hij zich niet overal hetzelfde gedraagt en dat dat verwart. Pas later beseft hij dat het allemaal bij één persoonlijkheid hoort.
 
-**Gender en aantrekking**
-| Begrip | Betekenis |
-| Sekse | Je lichaam en chromosomen |
-| Gender | Wat men mannelijk of vrouwelijk noemt |
-| Genderidentiteit | Hoe je jezelf ziet |
-| Genderexpressie | Hoe je het toont |
-| Cisgender | Identiteit past bij je sekse |
-| Transgender | Identiteit past niet bij je sekse |
-| Non-binair | Niet (enkel) man of vrouw |
+**Onzekerheid.** Hij kent ook zijn zwakke kanten. Meisjes zijn gemiddeld onzekerder, vooral in het begin. Jongens lijken onverschilliger, maar zoeken ook status, bijvoorbeeld met fitness, geld of een auto.
 
-De **Genderbread Person** van **Killermann** zet dat allemaal uit elkaar. Hij splitst ook aantrekking op:
-- **Seksuele aantrekking** (vaak seksuele oriëntering genoemd): naar wie je seksueel verlangt. Dat kan naar mannen, vrouwen, allebei of niemand zijn.
-- **Romantische aantrekking**: op wie je verliefd wordt. Dat hoeft niet samen te gaan met seksueel verlangen.
+**Metafysisch (intellectueel) egocentrisme** (Piaget): mijn visie is de enige juiste, en niemand voelt zich zoals ik. Hij beseft niet dat veel leeftijdsgenoten hetzelfde denken. Kleine dingen kunnen hem woedend maken.
+| Gevolg | Betekenis | Voorbeeld |
+| **Imaginair publiek** | Iedereen kijkt naar mij en oordeelt | "Iedereen heeft mijn puist gezien" |
+| **Persoonlijke legende** | Ik ben uniek en mij overkomt niets | Dromen van roem, maar ook roekeloos rijden of onveilige seks |
+N: Bij het imaginair publiek voel je je bekeken. Bij de persoonlijke legende voel je je bijzonder of onkwetsbaar.
+? Een jongen durft niet naar school door een puist: "Iedereen gaat staren." Wat is dit?
++ Imaginair publiek
+x Persoonlijke legende | Dan voelt hij zich onkwetsbaar of uitzonderlijk.
+x Aanbiedingseffect | Dat gaat over wat je vaak ziet mooier vinden.
+! Hij overschat hoeveel anderen naar hem kijken.
+? "Een ongeval? Dat overkomt slechte chauffeurs, niet mij." Wat hoor je hier?
++ Persoonlijke legende
+x Imaginair publiek | Dan denkt hij dat anderen hem in het oog houden.
+x Contingentiebeginsel | Dan beseft hij net dat alles anders kan lopen.
+! Hij voelt zich onkwetsbaar.
+
+# 7 | gokken | Gokken | 7.3.2, p. 328-330
+K: De persoonlijke legende doet jongeren hun winstkansen overschatten, en dopamine houdt hen aan het spelen.
+**Waarom gokken jongeren?** Ze horen verhalen over tieners die rijk werden en denken zelf een uniek talent te hebben. Vooral sportweddenschappen en online poker trekken aan.
+
+**Dopamine** geeft een geluksgevoel en beloont gedrag. Het komt vrij bij winst, maar ook al bij dromen over winst en bij de spanning vooraf. Zelfs een kraslot van 5 euro dat 1,25 euro opbrengt, voelt even als winst.
+
+**Twee denkfouten**
+| Denkfout | Redenering | Waarom fout? |
+| **Sunk cost fallacy** | "Ik heb al zoveel ingezet, nu stoppen is zonde" | Wat weg is, krijg je niet terug door verder te spelen |
+| **Gokkersval** | "Ik verlies al zo lang, nu moet ik wel winnen" | Elke toss blijft 50/50, wat er ook aan voorafging |
+
+Ook veel volwassenen maken deze fouten.
+
+**In Vlaanderen** is gokken onder 18 jaar verboden. Toch spelen heel wat jongeren voor geld, vooral krasbiljetten en trekkingsspelen. Goksites controleren de leeftijd vaak slecht.
+N: Sunk cost gaat over wat je al kwijt bent. De gokkersval gaat over de kans bij de volgende beurt.
+? "Er is tien keer munt gegooid, dus nu moet het wel kruis zijn." Welke denkfout is dit?
++ De gokkersval
+x De sunk cost fallacy | Dan speel je verder omdat je al veel inzette.
+x Het aanbiedingseffect | Dat gaat over iets positiever vinden doordat je het vaak ziet.
+! De kans blijft bij elke worp gelijk.
+? Waarom kan gokken al prettig zijn vóór je iets wint?
++ Dromen over winst maakt al dopamine vrij
+x De kans op winst is dan statistisch het grootst | De kans verandert niet door de spanning.
+x De amygdala schakelt dan de angst volledig uit | Dat zegt het boek niet.
+! De spanning vooraf hoort bij het belonende effect.
+
+# 7 | gender | Seksuele voorkeur en gender | 7.3.2, p. 330-333
+K: Je lichaam, hoe je je voelt, hoe je je toont en op wie je valt, zijn vier verschillende dingen.
+De **Genderbread Person** van **Sam Killermann**, een peperkoeken figuurtje dat ook in Vlaamse scholen gebruikt wordt, zet de begrippen uit elkaar.
+| Begrip | Betekenis | Plaats op de figuur |
+| **Sekse** (geslacht) | Anatomie en chromosomen | Kruis |
+| **Genderidentiteit** | Hoe je jezelf voelt | Hoofd |
+| **Genderexpressie** | Hoe je het toont, zoals kledij en gedrag | Buitenkant |
+| **Aantrekking** | Op wie je valt | Hart |
+
+**Gender** is wat men met mannelijk of vrouwelijk verbindt. Dat past meestal bij het geslacht, maar niet altijd.
+- **Cisgender**: je genderidentiteit past bij je geboortesekse.
+- **Transgender**: ze past er niet bij.
+- **Non-binair**: je voelt je niet (enkel) man of vrouw.
+
+**Twee soorten aantrekking**
+- **Seksuele**: naar wie je seksueel verlangt. Dat kan naar mannen, vrouwen, allebei of niemand zijn.
+- **Romantische**: op wie je verliefd wordt. Dat hoeft niet samen te gaan met seksueel verlangen.
 
 **Transseksualiteit** is soms een gevolg van transgender zijn: iemand gaat in **transitie**, vaak met een operatie en/of hormonen.
 
@@ -211,16 +401,16 @@ De **Genderbread Person** van **Killermann** zet dat allemaal uit elkaar. Hij sp
 
 **Waarom registreren meer jongeren zich als trans?** Critici zien een hype. Het boek noemt andere verklaringen: minder taboe en stigma, sociaal-politieke vooruitgang en betere, makkelijker toegankelijke medische zorg.
 N: Genderidentiteit is wie je bent. Seksuele voorkeur is op wie je valt. Het ene zegt niets over het andere.
-? Een jongen durft niet naar school door een puist: "Iedereen gaat staren." Wat is dit?
-+ Imaginair publiek
-x Persoonlijke legende | Dan voelt hij zich onkwetsbaar of uitzonderlijk.
-x Aanbiedingseffect | Dat gaat over wat je vaak ziet mooier vinden.
-! Hij overschat hoeveel anderen naar hem kijken.
 ? Iemand draagt graag kleding die als mannelijk gezien wordt. Waarover gaat dat?
 + Genderexpressie
-x Genderidentiteit | Dat is hoe je jezelf ziet, niet hoe je je kleedt.
+x Genderidentiteit | Dat is hoe je jezelf voelt, niet hoe je je kleedt.
 x Sekse | Dat gaat over het lichaam.
 ! Het is wat je naar buiten toont.
+? "Ze is trans, dus ze valt op vrouwen." Wat klopt er niet?
++ Identiteit zegt niets over aantrekking
+x Trans personen voelen geen seksuele aantrekking | Dat is niet juist en volgt er niet uit.
+x Trans zijn gaat enkel over hoe je je kleedt | Dat is genderexpressie, niet identiteit.
+! Het zijn aparte dimensies in de Genderbread Person.
 
 # 7 | sociaal | Van ouders naar vrienden | 7.3.3, p. 333-336
 K: Je maakt je los van je ouders en je leeftijdsgenoten wegen zwaarder, maar een echte generatiekloof is er zelden.
