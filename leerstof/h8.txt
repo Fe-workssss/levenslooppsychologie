@@ -323,3 +323,27 @@ x Het hertesteffect | Dat is beter scoren omdat je dezelfde test al kent.
 x Vloeiende intelligentie | Die begint al vroeg te dalen.
 x Executieve functies | Die nemen als eerste af.
 ! Kennis en ervaring blijven lang stijgen of stabiel.
+
+# 8 | zintuigen2 | Zintuigen in de volwassenheid in detail | 8.1.1, p. 345-349
+K: In de jongvolwassenheid piekt je waarneming. Daarna slijten ogen, oren, smaak en geur langzaam.
+**Waarom de volwassenheid niet "saai" is.** Veel handboeken stoppen bij de adolescentie. Maar de volwassenheid duurt zo'n 40 à 45 jaar en er verandert enorm veel: lichamelijk, cognitief, sociaal en emotioneel. De start (rond 22 jaar) is arbitrair. Hersenrijping loopt tot 25 jaar of volgens recente studies tot ongeveer 32 jaar. Sociaal-cultureel gezien zijn veel jongeren nog niet "volwassen": ze studeren nog, wonen nog thuis of hebben geen vaste partner. Ook het einde schuift op: 65-plussers zijn vaak nog fit en actief, daarom noemen we hen niet automatisch "oud".
+
+**Zicht.** Rond 40 à 45 jaar begint de **ouderdomsverziendheid (presbyopie)**: de flexibiliteit van de ooglens neemt af, en de lens kan niet meer zo goed bol maken om dichtbij scherp te zien. Je houdt je smartphone verder weg of de arm wordt "te kort". Ook gevoeligheid voor fel licht neemt toe: de ogen hebben meer tijd nodig om te herstellen na felle lichtprikkels (bijvoorbeeld bij langdurig schitterend licht).
+
+**Gehoor.** Het gehoor gaat achteruit: eerst bij de hoge tonen, later ook de lagere. De oorzaak: de **trilhaartjes** in het slakkenhuis sterven af en groeien niet terug. Dat is onomkeerbaar. Jongeren horen hoge tonen beter dan volwassenen. Daarom gebruikt men op sommige plaatsen de **Mosquito**, een apparaat dat hoge tonen uitzendt die jongeren storen maar volwassenen niet horen, om hangjongeren te verjagen. Leerlingen gebruikten dezelfde hoge toon als beltoon, zodat de leerkracht het niet hoorde.
+- **Tinnitus**: oorsuizingen (een fluitend of suizend geluid dat niemand anders hoort), vaak door gehoorschade door lawaai. Het geluid is niet van buiten, het wordt door de **hersenen** gemaakt. Het is te vergelijken met **fantoompijn** na een amputatie: de hersenen krijgen minder input en gaan zelf signalen creëren.
+
+**Smaak en geur.** Smaak: het aantal smaakpapillen vermindert en de overblijvende krimpen. Speeksel vermindert. Zo wordt eten minder smaakvol, en senioren eten vaker te zout of te veel kruiden. Geur: vanaf ongeveer 70 jaar slijten zenuwuiteinden en vermindert de slijm in de neus, waardoor geuren minder lang blijven hangen. Daardoor merken senioren gaslekken of rook minder snel.
+
+**Esthetische gevoeligheid.** De waarneming piekt in de jongvolwassenheid, maar esthetische gevoeligheid kan later nog groeien: waardering voor kunst, klassieke muziek of jazz, en het herkennen van verschillende smaken (zoals bij wijn) komt vaak pas later.
+N: Tinnitus wordt door de hersenen gemaakt, niet door een geluid van buiten.
+? Waarom horen volwassenen vaak hoge tonen niet meer?
++ De trilhaartjes in het slakkenhuis zijn afgestorven
+x De oorsmeer sluit het oor af | Dat kan, maar is niet de hoofdoorzaak.
+x De hersenen vergeten de geluiden | Het gaat om beschadigde haarcellen.
+! Trilhaartjes groeien niet terug, het is onomkeerbaar.
+? Waarmee vergelijkt het boek tinnitus?
++ Fantoompijn na een amputatie
+x Ouderdomsverziendheid | Dat gaat over de ooglens.
+x Een allergie | Dat is geen vergelijking uit het boek.
+! De hersenen maken zelf signalen als de input wegvalt.
