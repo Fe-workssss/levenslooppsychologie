@@ -359,3 +359,42 @@ x Abstract denken | Dat is een kenmerk van het formeel-operationele stadium.
 x Een mentale bewerking | Dat kan hij pas later.
 x Accommodatie door instructie | Hij ontdekt het zelf.
 ! Wat per toeval aangenaam is, herhaalt hij.
+
+# 1 | moraal2 | Moraal in detail: John en Marcel, Kohlberg, Gilligan en Vygotsky | 1.4.3 en 1.4.4, p. 72-79
+K: Piaget keek naar schade of bedoeling, Kohlberg naar de reden achter je oordeel. Kritiek: weinig meisjes, weinig cultuur.
+**Piaget: de verhalen van John en Marcel.**
+- John komt de eetkamer binnen en laat per ongeluk vijftien kopjes vallen die achter de deur stonden.
+- Marcel pakt, terwijl mama weg is, stiekem jam, klimt op een stoel en stoot daarbij één kopje om.
+Wie is het stoutst? Kinderen van 5 tot 9 jaar zeggen: John. Ze kijken naar de schade en niet naar de bedoeling. Dat is de **heteronome moraal**.
+- Het kind gelooft in **immanente rechtvaardigheid**: een slechte daad wordt vanzelf gestraft.
+- Dit heet ook **morele realiteit** of het "spiegelgeweten": de moraal van mama, papa en God. Het kind ziet regels als **onveranderlijk** en autoritair: fout is fout, zonder nuance of uitzondering.
+- Rond 9 à 10 jaar komt de **autonome moraal**: het kind beseft dat regels afspraken zijn die kunnen veranderen, en let op de intentie en de omstandigheden. Dat heet **moreel relativisme**.
+
+**Kohlberg: waarom een redenering, niet een antwoord.** Hij gebruikte de **morele dilemma's** en keek vooral naar het waarom. Kinderen kunnen bij hetzelfde dilemma ja of nee zeggen. In het Heinz-dilemma vroeg hij bijvoorbeeld: moest de wetenschapper de doodstraf krijgen? Is het belangrijker dat de vrouw een belangrijk persoon is? Hij onderzocht ook of kinderen utilitaire afwegingen konden maken.
+- **Preconventioneel**: stadium 1 (straf vermijden, gehoorzaamheid) en stadium 2 (instrumenteel-hedonistisch: wat levert het mij op? Eerlijk ruilen: je krijgt wat je geeft).
+- **Conventioneel**: stadium 3 (brave jongen of braaf meisje: goedkeuring en goede relaties) en stadium 4 (wet en orde: regels, autoriteit en de sociale orde).
+- **Postconventioneel**: stadium 5 (sociaal contract: regels zijn afspraken die je kan veranderen, maar je houdt je ernaar) en stadium 6 (eigen universele ethische principes, ook als ze botsen met regels).
+- De stadia volgen elkaar vast op en je kan er geen overslaan. Volgens Kohlberg zelf bereikt maar een minderheid van de bevolking het derde niveau. Het hangt samen met het cognitieve niveau: het hoogste niveau kan pas in het formeel-operationele stadium.
+
+**Kritiek op Kohlberg.**
+- Het is moeilijk toepasbaar: iemand die ethisch kan redeneren, handelt daarom nog niet ethisch.
+- Hij gebruikte hypothetische dilemma's die ver van een kind staan. Het is bijna onmogelijk voor een kind van 8 om zich voor te stellen dat de vrouw sterft.
+- Het is een westers model. Cross-cultureel zijn de stadia niet universeel.
+- Het onderzoek focuste op jongens. Meisjes scoorden vaak lager.
+- **Carol Gilligan**: vrouwen redeneren eerder vanuit **zorg** en relaties, mannen eerder vanuit **rechtvaardigheid** en regels. Haar model is een alternatief voor een model dat op mannen is gebouwd.
+
+**Kritiek op Piaget en Vygotsky.**
+- Piaget had weinig oog voor de sociale context, en zijn proeven hadden kleine steekproeven. Hij onderschatte kinderen: **competence** (wat het kan) is iets anders dan **performance** (wat het toont).
+- **Lev Vygotsky** vond dat kinderen met hulp van volwassenen meer kunnen dan alleen. Het verschil is de **zone van naaste ontwikkeling**. **Bruner** noemt die steun **scaffolding** (een bouwsteiger).
+- Het formeel-operationele denken wordt niet door iedereen en niet in alle culturen bereikt: slechts een derde van de volwassenen haalt het.
+N: Competence is wat een kind kan. Performance is wat het op dat moment toont.
+? Een kind van 7 vindt dat wie tien borden per ongeluk breekt stouter is dan wie er één met opzet breekt. Wat is dat?
++ Heteronome moraal
+x Autonome moraal | Dan telt de bedoeling.
+x Moreel relativisme | Dat past bij de autonome moraal.
+! Het kijkt naar de schade en gelooft dat regels vastliggen.
+? Welk stadium past bij "ik doe dit omdat de wet het eist, en een samenleving heeft regels nodig"?
++ Stadium 4
+x Stadium 3 | Dat draait om goedkeuring van mensen dicht bij je.
+x Stadium 5 | Daar zie je regels als afspraken die je mag veranderen.
+! Wet en orde is het vierde stadium.
