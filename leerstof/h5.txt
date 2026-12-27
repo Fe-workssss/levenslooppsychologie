@@ -162,3 +162,28 @@ x Parallelspel | Dan speelt men naast elkaar.
 x Autonome moraal | Dan weegt hij de bedoeling af.
 x Reactievorming | Dat is een afweermechanisme.
 ! Hij gelooft dat de straf vanzelf komt.
+
+# 5 | geheugen2 | Waarom de kleuter beter onthoudt | 5.2.3, p. 242-243
+K: Het geheugen groeit door hersenrijping, taal, voorkennis en oefening.
+Het geheugen van een kleuter werkt veel beter dan dat van een peuter, om vier redenen:
+1. **Efficiënter geheugen**: een kleuter gebruikt geheugenstrategieën beter en leert die van anderen bij.
+2. **Symbolen en taal**: de **semiotische functie**. In de taal kan het kind herinneringen opslaan en oproepen, en zo zijn geheugen beter beheren.
+3. **Hersenrijping**: **myelinisatie** maakt de verwerking sneller en nauwkeuriger. Nieuwe neuronenverbindingen en synapsen vormen een uitgebreider netwerk.
+4. **Voorkennis**: wat je al weet, helpt om nieuwe informatie te bewaren en te structureren. Hoe meer voorkennis, hoe meer er blijft hangen.
+
+**Oefenen.** Vooral thuis en op school: liedjes ("In een klein stationnetje"), gedichtjes, cijfers, de namen van klasgenoten.
+
+**Onthouden.** Kleuters onthouden eenvoudige plaatsen beter dan complexe prenten met veel figuren. Ze presteren ook beter op **scripts** (vaste reeksen gebeurtenissen, zoals "naar school gaan") en gebeurtenissen die ze zelf meemaakten, zoals een bezoek aan de dierentuin. Een kleuter ziet het nut van een geheugentest niet in en onthoudt dan minder. Maar spontaan onthoudt hij wel het laatste uitstapje, zoals een bezoek aan de Efteling, omdat hij er motivatie voor heeft.
+
+**Sesamstraat en Head Start.** Het idee om kansarme kinderen te helpen leidde tot het Amerikaanse project Head Start en daarmee tot **Sesamstraat**. Het programma leerde cijfers, letters, kleuren en vormen op een speelse manier, met herhaling en een visueel aantrekkelijke vorm. Wie als kleuter Sesamstraat keek, had later betere resultaten op taal- en rekentests en las beter. Het effect is ook sterker als ouders mee kijken.
+N: Voorkennis is wat je al weet. Het helpt om nieuwe informatie op te slaan.
+? Waarom onthoudt een kleuter meer dan een peuter?
++ Door rijping van de hersenen, taal, voorkennis en oefening
+x Doordat hij meer slaapt | Dat verklaart geen beter geheugen.
+x Doordat hij leert lezen | Dat gebeurt later.
+! Meerdere factoren werken samen.
+? Wat is een script?
++ Een vaste reeks gebeurtenissen die je kent
+x Een tekening van een gebeurtenis | Dat is geen script.
+x Een geheugentest | Dat is iets anders.
+! Zo onthoud je "naar school gaan" als een vaste volgorde.

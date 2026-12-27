@@ -207,3 +207,49 @@ x Differentiatiefase | Dan is er vooral vreemdenangst en besef van het verschil.
 x Consolidatiefase | Die is de laatste.
 x Symbiotische fase | Dat is een voorfase.
 ! Het kind ontdekt ook wat het niet kan.
+
+# 4 | einde | Einde van het sensomotorische stadium: denken in plaats van doen | 4.2.2, p. 194-195
+K: Tegen 18 maanden kan de peuter zich iets voorstellen en dus eerst denken, dan doen.
+**Tertiaire circulaire reacties.** De peuter experimenteert doelbewust: wat gebeurt er als ik dit doe? Hij herhaalt niet gewoon, maar varieert om het effect te zien. Hij onderzoekt hoe de wereld werkt. Ook vormconstantie en vormdiscriminatie rijpen: een peuter wijst naar een geit in een prentenboek en roept "mèèèhh!", en naar een hond met "wafwaf!". Craeynest noemt dit de logica van het handelen.
+
+**Middel-doeldenken.** Aan het einde van de sensomotorische periode heeft de peuter objectpermanentie en kan hij middelen kiezen voor een doel. Piaget zag zijn dochtertje **Lucienne** voor een luciferdoosje met een klein kiertje. Ze wil het kettinkje eruit halen. Eerst probeert ze het kiertje te vergroten met haar vingertje, dat lukt niet. Dan opent ze haar mond, alsof ze het doosje naspeelt, en opent het doosje daarna echt. Ze **imiteert mentaal** wat ze zou moeten doen en komt zo tot de oplossing. Dit toont **inwendig denken**: ze zet een oplossing eerst in haar hoofd, voor ze handelt. Het is een praktisch **middel-doelschema**: het gaat om een intentionele actie, geen toeval.
+
+**Subject-objectsplitsing.** Bij de baby bestaat nog **adualisme**: hij maakt geen onderscheid tussen zichzelf en de wereld ("ik" en "niet-ik"). Mama en hij zijn één. Rond het begin van de peutertijd verdwijnt dat. De peuter scheidt zichzelf (het **subject**) van de buitenwereld (het **object**). Hij beseft dat mama niet samenvalt met zijn eigen lichaam.
+- In de psychologie is het **subject** de persoon om wie het draait, bijvoorbeeld de proefpersoon. Een **object** is iets of iemand dat een relatie heeft met het subject.
+
+**De symbolische functie.** Tot slot komt taal. De peuter denkt in woorden en kan zich uitdrukken en begrijpen. Eerste woorden zijn vooral "mama", "papa", "bal", "koek". Zijn woordenschat groeit snel. Taal is een **semiotische functie**: symbolen verwijzen naar dingen die er niet zijn. Het woord "poes" staat voor een poes die op de bank ligt te slapen. De peuter kan het idee van de poes in zijn hoofd oproepen. Ook tekeningen worden symbolen: een krabbel kan "mama" voorstellen.
+N: Adualisme is geen onderscheid tussen ik en niet-ik. Subject-objectsplitsing is het begin van dat onderscheid.
+? Een peuter bekijkt een doosje met een kiertje, opent zijn mond en bootst het opengaan na. Welk denken toont dat?
++ Inwendig denken en mentale imitatie
+x Circulaire reactie | Dat is toevallig gedrag herhalen.
+x Adualisme | Dat is geen onderscheid tussen zichzelf en de wereld.
+! Hij zet de oplossing eerst in gedachten, voor hij handelt.
+? Wat verdwijnt als de peuter zichzelf als aparte persoon gaat zien?
++ Het adualisme
+x De objectpermanentie | Die ontstaat net.
+x De symbolische functie | Die komt dan net.
+! Hij onderscheidt "ik" van "niet-ik".
+
+# 4 | mahler2 | Mahler: alle fasen op een rij | 4.3.3, p. 219-221
+K: Het kind groeit van één zijn met mama naar een eigen zelf, in fasen.
+**Voorfasen**
+- **Autistische fase** (0 tot 2 maanden): baby slaapt veel en beleeft zichzelf niet los van de wereld.
+- **Symbiotische fase** (tot ongeveer 5 maanden): baby en moeder vormen een tweeëenheid, de moeder is een soort verlengstuk van het eigen lichaam. Het kind kan zijn behoeften niet zelf bevredigen.
+
+**Het eigenlijke separatie-individuatieproces** heeft vier deelfasen:
+1. **Differentiatiefase** (5 tot 10 maanden): de baby gaat zich afscheiden van de moeder. Hij is nieuwsgierig en tegelijk bang voor vreemden: de **achtmaandenangst**. Hij beweegt zich heen en weer tussen mama en het vreemde.
+2. **Oefenfase** (10 tot 16 maanden): door te kruipen en te lopen verkent hij de wereld. Hij is euforisch en ontdekt zijn eigen kunnen. Hij keert regelmatig naar mama terug voor "bijtanken", om dan weer vol moed op expeditie te gaan.
+3. **Toenaderingsfase** (16 tot 25 maanden): de peuter ontdekt dat hij niet alles kan. Hij voelt zich hulpeloos en gefrustreerd. Hij trekt zich weer meer naar de ouders toe. De verzorgingsfiguur is nu voor hem een eigen persoon. Via taal kan hij beter zeggen wat hij wil.
+4. **Consolidatie en objectbestendigheid** (tot ongeveer 36 maanden): individualiteit stabiliseert. Het kind heeft een stabiel innerlijk beeld van mama, ook als ze er niet is. Hij weet dat mama nog steeds van hem houdt, ook als hij boos is. Hij kan met een realistische visie wachten tot mama terugkomt.
+- Het proces wordt in de **puberteit** opnieuw doorgemaakt: de adolescent zet zich af van de ouders, maar heeft ze ook nog nodig.
+N: Objectbestendigheid is een innerlijk beeld van mama dat blijft, ook als zij weg is.
+? Een peuter van 20 maanden pendelt tussen verzet en klampen aan mama. Welke fase?
++ Toenaderingsfase
+x Oefenfase | Dan is hij net euforisch en onderneemt hij avonturen.
+x Symbiotische fase | Dan is hij nog één met mama.
+! Hij merkt dat hij niet alles kan en zoekt weer nabijheid.
+? Een baby van 7 maanden huilt bij een vreemd gezicht. Welke angst?
++ Achtmaandenangst
+x Scheidingsangst na de oefenfase | Dat is een andere periode.
+x Castratieangst | Dat is een term van Freud.
+! Het hoort bij de differentiatiefase.
