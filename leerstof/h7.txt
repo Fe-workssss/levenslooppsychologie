@@ -248,3 +248,32 @@ x Desatellisatieproces | Dat is het loskomen zelf.
 x Een ondergesocialiseerde delinquent | Die aanvaardt vaak geen regels of gezag.
 x Iemand met een negative identity | Er is geen teken dat hij zich afzet.
 ! Eenmalig, door groepsdruk, en hij aanvaardt de norm.
+
+# 7 | vrienden | Los van de ouders: desatellisering, FOMO, games en jeugdbeweging | 7.3.3, p. 332-341
+K: Adolescenten verschuiven van het gezin naar vrienden. Spel verandert van vorm en gamen kan leuk zijn of verslavend worden.
+**Genderidentiteit en seksuele aantrekking (7.3.2)**
+- **Genderidentiteit**: hoe jij jezelf voelt, in je hoofd. **Cisgender**: je genderidentiteit komt overeen met je geboortesekse. **Transgender**: ze komt niet overeen. **Non-binair**: je voelt je niet exclusief man of vrouw.
+- **Genderexpressie**: hoe je jezelf naar buiten toe laat zien, zoals kledij en gedrag.
+- **Seksuele aantrekking**: tot wie voel je je seksueel aangetrokken. **Romantische aantrekking** kan daarvan verschillen: je kunt amoureuze gevoelens hebben zonder seksueel verlangen.
+- Voor jongeren die zich anders voelen, is steun en begrip van de omgeving erg belangrijk voor hun welzijn.
+
+**Desatellisering.** In de kindertijd draaien kinderen als een satelliet rond hun ouders. In de adolescentie verwijdert de jongere zich van het gezin, meer en meer, en zoekt hij zich een eigen baan. Vrienden en leeftijdsgenoten worden belangrijker dan ouders. De jongere zoekt de veiligheid die hij vroeger bij zijn ouders vond, nu in de groep vrienden.
+
+**FOMO** (fear of missing out): de angst om iets te missen. Een adolescent wil geen feestje of film missen en spreekt via smartphone en sociale media voortdurend af.
+
+**Spel.** Spelen blijft belangrijk, maar het wordt anders: spelen over de speelplaats wordt discussiëren en "steken onder water", wat dezelfde functie heeft. Ook kaarten en bordspellen oefenen sociale, communicatieve, cognitieve en motorische vaardigheden. Adolescenten spelen ook **computergames**. Strategische games trainen ruimtelijk inzicht, reactiesnelheid en snelle beslissingen. **Serious games** helpen bij het leren van kennis of vaardigheden, of bij het verwerken van problemen.
+
+**Gameverslaving** (door de WHO erkend): iemand speelt voortdurend, verliest de controle over hoe lang en hoeveel, geeft prioriteit aan gamen boven al het andere en doet het ondanks negatieve gevolgen. Overmatig gamen kan slaap, concentratie, schoolresultaten en sociaal contact schaden. Gamen op zich is niet slecht, maar gebruik het met mate.
+
+**Jeugdbeweging.** Ze biedt veel kansen: leiderschap, samenwerken, verantwoordelijkheid, vriendschappen die jaren duren.
+N: Gender (hoe je je voelt) is iets anders dan seksuele aantrekking (tot wie je je aangetrokken voelt).
+? Een jongen is bang om iets te missen als hij niet constant online is. Welk begrip past?
++ FOMO
+x Desatellisering | Dat gaat over het afstand nemen van de ouders.
+x Gameverslaving | Dat gaat over de controle verliezen over gamen.
+! Fear of missing out is de angst om iets mis te lopen.
+? Welke uitspraak past bij desatellisering?
++ De jongere zoekt zijn eigen baan en komt dichter bij vrienden dan bij zijn ouders
+x De ouders worden belangrijker | Het omgekeerde gebeurt.
+x De jongere trekt zich helemaal terug | Hij zoekt juist de groep vrienden.
+! Een satelliet beweegt zich steeds verder van de planeet.
