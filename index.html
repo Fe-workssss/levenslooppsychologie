@@ -415,6 +415,16 @@ input.ok{border-color:var(--ok);background:var(--ok-bg)} input.bad{border-color:
 @media (max-width:560px){.hud>div:nth-child(3){grid-column:1/-1}}
 header{flex-wrap:nowrap;align-items:flex-start}
 header>div:first-child{flex:1 1 0;min-width:0}
+/* mobiel: lange woorden afbreken, smalle schermen, grotere tikdoelen */
+.opt,.mi,.item,.q,.big,.face .big,h1,h2{overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}
+.opt>span:not(.l){min-width:0}
+.big{font-size:clamp(28px,9vw,52px)}
+.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mcol{min-width:0}
+header h1{padding-right:4px}
+@media (max-width:400px){h1{font-size:23px}.agrow.ag3{grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))}}
+.chip{min-height:40px}
+.tips summary{padding:10px 0}
 /*EINDE-STIJL-CSS*/
 </style>
 </head>
