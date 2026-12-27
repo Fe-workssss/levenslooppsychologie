@@ -65,11 +65,16 @@ K: Een kind gaat van krabbelen voor de lol naar tekenen wat het echt ziet.
 | 5 à 6 jaar | **Verstandelijk realisme** | Herkenbaar en goed gevormd, met denkfoutjes |
 | 8 à 9 jaar | **Visueel realisme** | Vrij realistisch wat het ziet, 3D op papier blijft moeilijk |
 
-**Kopvoeter.** Een mens heeft een hoofd en benen, de romp vindt de kleuter minder interessant.
+**Kopvoeter.** Een mens heeft een hoofd en benen, de romp vindt de kleuter minder interessant. Armen tekent hij soms, rechtstreeks aan het hoofd. Er zijn uitzonderingen: sommige kleuters tekenen de romp net heel nadrukkelijk. Later worden de kopvoeters realistischer.
 
 **Boom met dikke stam en kleine kruin.** De kruin is ver weg en lijkt dus klein. De kleuter gebruikt nog te weinig **grootteconstantie**.
 
-**Geometrische figuren.** Veel 4-jarigen tekenen elke vorm na als een soort cirkel. Dat kan aan het denken liggen (niet begrijpen dat een driehoek drie hoeken heeft) of aan de motoriek (het wel begrijpen, maar de hand kan het niet).
+**Geometrische figuren natekenen.** Veel 4-jarigen maken van elke vorm ongeveer een cirkel. De opdracht wordt soms gebruikt om cognitieve, motorische of neurologische problemen op te sporen. Kijk naar het soort fout:
+| Wat zie je? | Waar zit de moeilijkheid? |
+| Een driehoek wordt een rondje | Cognitief: het kind begrijpt nog niet dat er drie hoeken moeten zijn |
+| Een driehoek met drie hoeken, maar met kromme lijnen | Motorisch: het inzicht is er, de hand kan het nog niet netjes |
+
+Een vijfpuntige ster blijft ook dan nog erg moeilijk.
 
 **Scheve schoorsteen.** Bij verstandelijk realisme staat de schoorsteen vaak schuin op het schuine dak. Het kind begrijpt niet hoe die recht kan staan. Zulke foutjes tonen de grenzen van zijn denken.
 N: Bij toevallig realisme komt de naam **na** het krabbelen. Bij mislukt realisme is er **vooraf** een plan.
