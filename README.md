@@ -17,6 +17,8 @@ Scores, gelezen onderdelen en je herhaalschema worden in je eigen browser bewaar
 
 De leerstof staat in `leerstof/h1.txt` tot `h8.txt`. Pas de tekst aan en voer `node bouw.mjs` uit.
 
+Het uiterlijk (kleuren, vormen, lettertypen) staat in `code/stijl.css`. Ook daarna `node bouw.mjs` uitvoeren.
+
 In `ONTBREKENDE-PAGINAS.md` staat welke pagina's van het handboek nog ontbreken.
 
 Privé studiemateriaal. Niet publiek delen: de app bevat afbeeldingen en tekst uit het handboek en de slides.
