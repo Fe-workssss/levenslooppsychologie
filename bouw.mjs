@@ -1,7 +1,7 @@
 // Zet leerstof/h*.txt en code/leren.* en code/stijl.css in index.html. Gebruik: node bouw.mjs
 import fs from 'fs';
 const L=[],err=[];
-for(let h=1;h<=8;h++){let s,q;
+for(let h=1;h<=9;h++){let s,q;
   fs.readFileSync(`leerstof/h${h}.txt`,'utf8').split('\n').forEach((l,i)=>{const at=`h${h}:${i+1}`;
     if(l.startsWith('# ')){const [n,id,t,p]=l.slice(2).split(' | ');s={h:+n,id,t,p,k:'',b:[],x:'',v:[]};q=null;L.push(s);if(+n!==h||!p)err.push(at)}
     else if(l.startsWith('K: '))s.k=l.slice(3);else if(l.startsWith('N: '))s.x=l.slice(3);

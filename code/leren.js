@@ -1,4 +1,5 @@
 /* ---------- Leren: vereenvoudigde leerstof ---------- */
+const LEERCH={...CH,9:"De ouderdom"};
 const LEERQ=LEER.flatMap((s,i)=>s.v.map((v,k)=>({n:40000+i*10+k,h:s.h,gen:'leer',q:v.q,c:v.c,w:v.w,e:v.e,sec:s.id})));
 ALLQ.push(...LEERQ);
 const fmtL=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
@@ -18,12 +19,12 @@ function leren(){keyHandler=null;const p=location.hash.slice(1).split('/');
   app.innerHTML=head('Leren',`De leerstof in eenvoudige taal · ${Object.keys(g).length} van ${LEER.length} onderdelen gelezen`)+
   `<p class="hint">Lees een stukje, beantwoord de twee vragen en ga door. De vragen komen later vanzelf terug bij Vandaag. Dit vervangt je handboek niet.</p>
   ${nx?`<p><button class="btn" id="verder">${Object.keys(g).length?'Verder':'Begin'} met H${nx.h}: ${esc(nx.t)}</button></p>`:''}
-  ${Object.keys(CH).map(h=>{const a=LEER.filter(x=>x.h===+h),n=a.filter(x=>g[x.h+x.id]).length;return `<div class="card lh"><div class="lhk"><h2>H${h} · ${esc(CH[h])}</h2><span class="hint counter">${n} / ${a.length}</span></div><div class="bar"><i style="width:${n/a.length*100}%;background:var(--ok)"></i></div>
+  ${Object.keys(LEERCH).map(h=>{const a=LEER.filter(x=>x.h===+h),n=a.filter(x=>g[x.h+x.id]).length;return `<div class="card lh"><div class="lhk"><h2>H${h} · ${esc(LEERCH[h])}</h2><span class="hint counter">${n} / ${a.length}</span></div><div class="bar"><i style="width:${n/a.length*100}%;background:var(--ok)"></i></div>
     <ol class="llijst">${a.map(x=>`<li><a href="#leren/${x.h}/${x.id}"><span class="lvk${g[x.h+x.id]?' aan':''}" aria-hidden="true">${g[x.h+x.id]?'✓':''}</span><span>${esc(x.t)}${g[x.h+x.id]?'<span class="vh"> (gelezen)</span>':''}</span></a></li>`).join('')}</ol></div>`}).join('')}`;
   if(nx)$('#verder').onclick=()=>location.hash=`#leren/${nx.h}/${nx.id}`}
 function leerSec(s){const a=LEER.filter(x=>x.h===s.h),i=a.indexOf(s),nx=a[i+1],pv=a[i-1];const qs=LEERQ.filter(q=>q.h===s.h&&q.sec===s.id);const done={};
   const os=qs.map(d=>shuffle([{t:d.c,ok:true},...d.w.map(w=>({t:w[0],ok:false,why:w[1]}))]));
-  app.innerHTML=`<header><div><button class="back" id="lback">← Alle hoofdstukken</button><h1>${esc(s.t)}</h1><div class="sub">H${s.h} · ${esc(CH[s.h])} · deel ${i+1} van ${a.length} · in het boek: ${esc(s.p)}</div></div></header>
+  app.innerHTML=`<header><div><button class="back" id="lback">← Alle hoofdstukken</button><h1>${esc(s.t)}</h1><div class="sub">H${s.h} · ${esc(LEERCH[s.h])} · deel ${i+1} van ${a.length} · in het boek: ${esc(s.p)}</div></div></header>
   <article class="card lart"><div class="lkort"><b>In het kort</b> ${fmtL(s.k)}</div>${leerHTML(s.b)}<div class="lniet"><b>Niet verwarren</b> ${fmtL(s.x)}</div></article>
   <h2 class="sech">Heb je het?</h2>${qs.map((d,k)=>`<div class="card lq" data-q="${k}"><p class="q">${esc(d.q)}</p><div class="opts">${os[k].map((o,j)=>`<button class="opt" data-i="${j}"><span class="l">${'ABC'[j]}</span><span>${esc(o.t)}</span></button>`).join('')}</div><div class="lfb" aria-live="polite"></div></div>`).join('')}
   <div class="actions"><button class="btn sec" id="lpv"${pv?'':' disabled'}>← Vorige</button><button class="btn" id="lnx">${nx?`Gelezen, verder met: ${esc(nx.t)}`:'Hoofdstuk afronden'}</button></div>`;
