@@ -52,96 +52,278 @@ x Zijn waarneming is nog onrijp | Die is al volgroeid.
 x Zijn amygdala werkt nog niet | Die werkt al lang.
 ! De executieve functies zijn nog in opbouw.
 
-# 6 | school | Klaar voor school | 6.2, p. 266-269
-K: Schoolrijp zijn is meer dan slim zijn.
-Een kind heeft vanaf ongeveer 6 jaar nodig:
-- voorbereidende taal en rekenen, en taalbegrip
-- fijne motoriek om te schrijven
-- aandacht en concentratie
-- sociale vaardigheden
-- emoties en frustratie aankunnen
-- taakrijpheid en zelfstandigheid
+# 6 | lichaam2 | Risico's, tandwissel en lichaamsbeeld | 6.1.1 en 6.1.3, p. 261-263
+K: Het schoolkind kan veel, maar overschat zichzelf soms. Het krijgt een steeds beter beeld van het eigen lichaam.
+**Motorisch kunnen en risico.** Het schoolkind kan fietsen, skaten, balanceren, springen, klimmen, zwemmen en gooien. Maar het schat soms risico's slecht in. Daarom zijn beschermende maatregelen zoals een **helm** belangrijk bij het fietsen, ook voor volwassenen. Ook met de step of skateboard moeten kinderen zichtbaar zijn in het verkeer. Het kind krijgt meer vrijheid (afspreken met vriendjes, alleen naar school) en moet zelf leren de tijd in het oog te houden.
 
-Tests zoals de **Toetertest** krijgen kritiek. Meestal schatten mensen rond het kind het in: klassenraad, CLB, MDO. Ook motivatie telt.
+**Lichaamsverhoudingen.** Lengte en gewicht komen beter in balans. Het kind is vrij slank en groeit gelijkmatig. Het heeft veel energie en kan lang actief zijn.
 
-**Geboortemaandeffect.** Wie laat op het jaar geboren is, zit bij kinderen die bijna een jaar ouder zijn. Zo'n kind loopt gemiddeld wat achter, is speelser en krijgt sneller faalangst.
+**Beweging en gezondheid.** Kinderen kunnen veel energie kwijt in spelen en sport. Kinderen hebben van nature veel oxidatie-enzymen, die door beweging worden aangemaakt: hoe meer ze bewegen, hoe meer energie ze krijgen. Toch loopt een groeiend aantal kinderen **obesitas** op (een body mass index boven de 30 bij volwassenen). Het risico ontstaat vaak al vroeger, in de eerste levensperiode. Ongezonde voeding, roken bij de zwangere moeder en weinig beweging spelen een rol. Borstvoeding, gezonde voeding en voldoende beweging helpen. Obese kinderen zijn vaker overgewicht als volwassene, wat een vicieuze cirkel kan worden.
 
-**Methodescholen** vertrekken van de leefwereld van het kind:
-| School | Accent |
-| Ervaringsgericht onderwijs | Gevoel, betrokkenheid, brede groei |
-| Jenaplan, Delta | Leeftijden samen in groepswerk |
-| Freinet, Montessori | Praktische problemen uit het dagelijks leven |
-| Steiner | Kunst, emoties en handwerk |
+**Chronische aandoeningen** (zoals astma, mucoviscidose, diabetes of een beperking) beperken soms de sport en het spel. Dat kan sociale contacten verminderen.
 
+**Tandwissel.** Melktanden vallen uit en worden door definitieve tanden vervangen, ongeveer van 6 tot 12 jaar. De mondverzorging is belangrijk, want de melktanden bewaren de plaats voor het volwassen gebit.
+
+**Lichaamsschema, lichaamsbeeld en lichaamsidee** (Jaap Kugel):
+- **Lichaamsschema**: het geautomatiseerde gedrag dat je lichaam bestuurt. Je weet zonder erbij na te denken waar je armen en benen zijn, bijvoorbeeld bij lopen, schoppen of ademen.
+- **Lichaamsbeeld**: wat je weet over je lichaam, hoe je lichaam in de ruimte staat en hoe je lichaamsdelen zich tot elkaar verhouden. Je weet waar je hand zit zonder te kijken.
+- **Lichaamsidee**: het idee dat je hebt over je lichaam, hoe je het ziet. Dit is de kennis over hoe je eruitziet en waar je motorisch toe in staat bent: groot, klein, dun, sterk, handig.
+In de schoolperiode ontstaan deze drie. Ze worden vooral belangrijk in de adolescentie en hebben invloed op zelfvertrouwen.
+N: Lichaamsschema gaat automatisch. Lichaamsidee is het beeld dat je van jezelf hebt.
+? Je loopt de trap op zonder naar je voeten te kijken. Welk begrip?
++ Lichaamsschema
+x Lichaamsidee | Dat gaat over het beeld dat je van je lichaam hebt.
+x Lichaamsbeeld als uiterlijk | Het gaat om geautomatiseerd gedrag.
+! Het lichaamsschema stuurt automatisch de bewegingen.
+? Waarom is een helm belangrijk bij het kind dat fietst?
++ Het kind schat risico's nog niet altijd goed in
+x Omdat het kind te zwaar is | Dat is geen reden.
+x Omdat het kind nog niet kan fietsen | Het kan wel fietsen.
+! Het kan veel, maar overschat zich soms.
+
+# 6 | hersen2 | Hersenen van het schoolkind | 6.1.2, p. 264-265
+K: De hersenen zijn bijna volgroeid maar blijven plastisch. Stress en onveiligheid schaden ze, stimulatie bouwt ze op.
+**Neurologisch.** Bij het begin van de schoolperiode zijn de hersenen voor het grootste deel volgroeid. Toch stopt de rijping daar niet. De **frontale cortex** (prefrontale cortex, achter het voorhoofd) rijpt nog door. Daar zitten de **executieve functies**: plannen, beslissen, impulscontrole en het sturen van emoties en gedrag.
+- Hersenen zijn in de kindertijd nog erg **plastisch**: nieuwe verbindingen worden snel gelegd. Het kind leert een nieuwe taal, een muziekinstrument of de namen van dinosaurussen veel makkelijker dan een volwassene.
+- **Sociale stimulatie** is naast leervermogen cruciaal. Kinderen die veel positieve sociale interacties krijgen, ontwikkelen hun hersenen beter.
+- **Stress en trauma** hebben een negatieve impact: mishandeling, misbruik of een gevaarlijke thuissituatie zetten het kind in overlevingsmodus (**fight-or-flight**). Dan is er geen energie meer over om te leren, sociale rollen uit te proberen of emoties te controleren. Dit kan leiden tot een emotionele en cognitieve achterstand. Er kan ook **miswiring** optreden: foute hersenverbindingen als gevolg van een onveilige omgeving.
+
+N: De frontale cortex rijpt het laatst. Hij stuurt plannen, impulsen en emoties.
+? Welk hersengebied rijpt in de schoolleeftijd nog sterk door en stuurt impulscontrole?
++ De prefrontale cortex
+x De visuele cortex | Die is veel eerder rijp.
+x De hersenstam | Die regelt basisfuncties.
+! Daar zitten de executieve functies.
+? Waarom leert een kind in onveilige thuissituatie vaak minder?
++ Het zit in overlevingsmodus en heeft geen energie voor leren
+x Het slaapt te weinig | Dat is niet de kern.
+x De hersenen zijn nog te klein | Ze zijn al grotendeels volgroeid.
+! Stress en onveiligheid schaden de hersenontwikkeling.
+
+# 6 | motoriek | Motoriek van het schoolkind | 6.1.3, p. 265
+K: Het schoolkind wordt meester over zijn lichaam, grof en fijn.
+**Grove motoriek**: spierkracht, snelheid en behendigheid groeien dankzij sport en spel. Het **evenwichtsgevoel** krijgt een boost door turn- en dansles en reactiesnelheid verbetert, ook door spelconsoles. Nieuwe vaardigheden: zwemmen, schaatsen, boomklimmen, voetballen, tennissen, vliegeren.
+
+**Fijne motoriek**
+- **Schrijven** vraagt nauwkeurige controle van hand en vingers, zowel om letters te vormen als om recht te schrijven: eerst tussen lijntjes, later op een lijntje, tot slot zonder lijntjes.
+- Computerklavier, smartphone en tablet oefenen de fijne motoriek ook, net als spelconsoles.
+- Eten met mes en vork, veters knopen, ritsen van jas en boekentas, pionnen op een speelbord zetten.
+
+**Een instrument bespelen** traint fijne en soms ook grove motoriek, en leert beide handen **onafhankelijk** te gebruiken. Bij piano lees je twee notenbalken tegelijk: de solsleutel voor de rechterhand en de fasleutel voor de linker. De hersenen werken daarbij bijna parallel. Studies tonen dat pianospelen de hersenontwikkeling stimuleert.
+N: Grof is groot bewegen. Fijn is precies bewegen met hand en vingers.
+? Bij welke activiteit gebruikt een kind beide handen onafhankelijk van elkaar?
++ Piano spelen
+x Veters knopen | Dat vraagt vooral fijne motoriek van beide handen samen.
+x Boomklimmen | Dat is grove motoriek.
+! Elke hand speelt iets anders, op een andere notenbalk.
+? Een kind schrijft eerst tussen lijntjes, later op een lijntje. Waarover gaat dat?
++ Fijne motoriek
+x Grove motoriek | Daar gaat het om grote bewegingen zoals zwemmen.
+x Executieve functies | Dat zijn plannen en impulsen remmen.
+! Schrijven vraagt een nauwkeurige controle van hand en vingers.
+
+# 6 | school | Klaar voor school | 6.2 en inleiding, p. 266-268
+K: Schoolrijp zijn is meer dan slim zijn, en de omgeving telt mee.
+**Een grote sprong in het denken.** School en andere stimulerende omgevingen (muziekschool, sportclub, jeugdbeweging, boeken) leren het kind analytischer, kritischer en genuanceerder denken. Zonder die omgeving kan het achterstand oplopen op alle terreinen: cognitief, sociaal, emotioneel, moreel en motorisch. Die stimulatie begint al in de peutertijd, door voor te lezen, na te laten denken en uit te leggen wat je doet.
+
+**Interne factoren** doen ook mee, zoals motivatie, leren en kennisvergaring. Geboeide kinderen ervaren weinig weerstand en zoeken leeromgevingen zelf op.
+
+**Schoolrijp** moet een kind zijn vanaf ongeveer 6 jaar. De **Toetertest** meet taal en rekenen bij kleuters en krijgt kritiek, maar de idee blijft belangrijk.
+| Vereiste | Wat betekent het? |
+| Cognitieve vaardigheden | Voorbereidende taal en rekenen: getallen en ordinaliteit |
+| Fijne motoriek | Nodig om te schrijven, geoefend met natekenen van krulletjes |
+| Taalbegrip | Instructies zoals "naast de bank" of "in de boekentas" snappen, zeker met een andere thuistaal |
+| Aandacht en concentratie | Aandacht richten én langdurig volhouden |
+| Sociale vaardigheden | Je mannetje staan, durven spreken, hulp vragen, maar ook gezag aanvaarden |
+| Emotieregulatie en frustratietolerantie | Impulsen beheersen, langdurig stil zitten, tegenslag verdragen |
+| Taakrijpheid en werkhouding | Interesse hebben, een taak willen afwerken en kwaliteit nastreven |
+| Zelfstandigheid | Taken begrijpen zonder voortdurend hulp te vragen |
+
+**Wie beslist?** Meestal de omgeving: de klassenraad van de kleuterschool, het **CLB** (Centrum voor Leerlingenbegeleiding) of een **MDO** (multidisciplinair overleg). Bij negatief advies kunnen ouders het naast zich neerleggen, maar meestal zoekt men een alternatief: zittenblijven, een speelleerklas of een oriëntering naar buitengewoon onderwijs.
+
+**Geboortemaandeffect (relative age effect).** Wie laat op het jaar geboren is, is beduidend jonger dan klasgenoten en heeft vaker een achterstand: cognitief, fysiek en motorisch. Gevolgen: lagere prestaties op school, in taal-, intelligentie- en motorische tests, teleurstelling en een laag zelfbeeld. Bij hen wordt ook vaker ADHD vastgesteld, mogelijk doordat ze drukker lijken dan oudere klasgenoten. Een voetbaltalent geboren in oktober tot december wordt minder snel gescout. Houd rekening met de relatieve leeftijd en geef de tijd om te groeien.
 N: Schoolrijpheid gaat over het hele kind. Taakrijpheid is er maar één deel van.
 ? Kobe is van 28 december en is de jongste van zijn klas. Hij twijfelt vaak aan zichzelf. Welk effect speelt mogelijk?
 + Geboortemaandeffect
 x Cohorteffect | Dat gaat over generaties die iets anders meemaakten.
 x Flynn-effect | Dat gaat over stijgende IQ-scores.
 ! Hij is bijna een jaar jonger dan sommige klasgenoten.
-? Een school zet kinderen van 6, 7 en 8 samen in één werkgroep. Bij welke soort past dat?
-+ Jenaplan
-x Steiner | Daar ligt het accent op brede en artistieke vaardigheden.
-x Montessori | Daar ligt het accent op praktische, dagelijkse problemen.
-! Jenaplan en Delta werken met gemengde leeftijden.
+? Een kind kan goed rekenen, maar breekt elke opdracht af zodra het even moeilijk wordt. Welke vereiste ontbreekt?
++ Frustratietolerantie
+x Fijne motoriek | Dat gaat over handvaardigheid, bijvoorbeeld schrijven.
+x Taalbegrip | Het begrijpt de instructies wel.
+! Het kan tegenslag nog niet verdragen.
 
-# 6 | denken | Logisch denken met concrete dingen | 6.2.1 tot 6.2.3, p. 269-278
-K: Het schoolkind slaagt in de conservatieproeven, want het houdt met meer dan één ding rekening.
-**Concreet-operationeel** betekent: logisch redeneren, maar met dingen die je kan zien of vastnemen. Rekenen met een onbekende x lukt nog niet.
-| Kleuter | Schoolkind |
-| Gecentreerdheid: één kenmerk | **Decentratie**: meerdere kenmerken |
-| Onomkeerbaar | **Omkeerbaarheid**: ik draai het terug in mijn hoofd |
-| Oog voor toestanden | **Oog voor transformaties**: ik volg de verandering |
+# 6 | waarnemen | Waarnemen: decentratie en perceptuele regulaties | 6.2.1, p. 269-272
+K: Het schoolkind ziet meerdere kenmerken tegelijk en leert systematisch kijken.
+| | Peuter en kleuter | Schoolkind |
+| Kijken | Gecentreerd: één aspect | **Decentratie**: meerdere factoren tegelijk |
+| Perspectief | Egocentrisch, enkel het eigen standpunt | **Rolneming**: het standpunt van de ander innemen |
 
-Het kind is ook minder egocentrisch: rolneming lukt vlotter.
+**Perceptuele regulaties** (Elkind, 1974): cognitieve processen die het kind helpen om grip te krijgen op visueel materiaal.
+| Regulatie | Wat? | Voorbeeld |
+| **Perceptuele reorganisatie** | Het aangeboden materiaal mentaal herschikken | Een anagram als "oormd" oplossen tot "droom". Figuur en achtergrond omwisselen (**gestaltswitch**): oude en jonge vrouw, de Rubin-vaas |
+| **Perceptuele schematisering** | Het geheel én de delen zien | Een uiltje dat uit fruit bestaat. Een gezicht dat uit duizenden foto's bestaat |
+| **Perceptuele exploratie** | Planmatig en systematisch kijken | Je zwarte viltstift op een rommelig bureau vinden. Wally zoeken. Zoek de zeven verschillen |
 
-**Classificeren** is in groepen steken, op kleur of vorm. **Seriëren** is op volgorde leggen, van klein naar groot.
+**Bij kleuters** lukt dat nog niet: ze zien enkel de oude of enkel de jonge vrouw, enkel het uiltje of enkel het fruit. Een gestaltswitch is nog moeilijk, en ze benoemen de figuurtjes op een plaatje kriskras. Schoolkinderen doen dat van links naar rechts en van boven naar onder.
 
-**Waarnemen: perceptuele regulaties**, een eerste aanzet tot logica (Piaget noemt ze **semilogisch**):
-- **Reorganisatie**: anders leren kijken naar hetzelfde beeld.
-- **Schematisering**: het geheel én de delen zien.
-- **Exploratie**: een blad systematisch afzoeken.
-
-**Kritiek op Piaget.** Iets niet kunnen uitleggen is niet hetzelfde als het niet begrijpen. Met steun kan een kind meer. En zijn proefjes staan ver van het echte leven.
-N: Classificeren is sorteren in vakken. Seriëren is ordenen op een rij.
-? "Als je het teruggiet, is het weer evenveel." Welke denkstap toont dit kind?
-+ Omkeerbaarheid
-x Decentratie | Dan noemt het twee kenmerken, zoals hoogte en breedte.
-x Schematisering | Dat gaat over geheel en delen zien.
-! Het draait de handeling in gedachten terug.
-? Een kind ziet een gezicht dat uit fruit bestaat, en ziet ook het fruit. Wat is dat?
+**Semilogisch.** Piaget noemt dit semilogisch: strikt genomen geen echt logische denkprocessen, maar het resultaat is wel een logisch geheel van contouren en perspectieven. Zo ontstaat een beginnende logica in het wereldbeeld.
+N: Reorganisatie is omschakelen, schematisering is geheel plus delen, exploratie is systematisch afzoeken.
+? Een kleuter ziet in een fruitschotel enkel een uiltje, een schoolkind ook het fruit. Welke regulatie is dat?
 + Perceptuele schematisering
-x Perceptuele exploratie | Dat is systematisch afzoeken.
-x Perceptuele reorganisatie | Dat is het beeld omschakelen naar iets anders.
-! Geheel en delen tegelijk.
+x Perceptuele reorganisatie | Dat is figuur en achtergrond omwisselen of herschikken.
+x Perceptuele exploratie | Dat is planmatig afzoeken.
+! Geheel en delen tegelijk zien.
+? Een kind vindt Wally door elke rij van links naar rechts af te zoeken. Welke regulatie?
++ Perceptuele exploratie
+x Perceptuele schematisering | Dat is geheel en delen zien.
+x Gestaltswitch | Dat is omschakelen tussen figuur en achtergrond.
+! Het werkt planmatig en systematisch.
 
-# 6 | taal | Taal, geheugen en lezen | 6.2.3, p. 278-284
-K: Het kind denkt na over taal en over zijn eigen geheugen.
-**Taal.** Meer woorden, betere zinnen en aangepaste taal: tegen de juf praat je anders dan tegen een vriend. Het kind gebruikt taal ook **tactisch**, om iets te krijgen. Door **metalinguïstisch bewustzijn** (nadenken over taal) snapt het woordgrapjes.
+# 6 | denken | Concreet-operationeel denken | 6.2.2, p. 272-275
+K: Het schoolkind redeneert logisch, maar enkel met concreet materiaal.
+Het schoolkind raakt mentale operaties stilaan meester. Piaget noemt dit het **concreet-operationeel denken**, en niet gewoon operationeel, want de kinderen slagen enkel met concreet, tastbaar of zichtbaar materiaal.
+- **Wel**: uitrekenen hoeveel dieren boer Teun overhoudt als hij de helft verkoopt, zich voorstellen hoe een piramide of kegel er onderaan uitziet, een probleem oplossen (waarom werkt de afstandsbediening niet?).
+- **Niet**: abstracte begrippen, zoals politieke concepten, vergelijkingen met onbekenden of integralen.
+- Minder egocentrisch, en slagen in de conservatieproeven.
 
-**Geheugen**
-- **Mnemonieken**: ezelsbruggetjes.
-- **Chunking**: losse dingen in groepjes onthouden.
-- **Metageheugen**: nadenken over hoe je best onthoudt, en dat bijsturen.
+**Wat verandert er tegenover de kleuter?**
+| Kleuter | Schoolkind | Hoe zie je het? |
+| Gecentreerdheid | **Decentratie** | Het glas is hoog én smal, dus evenveel vloeistof |
+| Onomkeerbaarheid | **Omkeerbaarheid** (reversibiliteit) | "Als ik het terug giet, is het weer evenveel" |
+| Aandacht voor toestanden | **Oog voor transformaties** | Hij volgt het gieten en ziet dat er niets bijkomt of verdwijnt |
 
-**Fantasie.** Magisch denken en animisme verdwijnen grotendeels. Harry Potter blijft leuk, maar het kind weet dat het niet echt is.
+**Lengtebehoud (potloden).** Twee gelijke potloden liggen naast elkaar en je schuift er één op. De kleuter zegt dat dat potlood langer geworden is, want hij kijkt maar naar één uiteinde. Het schoolkind weet dat de lengte behouden blijft.
 
-**Lezen volgens Chall**
-| Stadium | Leeftijd | Kern |
-| 0 | 0-6 | Doen alsof je leest, je naam herkennen |
-| 1 | 6-7 | Letters koppelen aan klanken |
-| 2 | 7-8 | Korte tekstjes over het dagelijks leven |
-| 3 | 8-14 | Lezen om iets te leren |
-| 4 | 15-18 | Moeilijke teksten, meerdere kijkrichtingen |
-| 5 | 18+ | Snel lezen en zelf inzichten vormen |
+**Sinterklaas.** Rond 7 à 8 jaar gelooft het kind er niet meer in. Het kijkt niet meer blindelings naar de baard, mijter en mantel, en ziet de persoon erachter.
+
+**Omkeerbaarheid.** Hij kan zich in gedachten terugdenken, ook dat hij als kleuter en baby anders was. Piaget noemt dit een soort **nuloperatie**: een tegenreactie compenseert een actie. De breedte van het glas compenseert de lagere vloeistofstand. Bij de potloden: het langer maken aan de ene kant wordt gecompenseerd door korter aan de andere kant.
+N: Decentratie is meerdere kenmerken zien, omkeerbaarheid is in gedachten terugdraaien, transformatie is de verandering zelf volgen.
+? Een kind ziet water uit een breed glas in een smal glas gieten. Het zegt: "Er zit evenveel in, want er kwam niets bij." Welke twee dingen toont het?
++ Decentratie en oog voor transformaties
+x Gecentreerdheid en onomkeerbaarheid | Dat zijn kenmerken van de kleuter.
+x Rolneming en reorganisatie | Dat gaat over perspectief en waarnemen.
+! Het volgt het gieten en houdt rekening met hoogte én breedte.
+? Waarom spreekt Piaget bij het schoolkind van concreet-operationeel denken?
++ Het redeneert logisch, maar enkel met concreet materiaal
+x Het denkt abstract, maar nog niet logisch | Het is net omgekeerd.
+x Het denkt enkel in beelden en gevoelens | Dat is de kleuter.
+! Abstracte begrippen en onbekenden blijven nog te moeilijk.
+
+# 6 | kritiek | Kritiek op Piaget en methodescholen | 6.2.2, p. 275-276
+K: Piaget onderschatte kinderen misschien, en zijn proefjes staan ver van het echte leven.
+| Kritiek | Idee |
+| **Brainerd** (1973) | Een correcte uitleg geven is een voorwaarde bij Piaget. Maar jonge kinderen kunnen het soms correct begrijpen zonder het te kunnen verwoorden. Zijn voorwaarden waren te streng |
+| **Vygotsky** | In de zone van naaste ontwikkeling lukt meer met **scaffolding**. Groepswerk helpt: zwakkere kinderen worden opgetild, sterkere leren door uit te leggen of door oplossingen te vergelijken |
+| Kunstmatige proefjes | Piagets taken horen weinig bij de leefwereld van kinderen. Dat geldt soms ook voor traditioneel onderwijs |
+
+**Methodescholen** sluiten aan bij de leefwereld:
+| School | Accent |
+| Daltononderwijs, Jenaplan | Groepen met verschillende leeftijden samen |
+| **Ervaringsgericht onderwijs** | Beleving en welbevinden, bijvoorbeeld het bos in om de hoogte van een boom te meten aan de hand van zijn schaduw |
+| Freinet en Montessori | Praktische problemen die de leerlingen zelf oplossen, met coaching van de leerkracht. Sociale vaardigheden en relaties zijn centraal |
+| Steiner | Brede persoonlijke groei: niet enkel denken, maar ook handvaardigheid, kunst en gevoelens |
+N: Piaget zag een kind dat iets niet kan uitleggen als iemand die het niet snapt. Brainerd zegt dat dat niet klopt.
+? Een kind kan het antwoord geven maar kan het niet verwoorden. Welke kritiek past hier?
++ Die van Brainerd
+x Die van Vygotsky | Die gaat over de zone van naaste ontwikkeling en hulp van anderen.
+x Die van Elkind | Dat gaat over perceptuele regulaties.
+! Piaget stelde te strenge voorwaarden.
+? Een school laat kinderen een boom meten aan de hand van zijn schaduw. Welke school past daarbij?
++ Ervaringsgericht onderwijs
+x Steiner | Dat legt de nadruk op kunst, handvaardigheid en gevoelens.
+x Jenaplan | Dat werkt met groepen van verschillende leeftijden.
+! Het sluit aan bij de beleving en het echte leven van het kind.
+
+# 6 | criterium | Classificeren en seriëren | 6.2.3, p. 276-278
+K: Het schoolkind sorteert en ordent logisch, met meerdere kenmerken tegelijk.
+**Criteriumtaken.** Naast de conservatieproeven gaf Piaget classificatietaken en serieertaken. Samen zijn dat de **criteriumtaken**.
+| Taak | Wat vraag je? | Kleuter | Schoolkind |
+| **Classificatie** | Indelen in categorieën op kleur, vorm, grootte | "Zijn er meer gele bloemen of bloemen?" Antwoord: gele, want hij kijkt enkel naar het oordeel op het eerste gezicht | Ziet dat bloemen blauwe én gele omvat |
+| **Seriëren** | Huizen ordenen van klein naar groot, daarbinnen van smal naar breed | Te moeilijk door gecentreerdheid: hij kan maar met één aspect rekening houden | Decentratie: beide kenmerken beoordelen, eerst op hoogte, dan op breedte |
+
+**Klasse- en relatielogica.** Schoolkinderen gebruiken die: ze kunnen logische, complexe, georganiseerde redeneringen maken met zowel de categorieën (groot, klein, smal, breed) als een volgtijdelijkheid.
+
+**Vallen ook schoolkinderen in de val?** Soms wel, en ook volwassenen. "Boer Teun heeft 20 koeien. Ze sterven allemaal op 13 na. Hoeveel heeft hij er over?" Veel mensen zeggen 7, uit gewoonte van aftrekken, terwijl het antwoord 13 is. Je moet verder denken dan je eerste, intuïtieve reactie.
+N: Classificeren is indelen in groepen. Seriëren is ordenen op een rij, met twee kenmerken.
+? Een kind legt huizen van klein naar groot en binnen elke grootte van smal naar breed. Wat doet het?
++ Seriëren
+x Classificeren | Dat is indelen in categorieën.
+x Conserveren | Dat is weten dat een hoeveelheid behouden blijft.
+! Het ordent op twee kenmerken tegelijk, dankzij decentratie.
+? Een kleuter zegt dat er meer gele bloemen zijn dan bloemen. Wat loopt mis?
++ Hij houdt geen rekening met de blauwe bloemen als deel van "bloemen"
+x Hij kan nog geen kleuren onderscheiden | Dat lukt al.
+x Hij kan nog niet tellen | Het gaat niet om tellen, maar om de klasse.
+! Hij oordeelt op het eerste gezicht, uit gecentreerdheid.
+
+# 6 | taal | Taalontwikkeling | 6.2.3, p. 278
+K: De taal groeit sterk, en het kind denkt na over zijn eigen taal.
+**Woordenschat.** Die breidt verder uit, niet enkel door expliciet leren, maar ook door de betekenis af te leiden uit de context.
+
+**Uitspraak.** Veel beter dan bij de kleuter, maar sommige **fonemen** (klankeenheden) blijven moeilijk, vooral tweeklanken: "psycholoog" wordt "spycholoog", "wesp" wordt "weps". Moeilijke woorden krijgen nog fouten: "aquarius" in plaats van "aquarium".
+
+**Syntaxis en grammatica.** Steeds minder fouten in vervoegingen en verbuigingen. Het kind maakt passieve zinnen: "Er wordt flink geluisterd door de kinderen" in plaats van "De kinderen luisteren flink".
+
+**Pragmatiek.** Het kind past zijn taal aan: tegen de directrice praat het anders dan tegen een vriend. Het gebruikt taal tactisch, om iets gedaan te krijgen, en voor humor: moppen, toespelingen en woordspelingen.
+
+**Metalinguïstisch bewustzijn.** Het kind is zich bewust van zijn taal en kan er (kritisch) over nadenken. Daardoor kan het om verduidelijking vragen of zijn woorden herformuleren als anderen het niet begrepen.
+N: Metalinguïstisch bewustzijn is nadenken over taal zelf.
+? Een kind merkt dat de juf het niet begreep en zegt het anders. Welke vaardigheid?
++ Metalinguïstisch bewustzijn
+x Perceptuele exploratie | Dat gaat over systematisch kijken.
+x Chunking | Dat is losse dingen groeperen om te onthouden.
+! Het denkt na over zijn eigen taal.
+? Een kind schrijft "Er wordt flink geluisterd door de kinderen." Welke ontwikkeling toont dat?
++ Het maakt passieve zinnen
+x Het maakt nog tweewoordzinnen | Dat is de peuter.
+x Het leert pas de eerste woorden | Dat gebeurt in de babytijd.
+! De grammaticaregels zijn steeds beter onder de knie.
+
+# 6 | geheugen | Geheugen en fantasie | 6.2.3, p. 279-280
+K: Het geheugen van het schoolkind werkt als een spons en wordt bewuster aangestuurd.
+**Geheugen.** De kinderamnesie is voorbij. Het kind heeft al jaren onbewust (via "gissen en missen") efficiënte manieren geleerd om informatie op te slaan. Veel wordt geleerd door loutere **herhaling**, zoals rijmpjes en liedjes, soms in een taal die het niet begrijpt. Het oefent via school, maar ook via boeken over dino's, hondenrassen, het Guinness Book of World Records, notenbalken of een instrument. Hoe meer kennis, hoe makkelijker nieuwe info aan die **kapstok** te koppelen is. Daarom doen ze het vaak beter dan volwassenen bij memory.
+
+**Bewuste strategieën** naar het einde van de schooltijd:
+- **Mnemonieken** of ezelsbruggetjes, zoals 't kofschip om de spelling van zwakke werkwoorden in de verleden tijd te weten.
+- **Metageheugen**: besef van de geheugenprocessen die je gebruikt en je geheugencapaciteit.
+- **Perceptuele exploratie** inzetten: de 9 figuurtjes beter onthouden door er een ordening in aan te brengen.
+- **Chunking**: onthouden in clusters. Bijvoorbeeld 3 dieren (slak, kikker, eendje), 2 soorten fruit (aardbei, kers) en 2 dingen om te eten of drinken (ijsje, limonade). Dan moet je enkel nog de teenslippers en het bootje apart onthouden.
+
+**Spelletjes** om het geheugen te trainen: "Ik ga op reis en ik neem mee...", het M&M-spel (een rij van 12 snoepjes met willekeurige kleuren, één verdwijnt, het kind raadt de kleur en de plaats).
+
+**Fantasie.** Animisme, fysiognomisch waarnemen en magisch denken verdwijnen deels. Het schoolkind stapt makkelijker uit de fantasie terug in de realiteit en maakt onderscheid tussen wat wel en niet kan. Het kan nog wel geboeid zijn door Harry Potter, The Lord of the Rings of X-men. Het beseft dat dat onrealistisch is, maar hoopt soms toch dat het ooit gescout wordt als leerling-tovenaar.
+N: Chunking is groeperen. Mnemoniek is een ezelsbruggetje. Metageheugen is nadenken over je eigen geheugen.
+? Lina onthoudt een lijst van zes woorden door ze in twee categorieën van drie te zetten. Welke strategie?
++ Chunking
+x Mnemonieken | Dat is een ezelsbruggetje zoals 't kofschip.
+x Metageheugen | Dat is nadenken over je eigen geheugen.
+! Groepjes onthouden is makkelijker dan losse items.
+? Waarom onthoudt een schoolkind nieuwe info makkelijker als het al veel weet?
++ Het kan de nieuwe info aan bestaande kennis koppelen
+x Zijn kinderamnesie is nog niet voorbij | Die is net voorbij.
+x Zijn hersenen zijn volgroeid | Ze blijven plastisch.
+! Bestaande kennis dient als kapstok.
+
+# 6 | lezen | Lezen en schrijven volgens Chall | 6.2.3, p. 280-284
+K: Lezen verloopt in zes stadia, van pseudolezen tot snel en efficiënt lezen.
+Lezen en schrijven vormen samen met rekenen de belangrijkste vaardigheden in de eerste jaren van de basisschool. **Jeanne Chall** onderscheidt zes stadia. Het is een westerse kijk en de leeftijden verschillen.
+| Stadium | Leeftijd | Kenmerken |
+| 0 | 0 tot 6 jaar | **Pseudolezen**: doen alsof je leest, een verhaal verzinnen of een uit het hoofd geleerd verhaaltje opzeggen. Je eigen naam in hoofdletters herkennen zonder de letters te lezen |
+| 1 | 6 tot 7 jaar | Letters koppelen aan klanken, soms aan woorden (jas, poes, boom, vis) |
+| 2 | 7 tot 8 jaar | Korte tekstjes over herkenbare situaties. Zinnen lopen geleidelijk vlotter |
+| 3 | 8 tot 14 jaar | Lezen wordt een middel, geen doel: lezen om kennis te vergaren. Tekstballonnen in stripboeken worden belangrijk |
+| 4 | 15 tot 18 jaar | Complexe teksten, verschillende standpunten vergelijken |
+| 5 | 18+ | Kennis vergaren, standpunten synthetiseren tot nieuwe inzichten. Snel en efficiënt |
 
 Wie op een laptop typt, oefent minder schrijven en onthoudt vaak minder. Zwakker begrijpend lezen trekt ook andere vakken naar beneden.
 N: Tot stadium 2 leer je lezen. Vanaf stadium 3 lees je om te leren.
-? Lina merkt dat herlezen niet werkt en maakt nu kaartjes. Wat gebruikt ze?
-+ Metageheugen
-x Chunking | Dat is losse dingen groeperen.
-x Metalinguïstisch bewustzijn | Dat is nadenken over taal.
-! Ze stuurt haar manier van onthouden bij.
+? Een kleuter "leest" een verhaal voor dat hij uit het hoofd kent. Welk stadium?
++ Stadium 0, pseudolezen
+x Stadium 1 | Dan koppelt het kind letters aan klanken.
+x Stadium 2 | Dan leest het korte tekstjes echt.
+! Er is nog geen echt lezen.
 ? Een kind van 10 leest een boek om alles over haaien te weten. Welk stadium van Chall?
 + Stadium 3
 x Stadium 2 | Dat zijn korte, alledaagse tekstjes.
@@ -180,111 +362,6 @@ x Sublimatie | Dan doet hij iets maatschappelijk aanvaardbaars met zijn drift.
 x Verschuiving | Dan richt hij het op iemand anders.
 ! Hij toont het tegenovergestelde van wat hij voelt.
 
-# 6 | sociaal | Gezin, vrienden, pesten en spel | 6.3.3, p. 290-294
-K: Vrienden worden belangrijk, en regels ook.
-**Gezin.** Ouders blijven belangrijk, maar niet meer alleen zij. Een scheiding of nieuw samengesteld gezin kan zwaar wegen, omdat het kind ook zijn oude gezin verliest.
-
-**Vrienden.** Het kind kiest ze nu zelf. Op het einde van de lagere school komt de **boezemvriend**: nabijheid, trouw, openheid en exclusiviteit. Populair zijn hangt samen met sociale vaardigheden en problemen kunnen oplossen.
-
-**Pesten.** Meepesten voelt veiliger dan ertegen ingaan. Het slachtoffer kan **aangeleerde hulpeloosheid** krijgen: geloven dat niets nog helpt.
-
-**Cyberpesten** is extra zwaar:
-- anoniem en sporen zijn te wissen
-- ver van het slachtoffer, met likes als beloning
-- het gaat dag en nacht door
-
-**Spel.** **Regelspel** staat centraal: de afspraken volgen hoort erbij. Gewelddadige games zijn zelden de oorzaak van geweld. Die ligt vaker in de context van het kind. Games kunnen zelfs een uitlaatklep zijn.
-
-**Geweten.** De moraal wordt **autonoom**: de bedoeling telt mee.
-N: Aangeleerde hulpeloosheid gaat over opgeven. Aangeleerde rigiditeit is de kritiek op Piaget bij kleuters.
-? Een gepest kind zegt: "Het maakt niet uit wat ik doe, het stopt toch nooit." Wat is dat?
-+ Aangeleerde hulpeloosheid
-x Behoeftedeprivatie | Dat is een behoefte die ontbreekt.
-x Emotionele coping | Dan leert het met het gevoel omgaan.
-! Het gelooft niet meer dat het iets kan veranderen.
-? "Hij brak het per ongeluk, dus het is niet zo erg." Bij welke moraal past dat?
-+ Autonome moraal
-x Heteronome moraal | Dan telt enkel de schade.
-x Preconventionele moraal | Dat is Kohlberg, over straf en beloning.
-! Het kind weegt de bedoeling mee.
-
-# 6 | hersen2 | Hersenen en motoriek van het schoolkind | 6.1.2 en 6.1.3, p. 264-265
-K: De hersenen zijn bijna volgroeid maar blijven plastisch. Stress en onveiligheid schaden ze, stimulatie bouwt ze op.
-**Neurologisch.** Bij het begin van de schoolperiode zijn de hersenen voor het grootste deel volgroeid. Toch stopt de rijping daar niet. De **frontale cortex** (prefrontale cortex, achter het voorhoofd) rijpt nog door. Daar zitten de **executieve functies**: plannen, beslissen, impulscontrole en het sturen van emoties en gedrag.
-- Hersenen zijn in de kindertijd nog erg **plastisch**: nieuwe verbindingen worden snel gelegd. Het kind leert een nieuwe taal, een muziekinstrument of de namen van dinosaurussen veel makkelijker dan een volwassene.
-- **Sociale stimulatie** is naast leervermogen cruciaal. Kinderen die veel positieve sociale interacties krijgen, ontwikkelen hun hersenen beter.
-- **Stress en trauma** hebben een negatieve impact: mishandeling, misbruik of een gevaarlijke thuissituatie zetten het kind in overlevingsmodus (**fight-or-flight**). Dan is er geen energie meer over om te leren, sociale rollen uit te proberen of emoties te controleren. Dit kan leiden tot een emotionele en cognitieve achterstand. Er kan ook **miswiring** optreden: foute hersenverbindingen als gevolg van een onveilige omgeving.
-
-**Motoriek.** Het schoolkind krijgt meer meesterschap over zijn lichaam, zowel op grof- als op fijnmotorisch gebied.
-- **Grof**: bewegingen worden beter dankzij sport, zoals schaatsen, zwemmen, boomklimmen, voetbal en tennis. Reactiesnelheid, snelheid en kracht verbeteren, en er komt coördinatie bij.
-- **Fijn**: het schrijven is belangrijk. Het kind leert lijntjes volgen en netter schrijven. Ook knopen, ritssluitingen en veters worden beheerst. Kinderen die een muziekinstrument bespelen trainen fijne en grove motoriek en gebruiken hun handen onafhankelijk van elkaar.
-- Pianospelen vraagt dat beide hersenhelften tegelijk werken: de pianist leest twee notenbalken tegelijk en bespeelt met elke hand iets anders. Muziekles stimuleert de hersenontwikkeling en leidt tot betere prestaties op cognitieve vaardigheden.
-N: De frontale cortex rijpt het laatst. Hij stuurt plannen, impulsen en emoties.
-? Welk hersengebied rijpt in de schoolleeftijd nog sterk door en stuurt impulscontrole?
-+ De prefrontale cortex
-x De visuele cortex | Die is veel eerder rijp.
-x De hersenstam | Die regelt basisfuncties.
-! Daar zitten de executieve functies.
-? Waarom leert een kind in onveilige thuissituatie vaak minder?
-+ Het zit in overlevingsmodus en heeft geen energie voor leren
-x Het slaapt te weinig | Dat is niet de kern.
-x De hersenen zijn nog te klein | Ze zijn al grotendeels volgroeid.
-! Stress en onveiligheid schaden de hersenontwikkeling.
-
-# 6 | lichaam2 | Risico's, tandwissel en lichaamsbeeld | 6.1.1 en 6.1.3, p. 261-263
-K: Het schoolkind kan veel, maar overschat zichzelf soms. Het krijgt een steeds beter beeld van het eigen lichaam.
-**Motorisch kunnen en risico.** Het schoolkind kan fietsen, skaten, balanceren, springen, klimmen, zwemmen en gooien. Maar het schat soms risico's slecht in. Daarom zijn beschermende maatregelen zoals een **helm** belangrijk bij het fietsen, ook voor volwassenen. Ook met de step of skateboard moeten kinderen zichtbaar zijn in het verkeer. Het kind krijgt meer vrijheid (afspreken met vriendjes, alleen naar school) en moet zelf leren de tijd in het oog te houden.
-
-**Lichaamsverhoudingen.** Lengte en gewicht komen beter in balans. Het kind is vrij slank en groeit gelijkmatig. Het heeft veel energie en kan lang actief zijn.
-
-**Beweging en gezondheid.** Kinderen kunnen veel energie kwijt in spelen en sport. Kinderen hebben van nature veel oxidatie-enzymen, die door beweging worden aangemaakt: hoe meer ze bewegen, hoe meer energie ze krijgen. Toch loopt een groeiend aantal kinderen **obesitas** op (een body mass index boven de 30 bij volwassenen). Het risico ontstaat vaak al vroeger, in de eerste levensperiode. Ongezonde voeding, roken bij de zwangere moeder en weinig beweging spelen een rol. Borstvoeding, gezonde voeding en voldoende beweging helpen. Obese kinderen zijn vaker overgewicht als volwassene, wat een vicieuze cirkel kan worden.
-
-**Chronische aandoeningen** (zoals astma, mucoviscidose, diabetes of een beperking) beperken soms de sport en het spel. Dat kan sociale contacten verminderen.
-
-**Tandwissel.** Melktanden vallen uit en worden door definitieve tanden vervangen, ongeveer van 6 tot 12 jaar. De mondverzorging is belangrijk, want de melktanden bewaren de plaats voor het volwassen gebit.
-
-**Lichaamsschema, lichaamsbeeld en lichaamsidee** (Jaap Kugel):
-- **Lichaamsschema**: het geautomatiseerde gedrag dat je lichaam bestuurt. Je weet zonder erbij na te denken waar je armen en benen zijn, bijvoorbeeld bij lopen, schoppen of ademen.
-- **Lichaamsbeeld**: wat je weet over je lichaam, hoe je lichaam in de ruimte staat en hoe je lichaamsdelen zich tot elkaar verhouden. Je weet waar je hand zit zonder te kijken.
-- **Lichaamsidee**: het idee dat je hebt over je lichaam, hoe je het ziet. Dit is de kennis over hoe je eruitziet en waar je motorisch toe in staat bent: groot, klein, dun, sterk, handig.
-In de schoolperiode ontstaan deze drie. Ze worden vooral belangrijk in de adolescentie en hebben invloed op zelfvertrouwen.
-N: Lichaamsschema gaat automatisch. Lichaamsidee is het beeld dat je van jezelf hebt.
-? Je loopt de trap op zonder naar je voeten te kijken. Welk begrip?
-+ Lichaamsschema
-x Lichaamsidee | Dat gaat over het beeld dat je van je lichaam hebt.
-x Lichaamsbeeld als uiterlijk | Het gaat om geautomatiseerd gedrag.
-! Het lichaamsschema stuurt automatisch de bewegingen.
-? Waarom is een helm belangrijk bij het kind dat fietst?
-+ Het kind schat risico's nog niet altijd goed in
-x Omdat het kind te zwaar is | Dat is geen reden.
-x Omdat het kind nog niet kan fietsen | Het kan wel fietsen.
-! Het kan veel, maar overschat zich soms.
-
-# 6 | vrienden2 | Vrienden, populariteit, pesten en games | 6.3.3, p. 290-293
-K: Het schoolkind kiest vrienden bewuster. Wie sociaal vaardig is, wordt populair. Pesten en gewelddadige games vragen aandacht.
-**Gezin.** Het schoolkind is minder afhankelijk van de ouders, maar nog niet zo losgemaakt als de adolescent. Het brengt meer tijd door met leeftijdsgenoten maar heeft nog veel nood aan de ouders. Nieuwe gezinsvormen (nieuw samengesteld gezin, stief- of halfbroers en -zussen) vragen aanpassing. Een onveilige gezinssituatie, mishandeling of misbruik schaadt de ontwikkeling.
-
-**Vrienden.** In de kleutertijd waren vrienden vooral toevallig: wie naast je zat of dezelfde activiteiten deed. Het schoolkind kiest vrienden op eigenschappen zoals persoonlijkheid en vertrouwen. Het vriendenclubje beslist wie erbij hoort (soms met een eigen kamp of boomhut). Vanaf ongeveer 11 jaar wordt psychische nabijheid belangrijk: openheid, loyaliteit en exclusiviteit.
-
-**Populariteit.** Kinderen die **sociaal vaardig** zijn, zijn populair. Ze beschikken over **sociale probleemoplossing**, empathie en volgen goede sociale normen. Ze lossen conflicten op een manier op waar iedereen zich goed bij voelt. Soms krijgen kinderen met negatief gedrag, zoals stoer doen of risicovol gedrag, ook een bepaalde status.
-
-**Pesten en cyberpesten.** Pesten begint in de lagere school. Kinderen die niet aan bepaalde normen voldoen (kleur, afkomst, sociale status, sociale vaardigheden) worden gepest. Het slachtoffer voelt zich hulpeloos: **aangeleerde hulpeloosheid**, een psychologische toestand waarin het kind denkt dat niets helpt. Het kind kan zich schuldig, gefrustreerd of zwak voelen. Cyberpesten is erger: chatgroepen en apps maken het mogelijk om pestgedrag publiek te verspreiden, 24 uur per dag, zelfs anoniem. Het kan zeer ernstige gevolgen hebben. Pesters beseffen vaak niet hoeveel schade ze aanrichten.
-
-**Spel en geweten.** Spel krijgt meer **regels** (**regelspel**): puzzels, samenwerken, competitie, behendigheid. Het schoolkind kan morele regels toepassen en rekening houden met intenties: de **autonome moraal**. De normen worden minder klakkeloos van ouders overgenomen.
-
-**Games.** Gewelddadige games, zoals first person shooters, kunnen bezorgdheid wekken. Er is geen duidelijk bewijs dat gamen op zichzelf leidt tot geweld. Maar kinderen die al agressief zijn, kunnen zich erin laten meeslepen. Games kunnen ook een uitlaatklep zijn. Ouders moeten het onderscheid tussen spel en realiteit blijven bespreken.
-N: Aangeleerde hulpeloosheid: het gevoel dat niets helpt, ontstaat door herhaalde negatieve ervaringen.
-? Een gepest kind denkt dat niets uithaalt en doet geen poging meer. Welk begrip?
-+ Aangeleerde hulpeloosheid
-x Reactievorming | Dat is een afweermechanisme van Freud.
-x Parallelspel | Dat is een spelvorm.
-! Door herhaalde ervaringen verwacht het kind geen verandering meer.
-? Wat kenmerkt populaire schoolkinderen volgens het boek?
-+ Sociale vaardigheden en empathie
-x Stoer gedrag | Dat geeft soms status, maar is geen kenmerk van populariteit.
-x Mooie kleren | Dat staat er niet.
-! Ze lossen conflicten goed op en voelen aan wat een ander nodig heeft.
-
 # 6 | latentie | Latentiefase, vlijt en omgaan met gevoelens | 6.3.1 en 6.3.2, p. 284-288
 K: In de latentiefase gaat de energie naar leren. Het schoolkind leert omgaan met gevoelens en bouwt een realistischer zelfbeeld.
 **Freud.** De stormachtige driften van de vroegere fasen liggen nu "op slot" (latent). Het kind kanaliseert zijn energie naar leren en sociale relaties. De **verdedigingsmechanismen** helpen hem met innerlijke conflicten omgaan:
@@ -314,3 +391,56 @@ x Reactievorming | Dat is een afweermechanisme.
 x Initiatief versus schuldgevoel | Dat hoort bij de kleuter.
 x Identiteit versus identiteitsverwarring | Dat hoort bij de adolescent.
 ! Het kind wil bekwaam zijn in school en spel.
+
+# 6 | sociaal | Gezin, vrienden, pesten en spel | 6.3.3, p. 290-294
+K: Vrienden worden belangrijk, en regels ook.
+**Gezin.** Ouders blijven belangrijk, maar niet meer alleen zij. Een scheiding of nieuw samengesteld gezin kan zwaar wegen, omdat het kind ook zijn oude gezin verliest.
+
+**Vrienden.** Het kind kiest ze nu zelf. Op het einde van de lagere school komt de **boezemvriend**: nabijheid, trouw, openheid en exclusiviteit. Populair zijn hangt samen met sociale vaardigheden en problemen kunnen oplossen.
+
+**Pesten.** Meepesten voelt veiliger dan ertegen ingaan. Het slachtoffer kan **aangeleerde hulpeloosheid** krijgen: geloven dat niets nog helpt.
+
+**Cyberpesten** is extra zwaar:
+- anoniem en sporen zijn te wissen
+- ver van het slachtoffer, met likes als beloning
+- het gaat dag en nacht door
+
+**Spel.** **Regelspel** staat centraal: de afspraken volgen hoort erbij. Gewelddadige games zijn zelden de oorzaak van geweld. Die ligt vaker in de context van het kind. Games kunnen zelfs een uitlaatklep zijn.
+
+**Geweten.** De moraal wordt **autonoom**: de bedoeling telt mee.
+N: Aangeleerde hulpeloosheid gaat over opgeven. Aangeleerde rigiditeit is de kritiek op Piaget bij kleuters.
+? Een gepest kind zegt: "Het maakt niet uit wat ik doe, het stopt toch nooit." Wat is dat?
++ Aangeleerde hulpeloosheid
+x Behoeftedeprivatie | Dat is een behoefte die ontbreekt.
+x Emotionele coping | Dan leert het met het gevoel omgaan.
+! Het gelooft niet meer dat het iets kan veranderen.
+? "Hij brak het per ongeluk, dus het is niet zo erg." Bij welke moraal past dat?
++ Autonome moraal
+x Heteronome moraal | Dan telt enkel de schade.
+x Preconventionele moraal | Dat is Kohlberg, over straf en beloning.
+! Het kind weegt de bedoeling mee.
+
+# 6 | vrienden2 | Vrienden, populariteit, pesten en games | 6.3.3, p. 290-293
+K: Het schoolkind kiest vrienden bewuster. Wie sociaal vaardig is, wordt populair. Pesten en gewelddadige games vragen aandacht.
+**Gezin.** Het schoolkind is minder afhankelijk van de ouders, maar nog niet zo losgemaakt als de adolescent. Het brengt meer tijd door met leeftijdsgenoten maar heeft nog veel nood aan de ouders. Nieuwe gezinsvormen (nieuw samengesteld gezin, stief- of halfbroers en -zussen) vragen aanpassing. Een onveilige gezinssituatie, mishandeling of misbruik schaadt de ontwikkeling.
+
+**Vrienden.** In de kleutertijd waren vrienden vooral toevallig: wie naast je zat of dezelfde activiteiten deed. Het schoolkind kiest vrienden op eigenschappen zoals persoonlijkheid en vertrouwen. Het vriendenclubje beslist wie erbij hoort (soms met een eigen kamp of boomhut). Vanaf ongeveer 11 jaar wordt psychische nabijheid belangrijk: openheid, loyaliteit en exclusiviteit.
+
+**Populariteit.** Kinderen die **sociaal vaardig** zijn, zijn populair. Ze beschikken over **sociale probleemoplossing**, empathie en volgen goede sociale normen. Ze lossen conflicten op een manier op waar iedereen zich goed bij voelt. Soms krijgen kinderen met negatief gedrag, zoals stoer doen of risicovol gedrag, ook een bepaalde status.
+
+**Pesten en cyberpesten.** Pesten begint in de lagere school. Kinderen die niet aan bepaalde normen voldoen (kleur, afkomst, sociale status, sociale vaardigheden) worden gepest. Het slachtoffer voelt zich hulpeloos: **aangeleerde hulpeloosheid**, een psychologische toestand waarin het kind denkt dat niets helpt. Het kind kan zich schuldig, gefrustreerd of zwak voelen. Cyberpesten is erger: chatgroepen en apps maken het mogelijk om pestgedrag publiek te verspreiden, 24 uur per dag, zelfs anoniem. Het kan zeer ernstige gevolgen hebben. Pesters beseffen vaak niet hoeveel schade ze aanrichten.
+
+**Spel en geweten.** Spel krijgt meer **regels** (**regelspel**): puzzels, samenwerken, competitie, behendigheid. Het schoolkind kan morele regels toepassen en rekening houden met intenties: de **autonome moraal**. De normen worden minder klakkeloos van ouders overgenomen.
+
+**Games.** Gewelddadige games, zoals first person shooters, kunnen bezorgdheid wekken. Er is geen duidelijk bewijs dat gamen op zichzelf leidt tot geweld. Maar kinderen die al agressief zijn, kunnen zich erin laten meeslepen. Games kunnen ook een uitlaatklep zijn. Ouders moeten het onderscheid tussen spel en realiteit blijven bespreken.
+N: Aangeleerde hulpeloosheid: het gevoel dat niets helpt, ontstaat door herhaalde negatieve ervaringen.
+? Een gepest kind denkt dat niets uithaalt en doet geen poging meer. Welk begrip?
++ Aangeleerde hulpeloosheid
+x Reactievorming | Dat is een afweermechanisme van Freud.
+x Parallelspel | Dat is een spelvorm.
+! Door herhaalde ervaringen verwacht het kind geen verandering meer.
+? Wat kenmerkt populaire schoolkinderen volgens het boek?
++ Sociale vaardigheden en empathie
+x Stoer gedrag | Dat geeft soms status, maar is geen kenmerk van populariteit.
+x Mooie kleren | Dat staat er niet.
+! Ze lossen conflicten goed op en voelen aan wat een ander nodig heeft.
