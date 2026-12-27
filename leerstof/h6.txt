@@ -26,7 +26,7 @@ x Verbondenheid | Dat gaat over erbij horen.
 K: Het kind wordt sterker en handiger, maar schat gevaar nog slecht in.
 **Lichaam.** Meer spieren, steviger botten, tandenwissel en veel energie door **oxidatie-enzymen**. Ongeveer 8% heeft obesitas, vaak met een oorzaak die vroeger ligt.
 
-**Kugel: drie delen van het lichaamsschema**
+**Kugel: drie begrippen over het lichaam**
 | Begrip | Kern | Voorbeeld |
 | Lichaamsbesef | Weten | Mijn arm hangt achter mijn rug |
 | Lichaamsidee | Oordelen | Ik ben te klein, ik ben goed in voetbal |
@@ -58,32 +58,34 @@ K: Het schoolkind kan veel, maar overschat zichzelf soms. Het krijgt een steeds 
 
 **Lichaamsverhoudingen.** Lengte en gewicht komen beter in balans. Het kind is vrij slank en groeit gelijkmatig. Het heeft veel energie en kan lang actief zijn.
 
-**Beweging en gezondheid.** Kinderen kunnen veel energie kwijt in spelen en sport. Kinderen hebben van nature veel oxidatie-enzymen, die door beweging worden aangemaakt: hoe meer ze bewegen, hoe meer energie ze krijgen. Toch loopt een groeiend aantal kinderen **obesitas** op (een body mass index boven de 30 bij volwassenen). Het risico ontstaat vaak al vroeger, in de eerste levensperiode. Ongezonde voeding, roken bij de zwangere moeder en weinig beweging spelen een rol. Borstvoeding, gezonde voeding en voldoende beweging helpen. Obese kinderen zijn vaker overgewicht als volwassene, wat een vicieuze cirkel kan worden.
+**Beweging en gezondheid.** Kinderen kunnen veel energie kwijt in spelen en sport. Kinderen hebben van nature veel **oxidatie-enzymen**: eiwitten die door de spieren worden aangemaakt en zuurstof, suikers en vetten omzetten in energie. Hoe meer je beweegt, hoe meer enzymen je aanmaakt. Kinderen herstellen daardoor snel, ongeveer zoals marathonlopers in topconditie. Toch loopt een groeiend aantal kinderen **obesitas** op (een body mass index boven de 30 bij volwassenen). Volgens kinderarts **Inge Gies** (obesitaskliniek UZ Brussel) speelt het risico al in de eerste 1.000 levensdagen, van de conceptie tot het tweede levensjaar. Ongezonde voeding en roken bij de zwangere moeder, te weinig borstvoeding en het kind te vaak in de buggy zetten spelen mee. Borstvoeding, gezonde voeding en voldoende beweging helpen. Ook ouders die vaker overgewicht hebben, verhogen de kans. Obese kinderen zijn vaker overgewicht als volwassene, wat een vicieuze cirkel kan worden.
 
-**Chronische aandoeningen** (zoals astma, mucoviscidose, diabetes of een beperking) beperken soms de sport en het spel. Dat kan sociale contacten verminderen.
+**Chronische aandoeningen** (zoals skeletafwijkingen, spierziekten, astma, mucoviscidose, schildklieraandoeningen of diabetes) beperken soms de sport en het spel. Dat kan sociale contacten verminderen.
 
 **Tandwissel.** Melktanden vallen uit en worden door definitieve tanden vervangen, ongeveer van 6 tot 12 jaar. De mondverzorging is belangrijk, want de melktanden bewaren de plaats voor het volwassen gebit.
 
-**Lichaamsschema, lichaamsbeeld en lichaamsidee** (Jaap Kugel):
-- **Lichaamsschema**: het geautomatiseerde gedrag dat je lichaam bestuurt. Je weet zonder erbij na te denken waar je armen en benen zijn, bijvoorbeeld bij lopen, schoppen of ademen.
-- **Lichaamsbeeld**: wat je weet over je lichaam, hoe je lichaam in de ruimte staat en hoe je lichaamsdelen zich tot elkaar verhouden. Je weet waar je hand zit zonder te kijken.
-- **Lichaamsidee**: het idee dat je hebt over je lichaam, hoe je het ziet. Dit is de kennis over hoe je eruitziet en waar je motorisch toe in staat bent: groot, klein, dun, sterk, handig.
-In de schoolperiode ontstaan deze drie. Ze worden vooral belangrijk in de adolescentie en hebben invloed op zelfvertrouwen.
-N: Lichaamsschema gaat automatisch. Lichaamsidee is het beeld dat je van jezelf hebt.
-? Je loopt de trap op zonder naar je voeten te kijken. Welk begrip?
-+ Lichaamsschema
+**Kugel: besef, idee en plan.** De Nederlandse orthopedagoog en leraar lichamelijke opvoeding **Jaap Kugel** onderscheidt drie dingen die in de kindertijd vrij solide worden:
+| Begrip | Wat? | Voorbeeld |
+| **Lichaamsbesef** | De kennis over je lichaam in de ruimte: waar staan je lichaamsdelen en hoe staan ze tegenover elkaar | Je weet zonder in de spiegel te kijken hoe je hoofd, romp en ledematen staan |
+| **Lichaamsidee** | Het beeld dat je hebt van hoe je eruitziet en wat je motorisch kan | Ik ben klein of groot, dun of stoer, handig of onhandig. Goed in tennis of slecht in lopen |
+| **Lichaamsplan** | Het georganiseerde geheel van sensorische en motorische structuren dat je geautomatiseerde gedrag bepaalt | Lopen, schoppen, fietsen, ademen en kauwen zonder erbij na te denken |
+
+In de schooltijd ontstaan deze drie. Het lichaamsidee wordt vooral in de adolescentie een issue en kan het zelfvertrouwen aantasten of een aanleiding worden tot pestgedrag.
+N: Besef is weten waar je lichaam staat. Idee is hoe je jezelf ziet. Plan is automatisch bewegen.
+? Je loopt de trap op zonder naar je voeten te kijken. Welk begrip van Kugel?
++ Lichaamsplan
 x Lichaamsidee | Dat gaat over het beeld dat je van je lichaam hebt.
-x Lichaamsbeeld als uiterlijk | Het gaat om geautomatiseerd gedrag.
-! Het lichaamsschema stuurt automatisch de bewegingen.
-? Waarom is een helm belangrijk bij het kind dat fietst?
-+ Het kind schat risico's nog niet altijd goed in
-x Omdat het kind te zwaar is | Dat is geen reden.
-x Omdat het kind nog niet kan fietsen | Het kan wel fietsen.
-! Het kan veel, maar overschat zich soms.
+x Lichaamsbesef | Dat gaat over weten waar je lichaamsdelen staan.
+! Het is geautomatiseerd gedrag, zonder erbij na te denken.
+? Een meisje denkt dat ze veel te klein en onhandig is voor basketbal. Welk begrip?
++ Lichaamsidee
+x Lichaamsplan | Dat zijn automatische bewegingen.
+x Lichaamsbesef | Dat is kennis over de stand van je lichaamsdelen.
+! Het gaat over het beeld dat ze heeft van hoe ze eruitziet en wat ze kan.
 
 # 6 | hersen2 | Hersenen van het schoolkind | 6.1.2, p. 264-265
 K: De hersenen zijn bijna volgroeid maar blijven plastisch. Stress en onveiligheid schaden ze, stimulatie bouwt ze op.
-**Neurologisch.** Bij het begin van de schoolperiode zijn de hersenen voor het grootste deel volgroeid. Toch stopt de rijping daar niet. De **frontale cortex** (prefrontale cortex, achter het voorhoofd) rijpt nog door. Daar zitten de **executieve functies**: plannen, beslissen, impulscontrole en het sturen van emoties en gedrag.
+**Neurologisch.** Bij het begin van de schoolperiode zijn de hersenen voor het overgrote deel volgroeid: sommige studies spreken van 90% op 5 jaar. De basisstructuren voor zintuigen en waarneming zijn al klaar. Gebieden voor emoties, geheugen en oordelen en beslissen worden nog verder gevormd. Toch stopt de rijping daar niet. De **frontale cortex** (prefrontale cortex, achter het voorhoofd) rijpt nog door. Daar zitten de **executieve functies**: plannen, beslissen, impulscontrole en het sturen van emoties en gedrag.
 - Hersenen zijn in de kindertijd nog erg **plastisch**: nieuwe verbindingen worden snel gelegd. Het kind leert een nieuwe taal, een muziekinstrument of de namen van dinosaurussen veel makkelijker dan een volwassene.
 - **Sociale stimulatie** is naast leervermogen cruciaal. Kinderen die veel positieve sociale interacties krijgen, ontwikkelen hun hersenen beter.
 - **Stress en trauma** hebben een negatieve impact: mishandeling, misbruik of een gevaarlijke thuissituatie zetten het kind in overlevingsmodus (**fight-or-flight**). Dan is er geen energie meer over om te leren, sociale rollen uit te proberen of emoties te controleren. Dit kan leiden tot een emotionele en cognitieve achterstand. Er kan ook **miswiring** optreden: foute hersenverbindingen als gevolg van een onveilige omgeving.
@@ -306,7 +308,7 @@ x Zijn kinderamnesie is nog niet voorbij | Die is net voorbij.
 x Zijn hersenen zijn volgroeid | Ze blijven plastisch.
 ! Bestaande kennis dient als kapstok.
 
-# 6 | lezen | Lezen en schrijven volgens Chall | 6.2.3, p. 280-284
+# 6 | lezen | Lezen volgens Chall | 6.2.3, p. 280-281
 K: Lezen verloopt in zes stadia, van pseudolezen tot snel en efficiënt lezen.
 Lezen en schrijven vormen samen met rekenen de belangrijkste vaardigheden in de eerste jaren van de basisschool. **Jeanne Chall** onderscheidt zes stadia. Het is een westerse kijk en de leeftijden verschillen.
 | Stadium | Leeftijd | Kenmerken |
@@ -317,7 +319,6 @@ Lezen en schrijven vormen samen met rekenen de belangrijkste vaardigheden in de 
 | 4 | 15 tot 18 jaar | Complexe teksten, verschillende standpunten vergelijken |
 | 5 | 18+ | Kennis vergaren, standpunten synthetiseren tot nieuwe inzichten. Snel en efficiënt |
 
-Wie op een laptop typt, oefent minder schrijven en onthoudt vaak minder. Zwakker begrijpend lezen trekt ook andere vakken naar beneden.
 N: Tot stadium 2 leer je lezen. Vanaf stadium 3 lees je om te leren.
 ? Een kleuter "leest" een verhaal voor dat hij uit het hoofd kent. Welk stadium?
 + Stadium 0, pseudolezen
@@ -329,6 +330,39 @@ x Stadium 2 | Dan leest het korte tekstjes echt.
 x Stadium 2 | Dat zijn korte, alledaagse tekstjes.
 x Stadium 4 | Dat zijn complexe teksten vanaf 15 jaar.
 ! Lezen is hier een middel.
+
+# 6 | schrijven | Schrijven, rekenen en schoolniveau | 6.2.3, p. 282-283
+K: Schrijven is moeilijker dan lezen, en taalbegrip is de basis van alle schoolse vaardigheden.
+**Schrijven** hangt samen met lezen, maar vraagt andere vaardigheden. Naast de motoriek (leesbaar handschrift, op of tussen de lijntjes) moet je gedachten of gesproken woorden omzetten in schrift. Dat is moeilijker dan letters herkennen en samenvoegen, zoals een vreemde taal begrijpen makkelijker is dan ze spreken.
+
+**Laptop of pen en papier?** Typen gaat sneller, want de letters volgen bijna tegelijk op elkaar. Maar studies tonen dat notities met pen en papier tot een betere verwerking leiden:
+- Je hebt meer tijd om de woorden bewust te laten binnendringen.
+- Door het trage schrijven moet je kiezen wat je noteert, en dat vraagt een diepere inhoudelijke verwerking.
+- Je onthoudt beter en merkt sneller wat je niet begrepen hebt, zodat je verduidelijking kan vragen.
+
+Laptopgebruik kan de leesvaardigheid ook ondermijnen. Daarom verbande de Zweedse overheid in september 2023 de laptops uit de klaslokalen en koos weer voor pen en papier.
+
+**Rekenen.** In het eerste leerjaar gaat het om cijfers, getallen en eenvoudige sommen. Daarna volgen vermenigvuldigen, de tafels en op het einde staartdelingen en complexe vraagstukken. Het moet wel nog aanschouwelijk blijven: natuurlijke getallen en concrete zaken die het kind zich kan voorstellen, zoals een koffiemengsel. Ook hier is taalbegrip nodig voor woorden als meer, minder, gram, kilo of minstens.
+
+**Taalbegrip is de basis.** Het is de eerste voorwaarde voor lezen, schrijven en rekenen.
+
+**Achteruitgang van het schoolniveau** in Vlaanderen en Nederland. In 2017-2018 behaalden 2.620 Vlaamse kinderen het getuigschrift lager onderwijs niet, in 2022-2023 al 4.843. Mogelijke oorzaken:
+- minder boeken thuis en ouders die minder stimuleren om te lezen
+- meer kinderen met een andere thuistaal, wat instructies en leerstof moeilijker maakt
+- een lagere intrinsieke motivatie door slechte resultaten
+
+**Begrijpend lezen**: de essentie en de kernboodschap uit een tekst halen. Het scoort in Vlaanderen beduidend lager dan luisteren en taalbeschouwing. Wie dat niet kan, heeft ook hinder bij andere vakken.
+N: Schrijven vraagt motoriek én het omzetten van gedachten in schrift. Lezen is enkel herkennen.
+? Waarom onthoud je volgens het boek meer als je met pen en papier noteert dan als je typt?
++ Het trage schrijven dwingt je om te kiezen en dieper te verwerken
+x Je hebt dan meer tijd om foutloos te typen | Het gaat om het verwerken, niet om foutloos typen.
+x Je schrijft elke letter na afloop over | Dat is niet de uitleg van het boek.
+! Door te kiezen wat je noteert, verwerk je de inhoud dieper.
+? Wat verstaat het boek onder begrijpend lezen?
++ De essentie en kernboodschap uit een tekst halen
+x Vlot en foutloos hardop lezen | Dat gaat over technisch lezen.
+x Elk woord in een tekst kunnen spellen | Dat gaat over spelling.
+! Het gaat om begrijpen waarover de tekst echt gaat.
 
 # 6 | zelfbeeld | Gevoel en zelfbeeld | 6.3.1 en 6.3.2, p. 284-290
 K: Het kind vergelijkt zich met anderen en leert omgaan met gemengde gevoelens.
