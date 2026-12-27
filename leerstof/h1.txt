@@ -1,66 +1,202 @@
-# 1 | wat | Wat is levenslooppsychologie? | 1.1 en 1.2.1 tot 1.2.2
-K: Dit vak bestudeert hoe een mens normaal verandert, van conceptie tot overlijden.
-Levenslooppsychologie kijkt naar **normale** ontwikkeling, dus niet naar stoornissen. Ze volgt verschillende domeinen tegelijk: lichaam, motoriek, hersenen, denken, moraal, gevoel en sociaal leven.
+# 1 | wat | Wat is levenslooppsychologie? | 1.1, p. 23-25
+K: De wetenschappelijke studie van hoe het normale functioneren en gedrag van een individu evolueert, een leven lang.
+De definitie telt zes woorden die er echt toe doen:
+| Woord | Wat bedoelt het boek? |
+| Wetenschappelijk | Een menswetenschap, geen exacte wetenschap. Je bestudeert gedrag zo objectief, gestructureerd en gestandaardiseerd mogelijk |
+| Individu | Het gaat om de persoon. Culturen horen bij de antropologie, maatschappelijke trends bij de sociologie, de markt bij de economie |
+| Functioneren | Functies zoals waarnemen, geheugen, leren, emoties en denken, maar ook biologische en motorische kenmerken |
+| Normaal | Hoe de gemiddelde persoon evolueert. Stoornissen komen maar uitzonderlijk aan bod |
+| Evolutie | Groei, maar ook achteruitgang. Die begint al in de volwassenheid |
+| Leven | Van de bevruchting tot op hoge leeftijd. Ontwikkeling stopt niet na de adolescentie |
 
-Ze heeft twee opdrachten:
-- **Beschrijven** (descriptief): wat gebeurt er, waar, wanneer en hoe? Zo kan je nagaan of een kind zich ontwikkelt zoals verwacht.
-- **Verklaren**: waarom gebeurt het? Daarvoor zoek je verbanden, bijvoorbeeld met correlaties.
+**Ontwikkelingstaak**: wat iemand op een bepaalde leeftijd zou moeten kunnen of bereikt hebben.
 
-Een **ontwikkelingstaak** is iets wat je op een bepaalde leeftijd zou moeten kunnen of bereikt hebben. Je gebruikt ze als meetlat.
+**Geen exacte wetenschap.** Theorieën kloppen niet altijd en niet voor iedereen. Daarom moet je als hulpverlener je eigen hypotheses blijven bevragen en bijsturen.
 
-Je kan op twee manieren naar mensen kijken:
-| Nomothetisch | Idiografisch |
-| Grote groep | Eén persoon |
-| Je zoekt een algemene regel die voor iedereen geldt | Je beschrijft één individuele evolutie in de diepte |
+**Levenslooppsychologie of ontwikkelingspsychologie?** De termen zijn bijna inwisselbaar. "Levensloop" benadrukt dat het een leven lang doorgaat.
 
+**Alles hangt samen.** De domeinen (biologisch, motorisch, cognitief, moreel, affectief en sociaal) beïnvloeden elkaar. Hormonen werken in op emoties, en beter leren denken verandert ook je relaties en je moreel oordeel.
+N: Evolutie betekent hier niet enkel vooruitgang. Ook achteruitgang hoort erbij.
+? Een onderzoeker bekijkt hoe jongerenculturen in Vlaanderen veranderen. Waarom is dat geen levenslooppsychologie?
++ Het gaat niet over het individu
+x Het gaat niet over een exacte wetenschap | Dat is levenslooppsychologie ook niet.
+x Het gaat over jongeren en niet over het hele leven | Ook één levensfase kan je bestuderen.
+! Culturen en subculturen horen bij de antropologie.
+? Een kind van 6 zou stilaan moeten kunnen leren lezen. Hoe noemt het boek zo'n verwachting?
++ Een ontwikkelingstaak
+x Een ontwikkelingsdeterminant | Dat is een factor die de ontwikkeling beïnvloedt.
+x Een kritische periode | Dat is het tijdvenster waarin je iets het best leert.
+! Het is wat iemand op een bepaalde leeftijd zou moeten kunnen.
+
+# 1 | kijken | Beschrijven, verklaren en twee manieren van kijken | 1.2.1 en 1.2.2, p. 26-27
+K: Eerst beschrijf je wat er gebeurt, dan zoek je waarom. Je kan kijken naar iedereen of naar één persoon.
+| | Descriptief (beschrijven) | Verklarend |
+| Vragen | Wat, waar, wanneer, hoe? | Waarom? |
+| Methode | Observatie en meting | Statistiek en correlationele studies |
+| Nut | Nagaan of iemand op het verwachte niveau zit, voor diagnose, remediëring of begeleiding | Ontwikkeling sturen, afremmen, versterken of voorspellen |
+
+Levenslooppsychologie doet beide, maar beschrijft eerst en vooral.
+
+| | Nomothetisch | Idiografisch |
+| Grieks | nomos = wet | idios = eigen |
+| Wat? | Algemene wetmatigheden | De eigenheid van één individu |
+| Waar? | Vooral in de wetenschap | Vooral in de praktijk, bij een hulpvraag |
+
+**Voor jou als begeleider**: je hebt beide nodig. De algemene kennis zegt wat je kan verwachten, maar je helpt altijd één bepaalde persoon.
 N: Een correlatie toont dat twee dingen samen voorkomen. Ze bewijst niet dat het ene het andere veroorzaakt.
-? Een onderzoeker volgt één meisje heel gedetailleerd in haar taalontwikkeling. Wat is dit?
-+ Idiografisch onderzoek
-x Nomothetisch onderzoek | Dat zoekt een algemene regel bij een grote groep.
-x Transversaal onderzoek | Dat vergelijkt verschillende leeftijdsgroepen op één moment.
-! Het gaat over één persoon in de diepte.
-? "Waarom gaan kinderen rond die leeftijd liegen?" Bij welke opdracht hoort die vraag?
-+ Verklaren
-x Beschrijven | Beschrijven vraagt wat, waar, wanneer en hoe.
-x Normeren | Dat is geen van de twee opdrachten.
+? Een begeleider brengt de unieke ontwikkeling van Noor in kaart om haar hulpvraag te beantwoorden. Welke kijk is dat?
++ De idiografische kijk
+x De nomothetische kijk | Die zoekt algemene wetmatigheden.
+x De discontinue kijk | Die deelt het leven op in fasen.
+! Het gaat om de eigenheid van één persoon.
+? "Waarom gaan kinderen rond die leeftijd liegen?" Bij welk soort theorie hoort die vraag?
++ Een verklarende theorie
+x Een descriptieve theorie | Die vraagt wat, waar, wanneer en hoe.
+x Een idiografische theorie | Dat gaat over de eigenheid van één persoon.
 ! Een waarom-vraag hoort bij verklaren.
 
-# 1 | principes | Hoe verloopt ontwikkeling? | 1.2.3 tot 1.2.7
-K: Ontwikkeling wordt fijner, beter afgestemd en complexer, onder invloed van aanleg en omgeving.
-Drie principes komen steeds terug:
-- **Verfijning (differentiatie)**: iets wat je al kan, wordt preciezer. Van krassen naar een net handschrift.
-- **Samenwerking (integratie)**: functies raken op elkaar afgestemd. Oog en hand werken samen.
-- **Organisatie**: er ontstaat iets nieuws en complexers, zoals het combinatorisch denken van een adolescent.
+# 1 | principes | Verfijning, samenwerking en organisatie | 1.2.3, p. 27-28
+K: Drie processen maken ons functioneren beter: het wordt preciezer, beter afgestemd en complexer.
+| Proces | Wat? | Voorbeelden |
+| **Verfijning** (differentiatie) | Een functie wordt preciezer of genuanceerder | Van grove naar fijne motoriek, een netter handschrift, van een paar emoties naar veel emoties |
+| **Samenwerking** (integratie) | Functies raken op elkaar afgestemd | Oog-handcoördinatie vanaf ongeveer een half jaar, leren lopen (spieren en evenwicht) |
+| **Complexere organisatie** | Gedrag en denken bereiken een hoger niveau | Tekenen met perspectief, combinatorisch denken in de adolescentie |
 
-Het kan ook omgekeerd: vaardigheden gaan achteruit.
-
-**Nature en nurture.** Nature is je aanleg, nurture is je omgeving. Ze wegen ongeveer even zwaar, elk tussen 40 en 60%, en ze beïnvloeden elkaar voortdurend.
-
-**Determinanten** zijn factoren die je ontwikkeling beïnvloeden:
-| Soort | Wie treft het? | Voorbeeld |
-| Leeftijdsgebonden | Iedereen rond die leeftijd | Hormonen in de puberteit |
-| Historisch | Een generatie in een bepaalde periode | De coronacrisis |
-| Sociocultureel | Iedereen in die maatschappij | Sociale media, AI |
-| Niet-normatief | Jou persoonlijk | Een moeder die rookte tijdens de zwangerschap |
-
-De eerste drie zijn **normatief**: ze treffen een hele groep. Daarnaast speelt ook je eigen keuze mee: **zelfbepaling**.
-
-**Gevoelige periode.** Sommige dingen leer je het makkelijkst binnen een bepaald tijdvenster, zoals praten. Vroeger zei men "kritische periode", maar dat klinkt te absoluut. Te vroeg beginnen werkt ook niet: het geeft frustratie als de hersenen er nog niet klaar voor zijn.
-
-**Neuroplasticiteit.** Hersenen kunnen zich aanpassen na schade. Een ander gebied neemt de taak over, of een ander zintuig wordt sterker. Hoe jonger, hoe beter dat lukt.
-
-**Continu of discontinu?** In werkelijkheid verandert een mens geleidelijk (continu). Toch beschrijven we het in sprongen of stadia (discontinu), omdat dat overzichtelijker is. De grenzen tussen de fasen zijn afspraken: ze verschillen per persoon, verschuiven in de tijd en zijn erg westers.
+**Later kan het terugvallen.** In de ouderdom kan de verfijning afnemen (beverige motoriek), de samenwerking trager worden (reflexen, autorijden) en de organisatie stroever lopen (lichte daling van de vloeiende intelligentie).
 N: Differentiatie is één vaardigheid die fijner wordt. Integratie is het samenwerken van meerdere vaardigheden.
-? Een kleuter leert kijken en grijpen tegelijk gebruiken om een bal te vangen. Welk principe zie je?
+? Een kleuter leert kijken en grijpen tegelijk gebruiken om een bal te vangen. Welk proces zie je?
 + Samenwerking (integratie)
 x Verfijning (differentiatie) | Daar wordt één vaardigheid preciezer.
-x Achteruitgang (sublimatie) | Er gaat niets achteruit.
+x Complexere organisatie | Dat gaat over een hoger en complexer niveau.
 ! Twee functies worden op elkaar afgestemd.
+? Een baby toont eerst enkel tevredenheid of onvrede, en later ook blijdschap, angst en woede. Welk proces is dat?
++ Verfijning (differentiatie)
+x Samenwerking (integratie) | Dan stemmen verschillende functies zich op elkaar af.
+x Neuroplasticiteit | Dat is het herstelvermogen van de hersenen.
+! De emoties worden genuanceerder.
+
+# 1 | nature | Nature, nurture en determinanten | 1.2.4, p. 28-31
+K: Aanleg en omgeving werken samen en versterken elkaar. Daarnaast maak je ook eigen keuzes.
+| | Nature | Nurture |
+| Idee | Je persoonlijkheid en vaardigheden zijn geërfd | Alles is verworven door ervaring, leren en opvoeding |
+| Rol van de omgeving | Schept hoogstens de voorwaarden voor de rijping (maturatie) | Bepaalt alles |
+| Wie? | Darwin gaat enigszins die richting uit | Empiristen (17de eeuw) en het **behaviorisme** |
+
+**Tabula rasa**: volgens de empiristen word je geboren als een onbeschreven blad, dat door ervaring gevuld wordt. De behaviorist **Watson** beweerde dat hij van gelijk welk gezond kind gelijk welke specialist kon maken, los van aanleg.
+
+**Vandaag** kiest bijna niemand nog één kamp. Aanleg en milieu wegen allebei zwaar door en beïnvloeden elkaar: **interactie-effecten**. Muzikale ouders geven misschien talent door, maar ook instrumenten, passie en muziekles.
+
+**Ontwikkelingsdeterminanten** zijn factoren die je ontwikkeling mee richting geven.
+| Soort | Wie ondergaat het? | Voorbeeld |
+| Normatief, leeftijdsgebonden | Iedereen, door biologische rijping | Hersenrijping, hormonen in de puberteit, **primaire veroudering** |
+| Normatief, sociocultureel | Iedereen in die maatschappij | Smartphones en gamen |
+| Normatief, historisch | Wie in die tijd opgroeit | De coronacrisis |
+| Niet-normatief | Jij persoonlijk | Roken tijdens de zwangerschap, je school, een echtscheiding, een warm gezin, grotendeels ook **secundaire veroudering** |
+
+**Zelfbepaling** is ook een niet-normatieve determinant. De mens is een "actieve onderhandelaar" met zijn afkomst en omgeving. Het voorbeeld in het boek is Dimitri Verhulst, die uit een volks milieu kwam zonder aandacht voor literatuur en toch schrijver werd. Zelfbepaling geeft vrijheid, maar ook verantwoordelijkheid.
+N: Normatief betekent dat een hele groep het ondergaat. Het betekent niet dat het "de norm" of goed is.
 ? Een generatie kinderen miste maanden school door een pandemie. Welke determinant is dat?
-+ Historische determinant
-x Leeftijdsgebonden determinant | Die hangt aan een leeftijd, niet aan een periode in de geschiedenis.
-x Niet-normatieve determinant | Die treft één persoon, niet een hele groep.
-! Een gebeurtenis in een bepaalde periode treft een hele generatie.
++ Een historische determinant
+x Een leeftijdsgebonden determinant | Die hangt samen met biologische rijping.
+x Een niet-normatieve determinant | Die is persoonsgebonden.
+! De invloed hoort bij het tijdskader waarin je opgroeit.
+? "Geef me twaalf kinderen en ik maak ervan wat ik wil." Bij welke visie past dat?
++ Het behaviorisme (nurture)
+x De evolutietheorie (nature) | Die legt de nadruk op aanleg.
+x De actieve onderhandelaar (zelfbepaling) | Dan kiest de mens net zelf mee.
+! Watson geloofde dat enkel de omgeving telt.
+
+# 1 | periode | Kritische periode en plasticiteit | 1.2.5 en 1.2.6, p. 31-36
+K: Sommige dingen leer je het best in een bepaald tijdvenster, maar de hersenen kunnen veel compenseren.
+**Kritische periode** (**Eric Lenneberg**, 1967): een tijdvenster waarin je een vaardigheid zou moeten verwerven, omdat je dan door biologische rijping erg ontvankelijk bent voor stimulering.
+| Vaardigheid | Wat zegt het boek? |
+| Lezen en schrijven | Rond 6 à 7 jaar. Vroeger forceren geeft frustratie en soms afkeer, voorbereidende oefeningen mogen wel. Veel later is het erg moeilijk |
+| Hechting | Begint meteen na de geboorte. Te weinig warmte geeft later moeite met hechting en vertrouwen |
+| Spreken | Zonder taalstimulatie vóór de adolescentie lukt vlot spreken nauwelijks nog |
+| Skiën, fietsen, een instrument | Misschien ook, maar minder strikt |
+
+**Wolfskinderen** hadden een ernstig tekort aan stimulering en warmte. Ze overleefden alleen in het wild of werden zwaar verwaarloosd.
+- **Victor van Aveyron** werd in 1800 gevonden. Ondanks het werk van arts **Jean Itard** leerde hij maar een paar woorden.
+- **Genie Wiley** werd in 1970 ontdekt, 13 jaar oud, na een leven in isolatie. Ze ging spectaculair vooruit en leerde honderden woorden, maar zinsbouw en grammatica bleven beperkt. Ook sociaal bereikte ze nooit een normale ontplooiing.
+
+**Gevoelige (sensitieve) periode** is vaak een betere term. Een achterstand is niet altijd onomkeerbaar: later kan je deels nog inhalen.
+
+**Plasticiteit van de hersenen** (neuroplasticiteit): het vermogen van de hersenen om zich te herstellen en te herstructureren. Zenuwen herstellen en er komen nieuwe verbindingen.
+- Wie zijn schrijfhand verliest, leert na verloop van tijd bijna even vlot schrijven met de andere.
+- Bij wie blind wordt, worden gehoor en tast gevoeliger. Sommigen gebruiken **echolocatie**: ze klakken met de tong en "zien" met de weerkaatsing.
+- Bij schade aan de taalcentra links kan de rechterhersenhelft de spraak soms overnemen.
+
+Hoe jonger, hoe groter de kans, maar ook bij volwassenen lukt het soms goed.
+N: Kritisch klinkt als "nu of nooit". Gevoelig betekent "nu het makkelijkst".
+? Waarom verkiezen sommigen de term "gevoelige periode"?
++ Een achterstand is later soms nog deels in te halen
+x De periode is bij elk kind en voor elke vaardigheid precies even lang | Zo strikt is het net niet.
+x Het gaat enkel over gevoelens en hechting | Het gaat ook over taal, lezen en andere vaardigheden.
+! "Kritisch" klinkt te absoluut.
+? Een meisje verliest door een hersenletsel haar spraak. Later spreekt ze weer, en een ander hersengebied blijkt actief. Wat is dit?
++ Neuroplasticiteit
+x Maturatie | Dat is rijping volgens een biologisch plan.
+x Complexere organisatie | Dat is gedrag dat naar een hoger niveau gaat.
+! De hersenen herstructureren zich na schade.
+
+# 1 | biopsy | Het biopsychosociale model | Voorwoord, p. 16
+K: Een mens verandert op drie terreinen tegelijk, en die beïnvloeden elkaar altijd.
+| Terrein | Voorbeelden |
+| Biologisch | DNA, lichamelijke gezondheid, beperkingen, effect van medicatie |
+| Psychologisch | Temperament, intelligentie, zelfvertrouwen, draagkracht, sociale vaardigheden |
+| Sociaal | Familie, vrienden, school |
+
+Bij een probleem kijk je dus naar alle drie, niet naar één.
+N: Dit model is iets anders dan de ontwikkelingsdomeinen (motorisch, cognitief, moreel...). Het zegt waar invloeden vandaan komen.
+? Een jongen slaapt slecht door medicatie, is snel ontmoedigd en wordt gepest. Welke terreinen spelen mee?
++ Alle drie de terreinen
+x Enkel het sociale en het psychologische terrein | Medicatie hoort bij het biologische.
+x Enkel het biologische en het sociale terrein | Snel ontmoedigd zijn is psychologisch.
+! Medicatie is biologisch, ontmoediging psychologisch, pesten sociaal.
+? Bij welk terrein hoort temperament?
++ Psychologisch
+x Biologisch | Daar horen onder meer DNA en lichamelijke gezondheid.
+x Sociaal | Daar horen familie, vrienden en school.
+! Het boek zet temperament bij de psychologische factoren.
+
+# 1 | fasen | Continu, discontinu en de levensfasen | 1.2.7, p. 36-40
+K: In werkelijkheid verandert een mens geleidelijk. Het boek deelt het leven toch op in acht hoofdfasen, omdat het anders onbegonnen werk is.
+| | Continu | Discontinu |
+| Beeld | Een stijgende curve | Een trap met sprongen |
+| Idee | Elke nieuwe functie bouwt voort op de vorige | Opeenvolgende fasen met een gemiddeld kind |
+| Klopt het? | Dit is de realiteit | Handig hulpmiddel, en soms ook reëel: een crisis zoals zindelijkheid of identiteit tilt je naar een hoger niveau |
+
+**Waarom "het vijfjarige kind" niet bestaat**
+- Elk kind heeft zijn eigen tempo. Meisjes lopen soms één of twee jaar voor.
+- Ook binnen één kind loopt niet alles gelijk: verstandelijk 8 jaar en motorisch 5 jaar kan perfect bij een kind van 6.
+
+**De fasen**
+| Fase | Leeftijd |
+| Prenataal | Bevruchting tot geboorte |
+| Baby | 0 tot 1 à 1,5 jaar |
+| Peuter | 1 à 1,5 tot 3 jaar |
+| Kleuter | 3 tot 6 jaar |
+| Schoolkind | 6 tot 11 à 12 jaar |
+| Adolescent | 11 à 12 tot 22 jaar: puberteit (tot 14 à 15), midden (tot 18), laat (tot 22) |
+| Volwassene | 22 tot 65 jaar: jong (tot 30 à 35), midden (tot 45 à 50), laat (tot 65) |
+| Senior | 65 jaar tot overlijden: vroege ouderdom of derde leeftijd (tot 80), hoge ouderdom of vierde leeftijd (vanaf 80) |
+
+**Vier opmerkingen**
+1. **Vaag:** de grenzen zijn moeilijk af te lijnen, zeker bij latere fasen.
+2. **Verschuivend:** de puberteit begint vroeger. Volwassenheid en ouderdom beginnen later, door langer studeren en thuis wonen, betere zorg en een hogere pensioenleeftijd.
+3. **Taalgebonden:** peuter en kleuter apart is typisch voor België en Nederland. In het Engels is het allebei **toddler**.
+4. **Westers:** de fasen vallen samen met school, werk en pensioen. Omgekeerd past de school zich ook aan wat kinderen op die leeftijd kunnen.
+N: Continu is hoe het echt verloopt. Discontinu is hoe we het beschrijven.
+? Waarom beschrijft een handboek ontwikkeling toch in fasen?
++ Elke dag van elke mens beschrijven is onmogelijk
+x Een kind verwerft op zijn verjaardag plots nieuwe vaardigheden | Zo lijkt het in de beschrijving, maar het verloopt geleidelijk.
+x Alle kinderen ontwikkelen zich in hetzelfde tempo | Het tempo verschilt net sterk.
+! De discontinue kijk is een praktisch hulpmiddel.
+? Een man van 83 vraagt in welke levensfase hij zit volgens het boek. Wat klopt?
++ De vierde leeftijd
+x De derde leeftijd | Die loopt van 65 tot 80 jaar.
+x De late volwassenheid | Die stopt op 65 jaar.
+! Hoge ouderdom of vierde leeftijd begint op 80 jaar.
 
 # 1 | onderzoek | Hoe onderzoek je ontwikkeling? | 1.3
 K: Je volgt dezelfde mensen lang, of je vergelijkt verschillende leeftijden op één moment, of je combineert dat.
@@ -77,6 +213,7 @@ Vier dingen kunnen je resultaat vertekenen:
 - **Cohorteffect**: het verschil komt door wat die generatie meemaakte, niet door de leeftijd.
 - **Tijdseffect**: het moment van de meting zelf speelt mee, bijvoorbeeld net na een crisis.
 
+**Longitudinaal onderzoek: de Termites.** Lewis Terman volgde vanaf 1921 meer dan 1500 hoogbegaafde kinderen levenslang. Voordeel: je ziet echte veranderingen binnen personen. Nadelen: het duurt zo lang dat de onderzoeker het niet zelf kan afwerken, de vragen van toen zijn later minder actueel, en mensen haken af.
 N: Cohorteffect gaat over wie je meet. Tijdseffect gaat over wanneer je meet.
 ? Je meet in dezelfde week 10-, 14- en 18-jarigen. Welke methode is dat?
 + Transversaal onderzoek
@@ -220,74 +357,6 @@ x Stadium 4 | Daar gaat het om wat de samenleving gepast vindt.
 x Of je ja of nee antwoordt | Beide antwoorden komen in elk stadium voor.
 x Je leeftijd op het moment van de test | Er zijn geen exacte leeftijden.
 ! Daarom vroeg hij telkens door.
-
-# 1 | biopsy | Het biopsychosociale model en gevoelige periodes in de praktijk | Voorwoord en 1.2.5, p. 16 en 31-33
-K: Een mens verandert op drie terreinen tegelijk. Dat extreme verwaarlozing het taalleren stoort, toont hoe belangrijk gevoelige periodes zijn.
-**Biopsychosociaal model.** Je ontwikkeling hangt af van drie terreinen die elkaar altijd beïnvloeden:
-| Terrein | Voorbeelden |
-| Biologisch | DNA, lichamelijke gezondheid, beperkingen, effect van medicatie |
-| Psychologisch | Temperament, intelligentie, zelfvertrouwen, draagkracht, sociale vaardigheden |
-| Sociaal | Familie, vrienden, school |
-
-Bij een probleem kijk je dus naar alle drie, niet naar één. "It takes a village to raise a child": ook de omgeving telt, zeker rond kinderen en senioren.
-
-**Gevoelige periode (vroeger: kritische periode).** Het begrip komt van Eric Lenneberg (1967). Hij stelde dat sommige vaardigheden, zoals taal, in een bepaald tijdvenster het makkelijkst worden aangeleerd. De biologische rijping bepaalt dat. Op andere leeftijd lukt het veel moeilijker.
-
-**Voorbeelden**
-- Een baby die te weinig warmte en liefde krijgt, kan later moeilijk hechten.
-- Een kind dat in die periode nooit taal hoort, leert later heel moeilijk spreken.
-- Een tweede taal als volwassene leren is zwaarder dan als kind.
-
-**Wolfskinderen** zijn kinderen die zonder menselijk contact opgroeiden. **Victor van Aveyron** werd in 1800 als jongen in het bos gevonden en leerde nooit echt spreken. **Genie** werd tot haar 13 jaar opgesloten door haar vader. Ze leerde maar een beperkte taal. Ze laten zien dat verwaarlozing taalontwikkeling kan blokkeren, maar je kunt er niet zeker uit afleiden dat het alleen door de leeftijd komt.
-
-**Fietsen en piano** zijn minder strikt: die kun je ook later nog leren.
-N: Gevoelig is niet hetzelfde als onmogelijk. Een kritische periode klinkt te absoluut.
-? Een tiener leert voor het eerst een taal en blijft taalproblemen houden. Welk begrip sluit hier het best bij aan?
-+ Gevoelige periode
-x Verfijning | Dat gaat over een vaardigheid die preciezer wordt.
-x Historische determinant | Dat treft een hele generatie in een bepaalde tijd.
-! Taal wordt het makkelijkst geleerd in een bepaald tijdvenster.
-? Welke drie terreinen vormen het biopsychosociale model?
-+ Biologisch, psychologisch, sociaal
-x Biologisch, cultureel, economisch | Cultuur en economie zijn geen onderdeel van dit model.
-x Psychisch, motorisch, cognitief | Dat zijn ontwikkelingsdomeinen, geen terreinen van het model.
-! Die drie beïnvloeden elkaar voortdurend.
-
-# 1 | fasen | De levensfasen op een rij en de proef van Terman | 1.2.6, 1.2.7 en 1.3.1, p. 36-43
-K: Het boek verdeelt het leven in negen fasen. De grenzen zijn vaag, schuiven op en hangen af van onze maatschappij.
-**De fasen**
-| Fase | Leeftijd |
-| Prenataal | Van conceptie tot geboorte |
-| Baby | 0 tot 1,5 jaar |
-| Peuter | 1,5 tot 3 jaar |
-| Kleuter | 3 tot 6 jaar |
-| Schoolkind | 6 tot 11 à 12 jaar |
-| Adolescent | 11 à 12 tot 22 jaar (vroege, midden en late adolescentie) |
-| Volwassene | 22 tot 65 jaar (jongvolwassen, middenvolwassen, late volwassenheid) |
-| Senior | Vanaf 65 jaar: vroege ouderdom (derde leeftijd) tot 80, hoge ouderdom (vierde leeftijd) daarna |
-
-**Vier opmerkingen over die fasen**
-- De grenzen zijn vaag. Meisjes komen vroeger in de puberteit dan jongens. Wanneer je volwassen bent, hangt van de context af.
-- De grenzen schuiven op: door betere gezondheidszorg beginnen jongeren later aan werk en gezin en blijven ouderen langer actief.
-- Het onderscheid peuter en kleuter is typisch Nederlands en Belgisch. In het Engels is er één woord (**toddler**).
-- De fasen volgen vooral het westerse schoolsysteem, zoals de overgang naar het lager en secundair onderwijs.
-
-**Een discontinue kijk.** Ontwikkeling gebeurt in werkelijkheid geleidelijk, maar we beschrijven ze in fasen omdat dat overzichtelijk is. Tempo en volgorde verschillen per kind. Je kunt ook niet zeggen dat "het vijfjarige kind" alles kan: een kind kan cognitief op één niveau en motorisch op een ander niveau zitten.
-
-**Plasticiteit.** Als een hersenhelft beschadigd raakt, kan bij een jong kind de andere helft de taak soms overnemen. Hoe jonger het kind, hoe groter die kans.
-
-**Longitudinaal onderzoek: de Termites.** Lewis Terman volgde vanaf 1921 meer dan 1500 hoogbegaafde kinderen levenslang. Voordeel: je ziet echte veranderingen binnen personen. Nadelen: het duurt zo lang dat de onderzoeker het niet zelf kan afwerken, de vragen van toen zijn later minder actueel, en mensen haken af.
-N: De fasen zijn een hulpmiddel van de maatschappij, geen natuurwet.
-? Waarom is "peuter" en "kleuter" apart een Nederlandstalig onderscheid?
-+ Het Engels kent maar één woord, toddler
-x Peuters en kleuters verschillen niet echt | Er zijn wel duidelijke verschillen.
-x Dat onderscheid komt van Freud | Het volgt onze cultuur en school, niet Freud.
-! De fasen volgen mee ons taal- en schoolsysteem.
-? Waarom schuiven de grenzen tussen levensfasen op?
-+ Door betere gezondheidszorg en leefomstandigheden
-x Door het weer | Dat heeft er niets mee te maken.
-x Door nieuwe tests | Dat is een onderzoeksprobleem, geen reden.
-! Mensen blijven langer gezond en actief, en beginnen later aan werk en gezin.
 
 # 1 | freud2 | Freud in detail: de fasen, afweer en kritiek | 1.4.1, p. 52-59
 K: Elke fase heeft een eigen lichaamszone en een eigen thema. Onverwerkte spanning blijft hangen of komt terug.
