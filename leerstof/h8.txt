@@ -347,3 +347,50 @@ x De hersenen vergeten de geluiden | Het gaat om beschadigde haarcellen.
 x Ouderdomsverziendheid | Dat gaat over de ooglens.
 x Een allergie | Dat is geen vergelijking uit het boek.
 ! De hersenen maken zelf signalen als de input wegvalt.
+
+# 8 | relatie2 | Relatie en opvoeding in detail | 8.3.3, p. 378-385
+K: Een relatie bestaat uit intimiteit, passie en verbintenis. Spanningen gaan vaak over territorium. Opvoedstijlen verschillen in eisen en aandacht.
+**Sternbergs driehoek.** De Amerikaanse psycholoog Robert Sternberg onderscheidt drie componenten van liefde:
+- **Intimiteit**: verbondenheid en nabijheid, je begrijpt elkaar.
+- **Passie**: aantrekkingskracht, seksuele beleving.
+- **Verbintenis**: de beslissing om de relatie aan te gaan en te onderhouden op lange termijn.
+Combinaties:
+| Welke componenten | Soort liefde |
+| Enkel passie | Uitzinnige liefde |
+| Enkel verbintenis | Lege liefde |
+| Enkel intimiteit | Elkaar aardig vinden |
+| Passie en verbintenis | Onbenullige liefde |
+| Intimiteit en verbintenis | Kameraadschappelijke liefde |
+| Intimiteit en passie | Romantische liefde |
+| Alle drie | Volmaakte liefde |
+| Geen enkele | Geen liefde |
+Volmaakte liefde heeft alle drie de componenten.
+
+**Spanningen en territorium.** In elke relatie zijn er spanningen, ook in een volmaakte relatie. Veel spanningen gaan over **territorium**: wie bepaalt wat? Territoriumbetreding kan fysiek zijn (iemand gebruikt je plek) of sociaal, zoals je partner die een ander gesprek in jouw domein voert. Je kan reageren met een **zelfverzekerde** afspraak over wie welk territorium claimt, of met een agressieve of passieve reactie. Communicatie en relatietherapie helpen om patronen en misverstanden te herkennen.
+
+**Seksualiteit en generaties.** De stille generatie kreeg vaak mee dat seksualiteit enkel voor de voortplanting was en immoreel daarbuiten. De babyboomers maakten de seksuele revolutie mee. Gen Z en millennials zijn grotendeels liberaal en realistisch, maar hebben via internet (porno) soms verkeerde beelden over seks.
+
+**Ouderschap.** De beslissing om kinderen te krijgen is groot: vaak spelen kinderwens en druk van de omgeving mee. De sociale druk is er zowel op wie geen kinderen heeft als op wie ze wel heeft. Het ouderschap is een sprong: je bent nooit meer zorgeloos.
+- **Moeder- en vaderinstinct**: een zorgende behoefte of "kinderschema" (groot voorhoofd, grote ogen, kleine neus) trekt aan, ook bij dieren. Elissa Newport gebruikt de term **motherese** (ouderspraak) voor de eenvoudige babytaal. In de jaren 80 vond men dat mama's het gevoel van hun kind beter herkennen, maar dat bleek niet zo: bij koppels waar de vaders veel tijd doorbrachten met hun kind, herkenden zij het gevoel even goed.
+- **Good enough mother** (Winnicott): een ouder hoeft niet perfect te zijn. Fouten maken mag, zo leert het kind frustratietolerantie.
+- Het spreekwoord "It takes a village to raise a child" past: ouders hebben een sociaal netwerk nodig.
+
+**Opvoedstijlen** (Maccoby en Martin bouwden voort op Baumrind): twee dimensies, eisen en aandacht.
+- **Autoritair**: hoge verwachtingen, weinig aandacht voor de noden, onduidelijke communicatie. Fouten worden bestraft.
+- **Gezaghebbend**: hoge verwachtingen en veel aandacht. Ouders leggen uit waarom en luisteren. Dit is de meest gezonde stijl, met de beste resultaten voor zelfvertrouwen, zelfcontrole en sociale vorming.
+- **Permissief**: weinig eisen, veel aandacht en warmte. De ouder is eerder vriend. Discipline wordt als onrechtvaardig gezien.
+- **Onverschillig (verwaarlozend)**: weinig eisen en weinig aandacht. De ouders zijn niet betrokken.
+Ouders wisselen soms van stijl, bijvoorbeeld tussen mama en papa.
+
+**Haim Omer: nieuwe autoriteit.** Opvoeding is geen strijd om macht. De sleutel is **aanwezigheid, verbinding en een netwerk**. De ouder is een anker. Geweldloos verzet is geïnspireerd op Gandhi, Martin Luther King en Nelson Mandela: grenzen stellen zonder te dreigen, te slaan of te vernederen. Beide partijen worden erkend.
+N: Gezaghebbend is niet hetzelfde als autoritair.
+? Een ouder stelt weinig eisen maar geeft veel warmte en wil vooral vriend zijn. Welke stijl?
++ Permissief
+x Onverschillig | Dan is er ook weinig aandacht.
+x Autoritair | Dan zijn de eisen hoog.
+! Weinig eisen, veel aandacht.
+? Welke componenten heeft volmaakte liefde volgens Sternberg?
++ Intimiteit, passie en verbintenis
+x Enkel intimiteit en passie | Dan is het romantische liefde.
+x Enkel verbintenis | Dan is het lege liefde.
+! Alle drie samen.
