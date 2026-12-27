@@ -1,60 +1,109 @@
-# 9 | wat | Ouderdom: wat is dat en waarom worden we ouder? | Inleiding H9 en 9.1.1, p. 391-399
-K: Ouderdom is geen vast eindpunt. Er zijn drie kijkwijzen, twee ouderdomsfasen en een sterk vergrijzende bevolking.
+# 9 | wat | Ouderdom: modellen en woorden | Inleiding H9, p. 391-394
+K: Er zijn drie kijkwijzen op ouderdom, drie vakgebieden en twee ouderdomsfasen. De ouderdom wordt almaar langer.
 **Drie kijkwijzen op ouderdom**
 | Model | Idee |
-| Deficitmodel | Ouder worden is vooral achteruitgaan en verlies |
-| Rust-roestmodel (disuse) | Wie niet gebruikt, verliest: lichaam en brein verslappen door inactiviteit |
-| Competentiemodel | Ouderen houden veel vaardigheden en kunnen blijven groeien |
+| **Deficitmodel** | Het oude, achterhaalde model: er is een gestaag verlies van mogelijkheden en achteruitgang is onvermijdelijk, ook in het welbevinden. De senior wordt gezien als zorg- en hulpbehoevend en berust erin |
+| **Rust-roestmodel** (disuse-model) | Optimistischer: senioren moeten in beweging blijven, fysiek en mentaal, want functies nemen af als ze niet gebruikt worden, zoals spieren die atrofiëren. De aftakeling staat deels onder controle. Woon-zorgcentra (vroeger rusthuizen) zetten daarom in op producten, trainingen en therapieën. In principe verleng je zo de middelbare leeftijd |
+| **Competentiemodel** | Recent: vertrekt niet van een vergelijking met de middelbare leeftijd, maar van een wisselwerking tussen persoonsfactoren en situatiekenmerken. De ouder wordende persoon past zich telkens aan, zodat hij zo lang mogelijk een hoog welbevinden ervaart. Het model houdt rekening met achteruitgang, maar achteruitgang op bepaalde vlakken betekent niet dat je niet competent of autonoom bent. Een beroep doen op anderen of op (technologische) hulpmiddelen is ook zelfredzaamheid, want je kiest zelf welke hulp je inschakelt |
 
-**Woorden**
-- **Gerontologie**: de studie van het ouder worden.
-- **Psychogerontologie**: de psychologie van ouderen.
-- **Geriatrie**: de geneeskunde voor ouderen.
+**Drie vakgebieden**
+| Vak | Wat? |
+| **Gerontologie** | De studie van het ouder worden: de sociale, mentale, biologische, emotionele en economische aspecten. Niet te verwarren met geriatrie |
+| **Psychogerontologie** | Spitst zich toe op de psychologische processen van het ouder worden |
+| **Geriatrie** | De klinische wetenschap van de ziekten die bij de ouderdom horen, zoals de pediatrie die kinderziekten onderzoekt |
 
-**Twee fasen.** Vroege ouderdom: 65 tot 80 jaar. Hoge ouderdom: vanaf 80 jaar. De grenzen zijn arbitrair, dus afgesproken en niet natuurlijk.
+**Al oud nieuws.** De discussie of ouderdom een fase van achteruitgang dan wel van hoop en bloei is, bestaat al sinds de oudheid. **Plato** bekeek ze vooral positief (levenservaring en wijsheid, dus leiderschap en bestuur aan senioren). **Aristoteles** zag het anders: senioren zijn wantrouwig, twistziek, bang en zwak, en praten veel te veel. **Cicero** schreef De Senectute (over de ouderdom): een periode met tijd voor rust en schoonheid, waarin wijsheid tot haar recht komt.
 
-**Levensverwachting.** Vrouwen leven langer dan mannen, maar die kloof wordt kleiner. Mogelijke verklaringen: de twee X-chromosomen bij vrouwen vangen fouten op, hormonen zoals oestrogeen beschermen, en mannen gaan gezonder leven (minder roken, beter eten). Ook sociaal-economische status speelt mee: wie hoger opgeleid is, leeft gemiddeld langer.
+**Twee fasen.** De **vroege ouderdom** loopt van 65 tot 80 jaar, de **hoge ouderdom** is 80 jaar en ouder. Ook die grens is arbitrair. De fase wordt almaar langer: ze start later, maar het einde wordt steeds verder uitgesteld. De gemiddelde 65-jarige verschilt van de gemiddelde 85-jarige, en hoe een senior zich voelt, kan erg individueel verschillen.
+N: Gerontologie is de studie van het ouder worden. Geriatrie is de geneeskunde voor ouderdomsziekten.
+? Een 82-jarige gebruikt een rollator en een app voor haar boodschappen, en vindt zichzelf zelfredzaam. Welk model past hierbij?
++ Het competentiemodel
+x Het deficitmodel | Dat ziet senioren vooral als hulpbehoevend.
+x Het rust-roestmodel | Dat benadrukt dat je moet blijven bewegen en trainen.
+! Hulp en hulpmiddelen kiezen is zelf ook een vorm van autonomie.
+? Welk vakgebied bestudeert de psychologische processen van het ouder worden?
++ Psychogerontologie
+x Geriatrie | Dat is de geneeskunde voor ouderdomsziekten.
+x Pediatrie | Dat is de geneeskunde voor kinderen.
+! Het is een onderdeel van de gerontologie, gericht op psychologische processen.
 
-**Waarom stijgt de levensverwachting?** Vooral omdat minder kinderen jong sterven: vaccins, hygiëne, voeding, schoon water, veiliger werk en betere zorg.
+# 9 | levensverwachting | Levensverwachting en vergrijzing | 9.1 tot 9.1.1, p. 395-399
+K: We worden steeds ouder, vrouwen nog altijd ouder dan mannen, maar de groep senioren groeit sterk.
+**Aftakeling begint vroeg.** Kort na de geboorte sterven al cellen en weefsels af, maar dat wordt in de volwassenheid ruimschoots gecompenseerd door aangroei en vernieuwing. Pas in de ouderdom wordt de achteruitgang onmiskenbaar. Dat betekent niet dat hij niet kan worden tegengehouden. De ongemakken treden almaar later op en hebben minder impact. Dat hangt samen met de stijgende levensverwachting.
 
-**Vergrijzing** is een groter aandeel ouderen in de bevolking. **Dubbele vergrijzing** komt erbovenop: de babyboomgeneratie bereikt de ouderdom en er worden minder kinderen geboren.
+**Levensverwachting bij geboorte (België)**
+| | Cijfer |
+| Alle Belgen | 81,7 jaar |
+| Vrouwen | 83,8 jaar |
+| Mannen | 79,5 jaar |
+| Nederland | vrouwen 83,1, mannen 79,9 jaar |
 
-**Primaire en secundaire veroudering.** Primair is het onvermijdelijke ouder worden van cellen (de **telomeren** worden korter). Secundair is de achteruitgang door levensstijl, omstandigheden en ziektes: dat kun je deels beïnvloeden.
-N: Primaire veroudering kun je niet tegenhouden, secundaire veroudering wel deels.
-? Een oudere zegt: "Ik ga toch alleen nog maar achteruit." Welk model past hierbij?
-+ Het deficitmodel
-x Het competentiemodel | Dat ziet net de mogelijkheden van ouderen.
-x Het rust-roestmodel | Dat zegt dat inactiviteit voor verval zorgt.
-! Het deficitmodel ziet ouderdom als verlies en achteruitgang.
+Tussen 1997 en 2022 steeg ze, met een duidelijke knik in de COVID-jaren 2020 en 2021. Voorspelling voor 2070: vrouwen 89,8 jaar, mannen 88,1 jaar.
+
+**Waarom leven vrouwen langer?** Het verschil wordt kleiner: 6,4 jaar in 1997, 4,2 jaar in 2022.
+- Zoe Xirocostas (2020): bij zowat alle diersoorten met XX-vrouwtjes leven die langer. Bij XY kunnen afwijkingen makkelijker tot genetische problemen leiden, bij XX worden afwijkingen op het ene X-chromosoom opgevangen door het andere.
+- Progesteron en oestrogeen dragen mogelijk bij aan een langere levensduur.
+- Vrouwen leven doorgaans gezonder: ze letten meer op wat ze eten en roken minder. Nu doen ook mannen dat vaker, dus de kloof wordt kleiner.
+
+Maar het is niet zo simpel. Een Deens onderzoek (2022): hoogopgeleide of getrouwde mannen leven gemiddeld langer dan laagopgeleide of single vrouwen.
+
+**Sociaal-economische status.** Wie een hogere status heeft, leeft gemiddeld langer. Wie een lage status heeft, kent vaker een moeilijkere start (bijvoorbeeld een moeder die tijdens de zwangerschap rookte), heeft minder kennis van gezondheidsbevorderende factoren, woont vaker ongezond (slecht geïsoleerd, minder verlucht) en heeft minder makkelijk toegang tot gezondheidszorg. Een bezoek aan tandarts, huisarts of ziekenhuis wordt soms uitgesteld uit angst voor de kosten.
+
+**Waarom stijgt de levensverwachting?** Begin 20e eeuw lag ze in België rond 50 jaar. Dat komt deels door de hoge kindersterfte, onder meer door het ontbreken van vaccinaties en goede gezondheidszorg. Verder deden minder arbeidsongevallen, medische vooruitgang, hygiëne, betere voedselveiligheid en waterkwaliteit, en welvaart de levensverwachting stijgen.
+
+**De keerzijde: vergrijzing.** Het aandeel senioren stijgt. Procentueel zijn er veel senioren die niet meer tot de actieve bevolking horen, terwijl die actieve bevolking de uitkeringen, pensioenen en zorg voor iedereen financiert. Er is zelfs sprake van **dubbele vergrijzing**: we leven niet alleen langer, ook de babyboomgeneratie is massaal met pensioen gegaan en had minder kroostrijke gezinnen, dus er is geen grote actieve basis om dat op te vangen. Tegen 2050 verdubbelt het aantal 80-plussers ten opzichte van 2024, tot zo'n 1,2 miljoen Belgen (ongeveer 10% van de bevolking).
+
+Momenteel is iets meer dan 1 op de 5 Belgen ouder dan 67. Per 67-plusser zijn er nu zo'n 3,6 mensen tussen 18 en 66 jaar. Tegen 2070 wordt dat 2,4. De gevolgen: meer financiële druk, en een grotere nood aan zorg en hulpverlening. Men moet dus investeren in mantelzorgers en hulpverleners, die voldoende opgeleid, begeleid, erkend en financieel vergoed moeten worden.
+
+**Een gevoelig debat.** In april 2024 pleitte de voorzitter van de Christelijke Mutualiteit, Luc Van Gorp, in een open debat voor een bespreking van de wens tot voltooid leven bij senioren. Een uitspraak over de kost van de zorg zorgde voor veel kritiek: financiële kosten mogen geen reden zijn om mensen sneller op te geven.
+
+**Drie soorten veroudering**
+| Soort | Wat? |
+| **Primair** | Het onvermijdelijke ouder worden van cellen (telomeren worden korter) |
+| **Secundair** | Achteruitgang door ziektes, omgeving en levensstijl. Dat kun je deels beïnvloeden |
+| **Tertiair** | De acute en ingrijpende afakeling kort voor de dood |
+
+Voorbeeld van primair én secundair: **ouderdomsdiabetes (type 2)**. Het lichaam reageert minder op insuline, dus glucose in het bloed wordt minder goed afgebroken. Overgewicht, ongezonde voeding, roken en weinig bewegen vergroten het risico. De bloedvaten slibben dicht en zenuwen worden minder gevoelig, met kans op hart- en nierproblemen, amputaties en blindheid. Zo'n 7% van de Belgen heeft diabetes type 2, en het aantal stijgt snel.
+N: Primair is onvermijdelijk, secundair is deels vermijdbaar en tertiair is vlak voor de dood.
 ? Welke veroudering ontstaat door roken en weinig bewegen?
 + Secundaire veroudering
 x Primaire veroudering | Dat is het onvermijdelijke verouderen van cellen.
-x Vroege veroudering | Zo'n term bestaat in dit hoofdstuk niet.
+x Tertiaire veroudering | Dat is de afakeling vlak voor het overlijden.
 ! Levensstijl en ziektes zorgen voor secundaire veroudering.
+? Wat is dubbele vergrijzing?
++ We leven langer én de babyboomgeneratie gaat massaal met pensioen
+x Er worden dubbel zoveel kinderen geboren als vroeger | Er worden juist minder kinderen geboren.
+x Senioren leven twee keer zo lang als hun ouders | Dat is niet wat de term betekent.
+! Meer senioren en een kleinere actieve groep om dat te dragen.
 
-# 9 | lichaam | Het verouderende lichaam | 9.1.2, p. 400-406
-K: Zintuigen, hart, spieren en brein verouderen. Bewegen en gezond eten remmen dat af.
-**Zintuigen**
-- **Zicht**: maculadegeneratie (scherp zien in het midden valt weg), staar (de lens wordt troebel) en glaucoom (te hoge oogdruk). Bij **het syndroom van Charles Bonnet** zien mensen met slecht zicht beelden die er niet zijn.
-- **Gehoor**: eerst gaan de hoge tonen achteruit (**presbyacusie**). De trilhaartjes in het slakkenhuis sterven af. Slecht horen leidt vaak tot sociaal isolement. Bij **tinnitus** hoor je geruis of geluiden zonder bron.
-- **Reuk en smaak** nemen af, waardoor ouderen eten soms te zout of te sterk gekruid.
+# 9 | lichaam | Het verouderende lichaam | 9.1.2, p. 399-406
+K: Zintuigen, hart, spieren, brein en uiterlijk verouderen. Bewegen en gezonde voeding remmen dat af.
+**Zicht**
+- **Presbyopie** (ouderdomsverziendheid) komt al eerder, rond 40 à 45 jaar.
+- **Maculadegeneratie**: de macula in het netvlies, waarmee je scherp ziet, takelt af. Het centrale zicht wordt wazig, met grijze of donkere vlekken. Meer dan een derde van de 75-plussers heeft ermee te maken. Een injectie in de oogbol kan helpen.
+- **Staar** (cataract): de eiwitten die de lens transparant houden, takelen af. De lens verkleurt van geel naar bruin, het zicht wordt wazig en mistig. Een oogoperatie helpt.
+- **Glaucoom**: een te hoge druk in de oogbol beschadigt de oogzenuw. Het gezichtsveld wordt kleiner, alsof je door een koker kijkt. Het is erfelijk, geeft blijvende schade en leidt tot blindheid als het niet wordt behandeld. Daarom vanaf 40 jaar regelmatig naar de oogarts. Behandeling met medicijnen, laser of operatie.
+- **Syndroom van Charles Bonnet**: mentaal gezonde mensen met slecht zicht zien hallucinaties, dus dingen die er niet zijn. De hersenen krijgen geen bruikbare visuele informatie en maken zelf beelden, zoals bij fantoompijn na een amputatie.
 
-**Hart, bloedvaten en longen.** Het hart pompt zwakker, de bloedvaten worden stugger en de longen nemen minder lucht op. Ouderen zijn daardoor sneller uitgeput.
+**Gehoor.** Eerst gaan de hoge tonen achteruit (**presbyacusie**), later ook lagere. De trilhaartjes in het slakkenhuis sterven af. Oorzaken: leeftijd, genetica, alcohol, roken, medicatie en lawaai. Slecht horen leidt tot sociaal isolement, en een hoorapparaat is soms oncomfortabel. Net als bij Charles Bonnet kunnen auditieve hallucinaties ontstaan, bij **tinnitus** soms fantoomgeluiden.
+
+**Hart, bloedvaten en longen.** Het hart van een 75-jarige pompt nog maar driekwart van wat een twintiger rondstuwt. Bloedvaten en longen werken minder goed, dus senioren raken sneller uitgeput en dagelijkse inspanningen kosten meer.
 
 **Skelet en spieren**
-- **Osteoporose**: botten worden brozer. Vrouwen hebben meer risico na de menopauze (hormonen). Beweging, calcium en vitamine D helpen.
-- **Sarcopenie**: spiermassa neemt af, vooral bij inactiviteit. Krachttraining remt dit.
-- Je wordt kleiner door inzakkende tussenwervelschijven en wervels, in totaal enkele centimeters.
+- **Osteoporose** (botontkalking): botten worden brozer, met meer kans op botbreuken, vooral bij vrouwen door de hormonale veranderingen. Beweging, calcium en vitamine D helpen.
+- **Spieratrofie**: vanaf 75 jaar daalt de spiermassa, bij vrouwen zo'n 0,6 à 0,7% per jaar, bij mannen 0,8 à 1%. Wie weinig of niet beweegt, kan tot 1 kilo spiermassa per 10 dagen verliezen. Rust roest.
 
-**Brein en ziektes.** Diabetes type 2 komt vaker voor (ouderdomsdiabetes). Bij de **ziekte van Parkinson** sterven hersencellen af die dopamine maken: trillen, stijfheid en traag bewegen.
+**Brein.** De hersenen krimpen, al neemt het aantal hersencellen niet significant af. Het denken verloopt trager en multitasken lukt moeilijker. De hersendoorbloeding daalt, bij Alzheimer is die verminderd. Bij de **ziekte van Parkinson** sterven hersencellen die dopamine maken af: trillen, stijfheid, traag bewegen en soms freezing, maar ook geheugenproblemen en depressie. Genetische en omgevingsfactoren (zoals pesticiden en boksen, denk aan Muhammad Ali) spelen mee. De medicijn **levodopa** (L-dopa) helpt bij de symptomen. Ergotherapie helpt om dagelijkse handelingen te onderhouden.
 
-**Uiterlijk.** Grijs haar, kaalheid en rimpels.
-N: Presbyacusie begint bij de hoge tonen. Tinnitus is een geluid zonder bron, geen gehoorverlies zelf.
+**Uiterlijk.** Grijze haren ontstaan doordat de haarzakjes minder pigment produceren. Haaruitval en kaalheid komen door dihydrotestosteron. Rimpels komen door een afbraak van collageen en elastine in de huid, waardoor ze minder rekbaar en droger wordt. We worden ook kleiner (5 à 8 cm in totaal): kraakbeen en bindweefsel krimpen, de tussenwervelschijven drogen uit en de rugspieren verslappen.
+
+**Voeding.** Vitamines C en D, calcium, kalium en magnesium zijn belangrijk. Soms is een supplement een oplossing.
+N: Maculadegeneratie tast het centrale zicht aan. Glaucoom tast het gezichtsveld aan de zijkant aan.
 ? Een 80-jarige met slecht zicht ziet heel levendig mensen in de kamer die er niet zijn. Wat is dit mogelijk?
 + Het syndroom van Charles Bonnet
 x Presbyacusie | Dat gaat over het gehoor.
-x Sarcopenie | Dat gaat over spierverlies.
-! Bij Charles Bonnet vult het brein de lege plekken in het beeld op.
+x Spieratrofie | Dat gaat over spierverlies.
+! Bij Charles Bonnet maken de hersenen zelf beelden bij weinig visuele input.
 ? Wat helpt tegen osteoporose?
 + Bewegen, calcium en vitamine D
 x Zo weinig mogelijk bewegen om breuken te vermijden | Inactiviteit verergert het probleem.
@@ -64,20 +113,21 @@ x Meer zout eten | Dat helpt de botten niet.
 # 9 | zelfbeeld | Gevolgen voor het zelfbeeld: Identity Process Theory | 9.1.3, p. 406-409
 K: Lichamelijke veranderingen raken het zelfbeeld. Whitbourne beschrijft drie processen om je identiteit te beschermen.
 **Psychologische gevolgen**
-- Minder spierkracht en slecht zien of horen betekent minder zelfstandigheid.
-- Slecht horen kan tot sociaal isolement leiden en soms tot achterdocht, omdat je gesprekken niet goed volgt.
-- Uiterlijk speelt mee: vrouwen lijden vaker onder ouder worden dan mannen (grijze man is "interessant", grijze vrouw niet). Dat is **ageism**: leeftijdsdiscriminatie.
-- Stoppen met autorijden kan zorgen voor minder contact met anderen.
+- Veel senioren houden een positief zelfbeeld, maar velen ondervinden achteruitgang. Met een 'overcomb', een haarstukje, cosmetica, fillers, botox of plastische chirurgie proberen ze die te camoufleren. Dat kan een boost geven en is op zich niet fout, zolang je je goed voelt in je lichaam.
+- Ingrepen moeten medisch verantwoord zijn. Sommigen doen veel beroep op ingrepen om hun uiterlijk te redden, en dat kan tijdelijk verlichting bieden maar ook soelaas.
+- Ageism, ook in complimenten: "je ziet er goed uit voor je leeftijd" lijkt een compliment maar plaatst je in een categorie. Vrouwen lijden hier vaker onder dan mannen.
+- Een verminderde spierkracht en brozere botten geven soms een negatief effect: senioren hebben vaker hulp nodig voor kluisjes, boodschappen of het huishouden. Dat kan tot zelfbeklag en medelijden leiden: een negatieve spiraal voor het zelfbeeld.
+- Slecht horen kan tot isolement en achterdocht leiden, stoppen met autorijden tot minder contact.
 
-**Identity Process Theory (Susan Krauss Whitbourne)**
+**Identity Process Theory (Susan Krauss Whitbourne)**. De identiteit evolueert in de hele levensloop, maar de theorie is zeker van belang voor de laatste levensfase. Drie processen:
 | Proces | Wat doet de oudere? |
-| Identity assimilation | Nieuwe info zo uitleggen dat het zelfbeeld gelijk blijft (Piaget: assimilatie) |
-| Identity accommodation | Het zelfbeeld aanpassen aan de nieuwe werkelijkheid (Piaget: accommodatie) |
-| Identity balance | Een evenwicht tussen die twee |
+| **Identity assimilation** | Nieuwe info zo uitleggen dat het zelfbeeld gelijk blijft (Piaget: assimilatie) |
+| **Identity accommodation** | Het zelfbeeld aanpassen aan de nieuwe werkelijkheid (Piaget: accommodatie) |
+| **Identity balance** | Een evenwicht tussen die twee |
 
 **Voorbeeld.** Een student haalt slechte punten. Assimilatie: "De docent is oneerlijk." Accommodatie: "Ik moet anders studeren."
 
-**Te veel assimilatie** betekent de achteruitgang ontkennen en jezelf overschatten. **Te veel accommodatie** betekent alles op je leeftijd gooien en een negatief zelfbeeld krijgen, soms tot depressie. Een goede **balans** helpt je flexibel om te gaan met verlies.
+**Te veel assimilatie** betekent de achteruitgang ontkennen en jezelf overschatten, bijvoorbeeld de realiteit niet erkennen. **Te veel accommodatie** betekent alles op je leeftijd gooien en een negatief zelfbeeld krijgen, soms tot depressie. Een goede **balans** helpt je flexibel om te gaan met verlies. Een discrepantie tussen zelfbeeld en realiteit kan aanleiding geven tot een realitycheck.
 N: Assimilatie is niet aanpassen: het zelfbeeld blijft gelijk en de werkelijkheid wordt omgebogen.
 ? Een man van 78 trilt en laat dingen vallen, maar zegt: "Dat komt door koude handen, ik ben nog even handig." Welk proces?
 + Identity assimilation
@@ -92,19 +142,23 @@ x De achteruitgang volledig ontkennen | Dat is te veel assimilatie.
 
 # 9 | denken | Denken en intelligentie | 9.2 en 9.2.1, p. 410-413
 K: Intelligentie daalt niet overal even snel. Vloeiende intelligentie daalt vroeg, gekristalliseerde blijft lang goed.
-**Onderzoek naar achteruitgang is lastig**
+Goede cognitieve vermogens zijn belangrijk voor het welbevinden, de zelfstandigheid en de levenskwaliteit. Verstandelijke achteruitgang leidt vaak tot afhankelijkheid en economische kosten. In hoofdstuk 8 zagen we al dat intelligentie niet overal even snel daalt, en dat de gedachte dat 'het' cognitief functioneren dramatisch achteruitgaat, een misvatting is.
+**Onderzoek naar achteruitgang is lastig.** Die misvatting ontstond omdat men vooral crosssectioneel onderzoek gebruikte: goedkoper en sneller. Maar je vergelijkt dan geen appelen met appelen: de huidige senioren zijn niet representatief voor hoe de huidige jongeren later zullen zijn.
 - **Crosssectioneel**: je vergelijkt jongere en oudere mensen op één moment. Oudere cohorten kregen vroeger minder onderwijs, dus de achteruitgang lijkt groter dan ze is (**cohorteffect**).
-- **Longitudinaal**: je volgt dezelfde mensen jaren. Gezonde, hoger opgeleide mensen blijven meedoen, dus de achteruitgang lijkt kleiner (**selectieve uitval**). Ook leereffecten spelen mee.
-- Bekend longitudinaal onderzoek: de **Seattle Longitudinal Study** (Schaie, later Willis).
+- **Longitudinaal**: je volgt dezelfde mensen jaren. Dat is duur en duurt lang. Gezonde, hoger opgeleide mensen blijven meedoen, dus de achteruitgang lijkt kleiner (**selectieve uitval**). Ook **leereffecten** spelen mee, want de respondenten kennen de test al.
+- **Cohort-sequentieel**: een combinatie. Veel onderzoekers pleiten ervoor om veranderingen in de levensloop zo te bestuderen.
+- **Seattle Longitudinal Study** (Warner Schaie, later Sherry Willis): in 1956 gestart met zo'n 500 deelnemers (geboren tussen 1889 en 1939). Om de 7 jaar komt een nieuwe groep erbij. Intussen deden meer dan 6.000 mensen mee, van jonge twintigers tot honderdjarigen. Als je de methodologische fouten zo veel mogelijk beperkt, vallen de verstandelijke vermogens van senioren best goed mee.
 
 **Twee soorten intelligentie**
 | Soort | Wat is het? | Verloop |
-| Vloeiend (fluid) | Nieuwe problemen oplossen, redeneren, snelheid | Piek vroege volwassenheid, daarna daling |
-| Gekristalliseerd (crystallized) | Kennis en ervaring | Blijft lang goed, daalt pas op hoge leeftijd |
+| Vloeiend (fluid) | Nieuwe informatie verwerken, redeneren, visuospatiale vaardigheden, snelheid | Piekt rond 25 jaar, daalt daarna |
+| Gekristalliseerd (crystallized) | Kennis en procedures uit ervaring, vooral professioneel | Piekt tot zo'n 80 jaar, en daalt dan stilaan |
 
-**Reactiesnelheid** daalt. Oorzaak: trager zenuwstelsel (zintuigen) en/of tragere verwerking in de hersenen. Ouderen rijden toch vaak veilig door ervaring en voorzichtigheid.
+**Figuur van Tucker-Drob (2019).** De dikke lijn is het gemiddelde: rond 20 jaar piekt het (100%), daarna daalt het. Individuen verschillen sterk: sommigen blijven hun hele leven boven de gemiddelde curve, anderen bereiken die nooit. Vaak ligt het verstandelijk niveau lager bij een lagere sociaal-economische status en levensomstandigheden.
 
-**Rust roest.** Wie actief blijft (leren, bewegen, sociale contacten) houdt het brein langer fit. De **ACTIVE-studie** liet zien dat training van geheugen, redeneren en verwerkingssnelheid het dagelijks functioneren ondersteunt.
+**Reactiesnelheid** neemt af vanaf de volwassenheid, maar die terugval valt pas echt op in de ouderdom. 70- of 80-plussers kunnen nog autorijden, maar rijden langzamer en houden meer afstand. Daardoor rijden ze vaak veiliger dan jongere chauffeurs. Over de verklaring bestaat geen volledige consensus. Twee mogelijkheden: het perifere zenuwstelsel (zintuigen) dat afstompt, of het centrale zenuwstelsel (rugmerg en hersenen) dat trager wordt.
+
+**Rust roest.** Wie het brein actief houdt (leren, bewegen, sociale contacten), houdt het langer fit. De **ACTIVE-studie** (Advance Cognitive Training for Independent and Vital Elderly, Sherry Willis): 65-plussers kregen training in geheugen (mnemotechnieken), redeneren en verwerkingssnelheid. Het had een beschermend effect tegen cognitieve achteruitgang, tot 5 jaar na de studie. Rust roest, ook voor het brein.
 N: Individuele verschillen zijn groot: hoger opgeleide en actieve mensen houden het langer vol.
 ? Een professor van 75 weet enorm veel, maar lost nieuwe puzzels trager op. Wat zie je?
 + Gekristalliseerde intelligentie blijft, vloeiende daalt
@@ -117,16 +171,17 @@ x Dezelfde mensen worden te vaak getest | Dat gebeurt bij longitudinaal onderzoe
 x Alleen gezonde mensen doen mee | Dat is selectieve uitval, typisch bij longitudinaal onderzoek.
 ! Het verschil tussen groepen komt deels door cohorteffecten.
 
-# 9 | geheugen | Geheugen en ouderdomsvergeetachtigheid | 9.2.2, p. 414-417
+# 9 | geheugen | Geheugen en ouderdomsvergeetachtigheid | 9.2.2, p. 414-416
 K: Vergeten hoort bij ouder worden. Dat is niet hetzelfde als dementie.
 **Geheugen en ouderdom**
-- Het **episodisch geheugen** (je eigen belevenissen) neemt vanaf ongeveer 60 jaar af. Vrij herinneren gaat moeilijker dan herkennen.
-- Het **semantisch geheugen** (kennis) en het **procedureel geheugen** (fietsen, schrijven) blijven langer intact.
+- Het **episodisch geheugen** (je eigen belevenissen, het autobiografisch geheugen) neemt vanaf een jaar of 60 af. Vrij herinneren (zonder aanwijzing) gaat moeilijker dan herkennen.
+- Het **semantisch geheugen** (kennis van concepten en namen) blijft langer intact. Het **procedureel geheugen** (fietsen, schrijven) ook. Het semantisch is een deel van het **declaratief geheugen**.
 - Het **werkgeheugen** daalt ook.
+- Oorzaak: de hersenen krimpen en het zenuwstelsel verwerkt trager. Het brein blijft wel plastisch: *use it or lose it*.
 
 **Ouderdomsvergeetachtigheid** is normaal: moeilijker woorden vinden, niet meer weten waar je de auto parkeerde. Veel ouderen vrezen dat dit dementie is. Het verschil: bij dementie is er een ziekteproces in de hersenen en wordt het dagelijks functioneren aangetast.
 
-**Polyanna-principe.** Positieve herinneringen blijven beter hangen dan negatieve. Dit heet ook **Fading Affect Bias**: negatieve emoties vervagen sneller.
+**Polyanna-principe** (naar het boek Polyanna van Eleanor H. Porter, 1913, over een personage dat altijd het positieve zoekt). Positieve herinneringen blijven beter hangen dan negatieve. Dit heet ook **Fading Affect Bias**: negatieve emoties vervagen sneller.
 
 **Use it or lose it.** Cognitief actief blijven (leren, hobby's, sociale contacten) vertraagt de achteruitgang.
 N: Procedureel en semantisch geheugen blijven langer goed dan episodisch geheugen.
@@ -141,9 +196,11 @@ x Negatieve herinneringen blijven beter hangen | Het is net omgekeerd.
 x Ouderen herinneren alles even goed | Het gaat om een voorkeur voor het positieve.
 ! Negatieve emoties vervagen sneller dan positieve.
 
-# 9 | dementie | Dementie: wat en welke soorten | 9.2.3, p. 417-423
+# 9 | dementie | Dementie: wat en welke soorten | 9.2.3, p. 416-423
 K: Dementie is een verzamelnaam voor hersenziektes met geheugen-, taal- en gedragsproblemen. Alzheimer is de meest voorkomende soort.
-**Wat is dementie?** Neuronen of hun verbindingen sterven af. Dat is niet te genezen, soms wel te vertragen. Het begint vaak 2 à 3 jaar voor de diagnose.
+**Cijfers.** Dementie is sinds het begin van deze eeuw een van de belangrijkste doodsoorzaken in België. In 2024 hadden naar schatting meer dan 200.000 Belgen dementie, tegen 2040 zo'n 300.000 en tegen 2070 meer dan 400.000. De kans stijgt met de leeftijd: vanaf 65 jaar ongeveer 1 op de 20, boven de 80 tot 1 op 5.
+
+**Wat is dementie?** Letterlijk 'dementeren': je verstand verliezen. Neuronen of hun verbindingen sterven af. Dat is niet te genezen, soms wel te vertragen. De eerste symptomen komen vaak 2 à 3 jaar voor de diagnose. Gemiddeld leven mensen zo'n 8 jaar met de ziekte.
 
 **Symptomen**
 - **Geheugenverlies (amnesie)**: anterograde (nieuwe info niet opslaan) en retrograde (oude info kwijt).
@@ -155,16 +212,28 @@ K: Dementie is een verzamelnaam voor hersenziektes met geheugen-, taal- en gedra
 
 **Soorten**
 | Soort | Kenmerk |
-| Ziekte van Alzheimer | Meest voorkomend. **Amyloïde plaques** in de hersenen, begint in de **hippocampus** (nieuwe info opslaan) |
-| Vasculaire dementie | Slechte doorbloeding (bv. herseninfarct), vaak plots of stapsgewijs, taal- en evenwichtsproblemen |
-| Lewy-body dementie | Schommelend verloop, hallucinaties, parkinsonachtige klachten |
-| Frontotemporale dementie | Begint vaak vroeger, eerst gedrags- of taalproblemen, geheugen blijft eerst gespaard |
-| Gemengde dementie | Combinatie, vaak Alzheimer met vasculair |
+| Ziekte van Alzheimer | Meest voorkomend. Genoemd naar **Alois Alzheimer** (1906). **Amyloïde plaques** in de hersenen, begint in de **hippocampus** (nieuwe info opslaan). Uiteindelijk massale celdood |
+| Vasculaire dementie | Slechte doorbloeding (herseninfarct, beroerte), vaak plots of stapsgewijs, taal- en evenwichtsproblemen |
+| Gemengde dementie | Combinatie van Alzheimer en vasculair |
+| Lewy-body dementie | **Lewy-lichaampjes** in de hersenen, schommelend verloop, hallucinaties, traagheid, stijfheid en tremor (zoals Parkinson) |
+| Frontotemporale dementie | Ziekte van Pick. Begint vaak vroeger, eerst gedrags- of taalproblemen, geheugen blijft eerst gespaard |
+| Overig | Huntington, Creutzfeldt-Jakob, aids, multiple sclerose, Parkinson |
 
 **Delier is geen dementie.** Een delier is acute, tijdelijke verwardheid (door infectie, medicatie, operatie) en kan behandeld worden. Concludeer dus niet te snel dat het dementie is.
 
-**MMSE** (Mini-Mental State Examination) is een korte screeningstest op oriëntatie, geheugen en tekenen.
-**GDS** (Global Deterioration Scale, Reisberg) deelt Alzheimer in 7 stadia in, van geen symptomen tot zeer ernstig.
+**Diagnose.** De **MMSE** (Mini-Mental State Examination) is een korte screeningstest: vragen over datum, seizoen en plaats, een woordenlijst onthouden en een figuur natekenen. Het is een indicatie, voor zekerheid is meer onderzoek nodig, zoals **PET-scans**. Pas bij autopsie is het helemaal zeker. Dementie is voorlopig niet te genezen, maar medicatie kan het afsterven vertragen.
+
+**GDS (Global Deterioration Scale, Barry Reisberg)**: 7 stadia.
+| Stadium | Wat? |
+| 1 | Geen symptomen |
+| 2 | Subjectieve klachten (namen vergeten), nog niet zichtbaar |
+| 3 | Milde cognitieve achteruitgang, voorloper. Moeite met namen en taken |
+| 4 | Milde dementie. Problemen met plannen en financiën |
+| 5 | Vrij ernstige dementie. Hulp nodig bij kledij en dagelijkse zaken. Terugtellen (20, 18, 16...) lukt moeilijk |
+| 6 | Ernstige dementie. Hulp bij kleden en toilet, soms incontinent. Persoonlijkheids- en gedragsveranderingen. Herkent soms partner niet meer |
+| 7 | Zeer ernstige dementie. Taal valt weg, motoriek verdwijnt, de patiënt ligt in bed |
+
+**Bekend voorbeeld.** Acteur Bruce Willis kreeg frontotemporale dementie, waardoor eerst taalproblemen ontstonden en acteren onmogelijk werd.
 N: Een delier komt plots en gaat vaak over. Dementie is chronisch en neemt toe.
 ? Een man valt plots stap per stap achteruit na een herseninfarct. Welke dementie?
 + Vasculaire dementie
@@ -181,14 +250,14 @@ x Parkinson | Dat gaat over trillen en stijfheid.
 K: Cora van der Kooij beschrijft vier fasen in hoe iemand met dementie zichzelf beleeft.
 **Vier fasen van de ik-beleving**
 | Fase | Naam | Wat zie je? |
-| 1 | Bedreigde ik | Besef van verlies, angst. De persoon probeert klachten te verbergen of te verklaren |
+| 1 | Bedreigde ik | Cognitieve fase: besef van verlies, angst en onzekerheid. De persoon probeert te compenseren, te verbergen of te verklaren, en soms te confabuleren (verzinsels vertellen) |
 | 2 | Verdwaalde ik | Emotionele fase: desoriëntatie, de persoon leeft in het verleden en zoekt contact en troost |
-| 3 | Verborgen ik | Psychomotorische fase: weinig contact, veel bewegen, dwalen. Non-verbale signalen zijn belangrijk |
+| 3 | Verborgen ik | Psychomotorische fase: weinig contact, veel bewegen, dwalen. Behoeften als honger en dorst via non-verbale signalen |
 | 4 | Verzonken ik | Zintuiglijke fase: nauwelijks contact, ogen vaak dicht. Aanraking en nabijheid helpen |
 
 **Wat helpt?** Aansluiten bij de beleving, niet corrigeren. Gebruik gevoelens, aanraking en routines. In fase 1 is begrip belangrijk, in fase 4 vooral zintuiglijk contact.
 
-**Zorgtechnologie**: apps, slimme tafels en zorgrobots zoals de knuffelrobot **Paro** kunnen rustgevend werken.
+**Zorgtechnologie**: tablets, apps en 'slimme tafels' om fysieke en cognitieve vaardigheden te trainen. **Zorgrobots** zoals **Zora** (zorg, revalidatie en animatie) en de Japanse robotzeehond **Paro** met tactiele sensoren. Dat kan eenzaamheid verdrijven, maar het zou ook de gemoedstoestand verbeteren.
 N: Verdwaalde ik is de emotionele fase, verborgen ik de psychomotorische.
 ? Een vrouw met dementie wil "naar huis" om haar kinderen uit school te halen, al is ze al jaren op pensioen. Welke fase?
 + Verdwaalde ik
@@ -203,16 +272,18 @@ x Hem vragen naar zijn herinneringen | Dat is te veel voor deze fase.
 
 # 9 | gevoel | Gelukkig ouder worden | 9.3 tot 9.3.2, p. 426-429
 K: Ouderen zijn gemiddeld niet ongelukkiger. Erikson ziet integriteit tegenover wanhoop, en er zijn twee klassieke theorieën over gelukkig ouder worden.
-**Wanneer ben je oud?** Onderzoek van Wettstein (2024) toont dat de subjectieve grens opschuift: mensen vinden zichzelf pas "oud" op steeds latere leeftijd.
+**Wanneer ben je oud?** Markus Wettstein (Humboldt Universiteit Berlijn) publiceerde in 2024 een longitudinale studie bij 40- tot 100-jarigen. Gemiddeld vinden mensen halverwege de 60 zichzelf nog niet oud, en spreken ze van ouderdom vanaf ongeveer 75 jaar. De grens schuift op: wie in 1911 geboren is, vond op 65 jaar iemand 'oud' vanaf 71. Wie in 1956 is geboren, vindt dat vanaf 74. Nu ligt de grens rond 76 jaar. Hoe ouder je zelf wordt, hoe later je die grens legt.
 
-**Erikson: ego-integriteit tegenover wanhoop.** In de laatste levensfase kijk je terug. Je aanvaardt je leven en ervaart **wijsheid** (ego-integriteit), of je voelt spijt en angst voor de dood (wanhoop).
+**Erikson: ego-integriteit tegenover wanhoop.** In de laatste levensfase maak je de eindbalans op. **Ego-integriteit** is aanvaarding van je leven met alle ups en downs, een gevoel van voldoening en een zekere wijsheid, en een vooruitzicht op de dood zonder angst. **Wanhoop** is frustratie, woede, depressie en angst voor het levenseinde, met spijt over gemiste kansen.
 
-**Beeldvorming.** Het negatieve beeld van ouderen (hulpbehoevend, eenzaam) is een stereotype. Wie jong blijft denken, voelt zich beter.
+**Beeldvorming en ageism.** Foto's bij artikelen tonen vaak gerimpelde handen of hulpeloze senioren met looprek of rolstoel, van achteren bekeken. Dat is een vertekend stereotiep beeld en creëert een wij-zij-denken. Zo stijgt de kans op **ageism**: een variant op racisme, waarbij senioren benadeeld worden louter vanwege hun leeftijd (bijvoorbeeld bij huren, werk of verzekeringen). In 2016 hield Photocrowd.com een fotowedstrijd 'Ageing: the bigger picture' om dat te doorbreken.
+
+**Gelukkig ouder worden.** De gemiddelde senior is niet gelukkiger, maar ook niet ongelukkiger dan jongeren, met grote individuele verschillen. Vroeger was pensionering synoniem voor oud zijn (deficitmodel). Nu willen 65-plussers alles uit het leven halen, de **SYKI-generatie**: Spend Your Kids' Inheritance. *Life is what you make it*. Voorbeeld: Alice Toen bracht in 2024 op 100 jaar haar eerste single uit.
 
 **Twee theorieën**
 | Theorie | Idee |
-| Disengagementtheorie | Ouderen trekken zich terug uit de maatschappij en bereiden zich op de dood voor. Dat is natuurlijk en wederzijds |
-| Activiteitentheorie (Havighurst en Albrecht) | Ouderen blijven best zo lang mogelijk actief. Verlies van rollen vervang je door nieuwe activiteiten |
+| Disengagementtheorie | Senioren trekken zich terug uit het maatschappelijke leven en bereiden zich op de dood voor. Volgens deze erg cynische theorie laat de maatschappij de senior ook los, zodat ze verder kan zonder de 'ballast' van zorgbehoevende bejaarden |
+| Activiteitentheorie (Robert James Havighurst en Ruth Albrecht, jaren 60) | Reactie tegen disengagement. Senioren hoeven zich niet terug te trekken, maar moeten hun maatschappelijke participatie zo lang mogelijk volhouden. Bij verlies van vaardigheden vervang je ze door andere competenties |
 
 **SYKI-generatie**: "Spend Your Kids' Inheritance", gezonde, actieve gepensioneerden die hun leven vol genieten.
 N: Disengagement is terugtrekken, activiteit is actief blijven. Het zijn tegengestelde visies.
@@ -229,7 +300,7 @@ x Je terugtrekken uit het sociale leven | Dat is disengagement.
 
 # 9 | soc | SOC en zelfdeterminatie bij ouderen | 9.3.2, p. 429-433
 K: Selectie, optimalisatie en compensatie helpen ouderen om vaardig te blijven. Autonomie, competentie en verbondenheid blijven de basisbehoeften.
-**SOC-theorie (Paul en Margret Baltes)**
+**SOC-theorie (Paul en Margaret Baltes, eind twintigste eeuw)**
 | Stap | Betekenis |
 | Selectie | Minder doelen kiezen, die echt belangrijk zijn |
 | Optimalisatie | Veel oefenen en inzetten voor die gekozen doelen |
@@ -240,12 +311,13 @@ K: Selectie, optimalisatie en compensatie helpen ouderen om vaardig te blijven. 
 **Zelfdeterminatietheorie (Deci en Ryan).** Drie basisbehoeften: **autonomie**, **competentie** en **verbondenheid**. In een woonzorgcentrum komen die onder druk. Frustratie ervan heet **behoeftefrustratie**: boosheid, neerslachtigheid of apathie.
 
 **Rol van omgeving en hulpverleners**
+- Gebruik 'senioren' of 65-plussers in plaats van 'bejaarden' (dat suggereert hulpeloosheid). 'Derde leeftijd' en 'vierde leeftijd' zijn ook verouderd.
+- In april 2024 vroeg het Vlaams Mensenrechteninstituut een VN-verdrag voor de rechten van senioren, zoals dat bestaat voor kinderrechten en personen met een handicap, want senioren worden nog vaak gediscrimineerd.
 - Geef keuzes en laat ouderen zelf beslissen.
 - Houd rekening met wat ze nog kunnen, zoals hun hobby's.
 - Zorg voor contact met anderen.
-- Vermijd **elderspeak**: betuttelende kindertaal en verkleinwoorden ("Marietje, hebben we goed geslapen?"). Dat ondermijnt zelfrespect.
+- Vermijd **elderspeak**: betuttelende, neerbuigende taal, een vorm van ageism. Verkleinwoorden, de wij-vorm, trager en luider spreken, koosnaampjes ("Marietje, hebben we onze boterhammetjes vandaag niet flink opgegeten?"). Het ondermijnt het zelfrespect. HOGENT startte in 2024 een experiment om orthopedagogiestudenten dit te leren vermijden.
 
-**Derde en vierde leeftijd.** De derde leeftijd zijn actieve gepensioneerden, de vierde leeftijd is de hoge ouderdom met meer afhankelijkheid. "Bejaarden" is niet meer passend, "senioren" is beter.
 N: Selectie gaat over kiezen, optimalisatie over oefenen, compensatie over een alternatief.
 ? Een oudere zeilster vindt trappen moeilijk en installeert een traplift. Welk onderdeel van SOC?
 + Compensatie
@@ -269,7 +341,7 @@ K: Pensioen verandert rollen en contacten. Eenzaamheid is een gevoel en niet het
 
 **Vriendschappen.** Vrienden en collega's verdwijnen door ziekte of overlijden. Seniorenverenigingen vormen een buffer.
 
-**Intimiteit en seksualiteit.** De behoefte aan intimiteit blijft. Wie vroeger seksueel actief was, blijft dat vaker. Seks zonder penetratie, zoals strelen, kan ook bevredigend zijn. Het is een mythe dat ouderen aseksueel zijn.
+**Intimiteit en seksualiteit.** Onderzoek van William Masters en Virginia Johnson (jaren 70): de seksuele respons bij senioren verschilt niet wezenlijk van die van jongeren, alleen tempo en intensiteit. De seksuele activiteit neemt doorgaans pas af vanaf 75 jaar. Het is dus een vergissing te denken dat senioren geen interesse hebben. Medicatie zoals Viagra kan bij impotentie helpen. Seksualiteit kan ook zonder penetratie of orgasme beleefd worden, door strelen en nabijheid. Mensen vinden andere manieren om intiem te zijn.
 N: Eenzaamheid is een gevoel van gemis, geen telling van contacten.
 ? Een weduwnaar heeft elke week bezoek van drie kinderen maar voelt zich toch erg eenzaam. Wat past?
 + Eenzaamheid is een subjectief gevoel
@@ -286,18 +358,20 @@ x Ze bereidt ouderen voor op de dood | Dat is een idee uit de disengagementtheor
 K: Een partner verliezen is ook een identiteitsverlies. Mantelzorg is belastend. Er zijn verschillende woonvormen met meer of minder zorg.
 **Weduwnaarschap en weduwschap.** Verlies van de partner is meer dan verdriet: de gezamenlijke identiteit (bv. "JosenMia") valt weg en je moet een nieuwe ik-beleving opbouwen. Er is meer risico op eenzaamheid en depressie. Goed rouwen vraagt tijd en steun, en eenvoudige raadgevingen ("je moet verder") helpen niet.
 
-**Mantelzorg.** Een partner, familielid, vriend of buur zorgt zonder beroep voor iemand. De band is persoonlijk, anders dan bij professionele zorg.
-- Mantelzorgers kunnen een premie krijgen (gemeente), een tegemoetkoming (Vlaamse zorgverzekering) en mantelzorgverlof (ziekenfonds).
+**Rouwbegeleiding.** Het duurt vaak enkele jaren voor de nieuwe realiteit doordringt. Rouwbegeleiding hoeft niet altijd door een professional: aanwezigheid en een luisterende houding helpen. Mensen vermijden het onderwerp vaak uit angst om de ander te kwetsen, maar zo maak je de overledene impliciet een taboe. Simplistische adviezen als "probeer je maar weer te amuseren" devalueren de gevoelens. Adviezen zijn voor later. Nu heeft de rouwende vooral nood aan vertellen over de overledene, of aan samen stil te zijn.
+
+**Mantelzorg.** Een partner, familielid, vriend of buur neemt een deel van de zorg op zich: onbetaald, door niet-professionals. De band is persoonlijk, anders dan bij professionele zorg: de hulpvrager voelt zich op zijn gemak en veilig, en de relatie is stabiel. Professionele thuishulp kent vaak minder continuïteit. Een combinatie van formele zorg en mantelzorg werkt het best.
+- Mantelzorgers kunnen in Vlaanderen een premie vragen aan hun gemeente en een tegemoetkoming van de Vlaamse zorgverzekering. Als ze erkend zijn door het ziekenfonds hebben ze recht op mantelzorgverlof (volledig, halftijds of voor een vijfde). Organisaties zoals steunpuntmantelzorg.be geven advies.
 - Risico's: uitputting, burn-out, minder eigen sociaal leven, schuldgevoel.
 - Tip: zorg delen ("the village"), hulp vragen, niet alleen dragen.
 
 **Woonvormen**
 | Vorm | Kenmerk |
 | Thuis met hulp | Gezinszorg, thuisverpleging, maaltijden aan huis |
-| Dagverzorgingscentrum | Een deel van de dag opvang, 's avonds thuis (niet-residentieel) |
-| Centrum voor kortverblijf (cvk) | Tijdelijk verblijf, bv. om de mantelzorger te ontlasten |
-| Assistentiewoning | Eigen woning met privacy plus hulp op afroep |
-| Woonzorgcentrum (wzc) | Permanent verblijf met zorg, duur en vaak ervaren als verlies van het eigen huis |
+| Dagverzorgingscentrum | Een deel van de dag opvang (niet-residentieel), voor verzorging en activiteiten. Voorwaarde: minstens 65 jaar en geen zware medische zorg nodig |
+| Centrum voor kortverblijf (cvk) | Verblijf van enkele dagen, maximum 60 aaneensluitende dagen en 90 dagen per jaar. Verbonden aan een woonzorgcentrum |
+| Assistentiewoning (serviceflat) | Eigen woning met privacy en autonomie, met aandacht voor veiligheid, en diensten zoals poetshulp en maaltijden |
+| Woonzorgcentrum (wzc) | Residentieel verblijf met volledige zorg. Gekozen als andere opties te veel hindernissen kennen. In Vlaanderen gemiddeld iets meer dan 2.100 euro per maand |
 
 Verhuizen naar een wzc kan een **verlieservaring** zijn en de basisbehoeften autonomie, competentie en verbondenheid aantasten.
 N: Mantelzorg is onbetaald en persoonlijk. Professionele zorg is betaald en afstandelijker.
